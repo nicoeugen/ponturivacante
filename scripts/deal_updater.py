@@ -1176,7 +1176,31 @@ CANDIDATE_BLUEPRINTS = [
         },
         "description": "Acces facil și direct din Oltenia la marile comori ale Romei: Colosseum, Fontana di Trevi și Muzeele Vaticanului.",
         "discountPercent": 50
-    }
+    },
+    {
+        "destCode": "BHX",
+        "destination": "Birmingham, Stratford-upon-Avon & Cotswolds",
+        "country": "Regatul Unit",
+        "flag": "🇬🇧",
+        "originCity": "București",
+        "originCode": "OTP",
+        "category": "City Break",
+        "badge": "🎭 Shakespeare & Castele Englezești",
+        "nights": 3,
+        "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80",
+        "hotel": {
+            "name": "Holiday Inn Express Birmingham - City Centre 3★",
+            "stars": 3,
+            "rating": 8.6,
+            "reviewsCount": 3800,
+            "distance": "În centrul orașului Birmingham, la câteva minute de canalul Brindleyplace",
+            "amenities": ["Mic dejun cald Express Start inclus", "Wi-Fi gratuit de mare viteză", "Camere moderne cu aer condiționat"],
+            "pricePerNightPerPerson": 35,
+            "searchQuery": "Birmingham+City+Centre"
+        },
+        "description": "Descoperă al doilea mare oraș al Marii Britanii, cu canale istorice spectaculoase, teatre de renume mondial și acces rapid la orășelul lui Shakespeare din Stratford-upon-Avon și castelele medievale din Warwickshire.",
+        "discountPercent": 48
+    },
 ]
 
 # ==============================================================================
@@ -1480,7 +1504,7 @@ def discover_new_deals(existing_deals, ryanair_fares=None, max_new=5):
             'MAD': 'madrid-es', 'BVA': 'paris-fr', 'DUB': 'dublin-ie',
             'PSR': 'pescara-it', 'SUF': 'lamezia-terme-it',
             'BER': 'berlin-de', 'EDI': 'edinburgh-gb', 'MRS': 'marseille-fr',
-            'BLQ': 'bologna-it', 'BRS': 'bristol-gb', 'MAN': 'manchester-gb'
+            'BLQ': 'bologna-it', 'BRS': 'bristol-gb', 'MAN': 'manchester-gb', 'BHX': 'birmingham-gb'
         }
         city_slug = agoda_city_slugs.get(dest_code)
         if city_slug:

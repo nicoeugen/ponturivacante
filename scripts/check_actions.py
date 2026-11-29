@@ -4,7 +4,7 @@ import sys
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-url = 'https://api.github.com/repos/nicoeugen/ponturivacante/actions/runs?per_page=6'
+url = 'https://api.github.com/repos/nicoeugen/ponturivacante/actions/runs?per_page=15'
 req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
 try:
     with urllib.request.urlopen(req) as resp:

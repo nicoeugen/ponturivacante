@@ -1,0 +1,53 @@
+name: Auto-Postare Oferte pe Telegram
+
+on:
+  schedule:
+    # Rulează automat de 2 ori pe zi la ore de vârf în România:
+    # - 07:30 UTC = 09:30 ora României (dimineața)
+    # - 17:30 UTC = 19:30 ora României (seara)
+    - cron: '30 7,17 * * *'
+  workflow_dispatch:
+    inputs:
+      count:
+        description: 'Număr de oferte de postat acum'
+        required: false
+        default: '1'
+
+jobs:
+  post-telegram:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: ✈️ Clonare Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 🐍 Configurare Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 📣 Postare Oferte Noi pe Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          COUNT="${{ github.event.inputs.count || '1' }}"
+          python scripts/telegram_autopost.py --count "$COUNT"
+
+      - name: 💾 Salvare Istoric Postări Telegram
+        run: |
+          git config --local user.email "bot@ponturivacante.ro"
+          git config --local user.name "Ponturi Vacante Bot"
+          git add data/telegram_posted.json
+          if git diff --staged --quiet; then
+            echo "Nicio postare nouă de salvat."
+          else
+            git commit -m "[auto] Istoric postare Telegram ($(date +'%Y-%m-%d %H:%M'))"
+            git pull --rebase origin main || true
+            git push origin HEAD:main
+          fi

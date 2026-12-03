@@ -1,0 +1,61 @@
+---
+import Layout from '../layouts/Layout.astro';
+import RomaniaCard from '../components/RomaniaCard.astro';
+import CommunityBanner from '../components/CommunityBanner.astro';
+import Newsletter from '../components/Newsletter.astro';
+import romaniaDeals from '../../data/romania_deals.json';
+
+const voucherDeals = romaniaDeals.filter(r => r.voucherAccepted !== false);
+
+const itemListJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Cazări în România care Acceptă Carduri de Vacanță (Pluxee, Edenred, Up)",
+  "numberOfItems": voucherDeals.length,
+  "itemListElement": voucherDeals.map((d, idx) => ({
+    "@type": "ListItem",
+    "position": idx + 1,
+    "name": `${d.title} (${d.priceTotalPerPerson}€)`,
+    "url": `https://ponturivacante.ro/romania/${d.slug}/`
+  }))
+};
+---
+
+<Layout
+  title="Cazări cu Carduri de Vacanță în România (Pluxee, Edenred, Up) — Cabane, Ciubăr & Spa"
+  description="Top cazări verificate din România care acceptă plata cu carduri și vouchere de vacanță: cabane A-Frame cu ciubăr încălzit, hoteluri Spa la Sovata, Herculane, Băile Felix și stațiuni de schi."
+>
+  <section class="bg-gradient-to-br from-emerald-700 via-teal-800 to-slate-900 text-white py-14 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-400 text-slate-950 text-xs font-black uppercase tracking-wider mb-4">
+        💳 Pluxee (Sodexo) • Edenred • Up Vacanță
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-black tracking-tight mb-4">
+        Cazări de Vis în România cu Carduri de Vacanță
+      </h1>
+      <p class="text-emerald-100 text-sm sm:text-lg max-w-2xl leading-relaxed">
+        Am selectat <strong>{voucherDeals.length} unități verificate</strong> din Maramureș, Bucovina, Transilvania, Apuseni și stațiunile balneare unde poți plăti cu cardul de vacanță: cabane cu ciubăr fierbinte, conace istorice și resorturi cu piscine termale.
+      </p>
+    </div>
+  </section>
+
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {voucherDeals.map(deal => (
+        <RomaniaCard deal={deal} />
+      ))}
+    </div>
+
+    <div class="mt-14 bg-emerald-50 border border-emerald-200 rounded-3xl p-6 sm:p-8 text-sm text-slate-700 space-y-3">
+      <h2 class="text-xl font-black text-slate-900">💡 Cum plătești eficient cu Cardul de Vacanță?</h2>
+      <p>1. <strong>Verifică opțiunea „Plată la proprietate”</strong> atunci când rezervi online, pentru a achita direct la POS-ul unității de cazare cu cardul fizic sau din Apple Pay / Google Pay.</p>
+      <p>2. <strong>Rezervă din timp pentru weekend-uri:</strong> Cabanele cu ciubăr și hotelurile cu piscine termale din Sovata, Băile Felix, Herculane și Poiana Brașov se ocupă rapid în perioadele de vacanță școlară.</p>
+      <p>3. <strong>Poți combina serviciile:</strong> Pe lângă cazare, cardurile de vacanță acoperă și mesele (demipensiune/mic dejun) și accesul la centrele Spa incluse în factura unității de cazare.</p>
+    </div>
+  </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify(itemListJsonLd)} />
+
+  <CommunityBanner />
+  <Newsletter />
+</Layout>

@@ -1,0 +1,56 @@
+---
+import Layout from '../layouts/Layout.astro';
+import DealCard from '../components/DealCard.astro';
+import CommunityBanner from '../components/CommunityBanner.astro';
+import Newsletter from '../components/Newsletter.astro';
+import deals from '../../data/deals.json';
+
+const budgetDeals = [...deals]
+  .filter(d => Number(d.priceTotalPerPerson || 999) <= 200)
+  .sort((a, b) => (a.priceTotalPerPerson || 999) - (b.priceTotalPerPerson || 999));
+
+const itemListJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Vacanțe și City Break-uri sub 200 € din România",
+  "numberOfItems": budgetDeals.length,
+  "itemListElement": budgetDeals.slice(0, 20).map((d, idx) => ({
+    "@type": "ListItem",
+    "position": idx + 1,
+    "name": `${d.title} (${d.priceTotalPerPerson}€)`,
+    "url": `https://ponturivacante.ro/oferta/${d.slug}/`
+  }))
+};
+---
+
+<Layout
+  title="Vacanțe & City Break-uri sub 200 € din România (Zbor + Cazare Incluse)"
+  description="Descoperă cele mai ieftine vacanțe pe cont propriu sub 200 de euro de persoană: zboruri directe dus-întors și cazări centrale verificate, actualizate zilnic."
+>
+  <section class="bg-gradient-to-br from-rose-600 via-rose-700 to-slate-900 text-white py-14 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 border border-white/25 text-xs font-extrabold uppercase tracking-wider mb-4">
+        💸 Buget Inteligent • {budgetDeals.length} Oferte Verificate
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-black tracking-tight mb-4">
+        Vacanțe & City Break-uri sub 200 €
+      </h1>
+      <p class="text-rose-100 text-sm sm:text-lg max-w-2xl leading-relaxed">
+        Toate ofertele de pe <strong>PonturiVacanțe.ro</strong> cu buget total de maximum <strong>200 € / persoană</strong> (zbor dus-întors sau transport propriu + cazare verificată), ordonate de la cel mai mic preț.
+      </p>
+    </div>
+  </section>
+
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {budgetDeals.map(deal => (
+        <DealCard deal={deal} />
+      ))}
+    </div>
+  </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify(itemListJsonLd)} />
+
+  <CommunityBanner />
+  <Newsletter />
+</Layout>

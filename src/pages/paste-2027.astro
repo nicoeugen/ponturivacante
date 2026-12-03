@@ -1,0 +1,67 @@
+---
+import Layout from '../layouts/Layout.astro';
+import DealCard from '../components/DealCard.astro';
+import CommunityBanner from '../components/CommunityBanner.astro';
+import Newsletter from '../components/Newsletter.astro';
+import deals from '../../data/deals.json';
+
+const springDeals = [...deals]
+  .filter(d => {
+    const dep = d.departureDate || '';
+    const datesLower = (d.dates || '').toLowerCase();
+    return (
+      dep.startsWith('2027-03') ||
+      dep.startsWith('2027-04') ||
+      dep.startsWith('2027-05') ||
+      datesLower.includes('martie') ||
+      datesLower.includes('aprilie') ||
+      datesLower.includes('mai')
+    );
+  })
+  .sort((a, b) => (a.priceTotalPerPerson || 999) - (b.priceTotalPerPerson || 999));
+
+const itemListJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Vacanțe de Primăvară & Paște 2027 pe Cont Propriu",
+  "numberOfItems": springDeals.length,
+  "itemListElement": springDeals.slice(0, 20).map((d, idx) => ({
+    "@type": "ListItem",
+    "position": idx + 1,
+    "name": `${d.title} (${d.priceTotalPerPerson}€)`,
+    "url": `https://ponturivacante.ro/oferta/${d.slug}/`
+  }))
+};
+---
+
+<Layout
+  title="Vacanțe de Primăvară & Paște 2027 pe Cont Propriu — City Break-uri Calde & Lalele"
+  description="Planifică vacanța de primăvară și Paște 2027 fără comisioane de agenție: Sevilia, Valencia, Florența, Porto, Amsterdam (Keukenhof), Copenhaga și escapade exotice la prețuri de early booking."
+>
+  <section class="bg-gradient-to-br from-amber-500 via-rose-600 to-indigo-900 text-white py-14 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 border border-white/25 text-xs font-extrabold uppercase tracking-wider mb-4">
+        🌷 Martie – Mai 2027 • {springDeals.length} Oferte Active
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-black tracking-tight mb-4">
+        Vacanțe de Primăvară & Paște 2027
+      </h1>
+      <p class="text-amber-50 text-sm sm:text-lg max-w-2xl leading-relaxed">
+        Rezervă din timp biletele de avion pentru primăvara 2027 înainte să explodeze prețurile: lalelele din Amsterdam, portocalii înfloriți din Sevilia, Toscana, Porto sau escapade exotice în Bali.
+      </p>
+    </div>
+  </section>
+
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {springDeals.map(deal => (
+        <DealCard deal={deal} />
+      ))}
+    </div>
+  </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify(itemListJsonLd)} />
+
+  <CommunityBanner />
+  <Newsletter />
+</Layout>

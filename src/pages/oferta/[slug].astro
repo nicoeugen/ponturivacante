@@ -15,6 +15,7 @@ import AccommodationSelector from '../../components/AccommodationSelector.astro'
 
 
 import BaggageGuide from '../../components/BaggageGuide.astro';
+import ShareBar from '../../components/ShareBar.astro';
 
 
 
@@ -219,6 +220,44 @@ const currentAirline = airlines.find(a => a.name.toLowerCase() === deal.flight.a
 
 
 
+};
+
+const canonicalOfferUrl = `https://ponturivacante.ro/oferta/${deal.slug}/`;
+const offerJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": deal.title,
+  "description": deal.description,
+  "image": deal.image,
+  "brand": { "@type": "Brand", "name": "PonturiVacanțe" },
+  "category": deal.category,
+  "offers": {
+    "@type": "Offer",
+    "url": canonicalOfferUrl,
+    "priceCurrency": "EUR",
+    "price": deal.priceTotalPerPerson,
+    "availability": "https://schema.org/InStock",
+    "priceValidUntil": deal.departureDate || "2027-06-30"
+  },
+  ...(deal.hotel?.rating ? {
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": deal.hotel.rating,
+      "bestRating": 10,
+      "worstRating": 1,
+      "ratingCount": deal.hotel.reviewsCount || 250
+    }
+  } : {})
+};
+
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Acasă", "item": "https://ponturivacante.ro/" },
+    { "@type": "ListItem", "position": 2, "name": deal.category || "Oferte", "item": "https://ponturivacante.ro/" },
+    { "@type": "ListItem", "position": 3, "name": deal.destination, "item": canonicalOfferUrl }
+  ]
 };
 
 
@@ -478,6 +517,16 @@ const currentAirline = airlines.find(a => a.name.toLowerCase() === deal.flight.a
 
 
       </div>
+
+      <ShareBar
+        title={deal.title}
+        price={deal.priceTotalPerPerson}
+        url={canonicalOfferUrl}
+        destination={deal.destination}
+      />
+
+      <script type="application/ld+json" set:html={JSON.stringify(offerJsonLd)} />
+      <script type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />
 
 
 

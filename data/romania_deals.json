@@ -1,5 +1,63 @@
 [
   {
+    "id": "ro-deal-032",
+    "slug": "alba-iulia-cetatea-alba-carolina-hotel-medieval-85-euro",
+    "title": "Cetatea Alba Carolina (Alba Iulia): 2 nopți la Hotel Medieval 4★ chiar în Inima Cetății Vauban + Mic Dejun",
+    "destination": "Alba Iulia (Cetatea Alba Carolina)",
+    "county": "Alba",
+    "region": "Transilvania",
+    "category": "City Break & Istorie",
+    "badge": "🏰 Cazare în Clădire Istorică din 1715 & Card Vacanță",
+    "image": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 85,
+    "priceRoomTotal": 170,
+    "minNights": 2,
+    "capacity": "2 persoane",
+    "voucherAccepted": true,
+    "amenities": [
+      "Hotel boutique 4★ situat direct în interiorul Cetății Alba Carolina",
+      "Camere spațioase cu mobilier clasic din lemn masiv și arcade istorice",
+      "Mic dejun bogat inclus & restaurant rafinat cu vinuri de Jidvei și Apold",
+      "La 2 minute de Catedrala Încoronării, Muzeul Unirii și Schimbul Gărzii",
+      "Acceptă carduri și vouchere de vacanță (Pluxee, Edenred, Up)"
+    ],
+    "description": "Un weekend cultural și relaxant în cea mai mare cetate de tip Vauban din România! Plimbă-te pe aleile luminate ale bastioanelor, asistă la ceremonia Schimbului de Gardă și dormi într-o clădire monument istoric cu farmec imperial.",
+    "bookingUrl": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Medieval+Alba+Iulia&checkin=2027-02-19&checkout=2027-02-21&group_adults=2&no_rooms=1&aid=304142",
+    "featured": true,
+    "publishedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedFormatted": "04 December 2026, 14:05"
+  },
+  {
+    "id": "ro-deal-033",
+    "slug": "baile-olanesti-hotel-tisa-spa-resort-aquapark-termal-118-euro",
+    "title": "Relaxare Spa la Băile Olănești: 3 nopți la Hotel Tisa Spa Resort 4★ cu Piscine Încălzite, Saune & Wellness",
+    "destination": "Băile Olănești (Izvoarele de Aur)",
+    "county": "Vâlcea",
+    "region": "Oltenia de sub Munte",
+    "category": "Spa & Wellness",
+    "badge": "♨️ Aquapark Termal & Piscine Încălzite",
+    "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 118,
+    "priceRoomTotal": 236,
+    "minNights": 3,
+    "capacity": "2 persoane",
+    "voucherAccepted": true,
+    "amenities": [
+      "Acces la centrul Tisa Spa Resort: piscine interioare încălzite, jacuzzi & bazine cu hidromasaj",
+      "Saună uscată, biosaună, salină cu sare de Himalaya & zonă de relaxare",
+      "Mic dejun bufet inclus & bază modernă de tratament balnear",
+      "Alee de promenadă spre izvoarele minerale și Parcul Național Buila-Vânturarița",
+      "Acceptă carduri și vouchere de vacanță (Pluxee, Edenred, Up)"
+    ],
+    "description": "Evadare de iarnă în stațiunea cu cele mai multe izvoare minerale terapeutice din România! Hotel Tisa Spa Resort 4★ combină confortul modern cu relaxarea în piscine calde, terapii spa și aerul curat al pădurilor din Vâlcea.",
+    "bookingUrl": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Tisa+Spa+Resort+Baile+Olanesti&checkin=2027-02-05&checkout=2027-02-08&group_adults=2&no_rooms=1&aid=304142",
+    "featured": true,
+    "publishedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedFormatted": "04 December 2026, 14:05"
+  },
+  {
     "id": "ro-deal-030",
     "slug": "baile-herculane-bacolux-afrodita-resort-spa-termal-125-euro",
     "title": "Relaxare Termală la Băile Herculane: 3 nopți la Bacolux Afrodita Resort & Spa 4★ cu Piscine Termale & Wellness",
@@ -22,7 +80,7 @@
       "Acceptă carduri și vouchere de vacanță (Pluxee, Edenred, Up)"
     ],
     "description": "Redescoperă cea mai veche stațiune balneară din România într-un resort modern de 4 stele! Îmbină drumețiile ușoare prin Parcul Național Domogled – Valea Cernei cu ore întregi de relaxare în piscinele termale și centrul Spa de ultimă generație.",
-    "bookingUrl": "https://www.booking.com/hotel/ro/afrodita-resort-spa.ro.html?checkin=2027-01-29&checkout=2027-02-01&group_adults=2&no_rooms=1&aid=304142",
+    "bookingUrl": "https://www.booking.com/searchresults.ro.html?ss=Bacolux+Afrodita+Resort+%26+Spa+B%C4%83ile+Herculane+Romania&checkin=2027-01-29&checkout=2027-02-01&group_adults=2&no_rooms=1&aid=304142",
     "featured": true,
     "publishedAt": "2026-12-03T17:04:07.241563+00:00",
     "lastVerifiedAt": "2026-12-04T07:20:29.736109+00:00",
@@ -51,7 +109,7 @@
       "Acceptă carduri de vacanță"
     ],
     "description": "Cea mai înaltă localitate locuită permanent din România te așteaptă cu peisaje alpine de carte poștală! Zăpadă proaspătă, pârtii ideale pentru familii și începători, preparate tradiționale din zona Bran-Moieciu și seri de relaxare la piscina încălzită.",
-    "bookingUrl": "https://www.booking.com/hotel/ro/cheile-gradistei-fundata.ro.html?checkin=2027-02-05&checkout=2027-02-07&group_adults=2&no_rooms=1&aid=304142",
+    "bookingUrl": "https://www.booking.com/searchresults.ro.html?ss=Resort+Panoramic+Fundata+%26+Cheile+Gr%C4%83di%C8%99tei+Romania&checkin=2027-02-05&checkout=2027-02-07&group_adults=2&no_rooms=1&aid=304142",
     "featured": true,
     "publishedAt": "2026-12-03T17:04:07.241563+00:00",
     "lastVerifiedAt": "2026-12-04T07:20:29.736109+00:00",
@@ -80,7 +138,7 @@
       "Acceptă carduri și vouchere de vacanță (Pluxee, Edenred, Up)"
     ],
     "description": "Evadare de iarnă în cel mai apreciat resort wellness din Transilvania! Înoată în piscinele calde cu apă sărată terapeutică, bucură-te de saune aromate și aer curat de pădure la doar câțiva pași de Lacul Ursu — ideal pentru un weekend prelungit de răsfăț.",
-    "bookingUrl": "https://www.booking.com/hotel/ro/danubius-bradet-sovata.ro.html?checkin=2027-01-22&checkout=2027-01-25&group_adults=2&no_rooms=1&aid=304142",
+    "bookingUrl": "https://www.booking.com/searchresults.ro.html?ss=Ensana+Bradet+Health+Spa+Hotel+Sovata+Romania&checkin=2027-01-22&checkout=2027-01-25&group_adults=2&no_rooms=1&aid=304142",
     "featured": true,
     "publishedAt": "2026-12-01T09:37:20.631296+00:00",
     "lastVerifiedAt": "2026-12-04T07:20:29.736109+00:00",
@@ -109,7 +167,7 @@
       "Acceptă carduri de vacanță"
     ],
     "description": "Un weekend romantic în singura cetate medievală locuită din sud-estul Europei! Plimbă-te pe străduțele pietruite luminate de felinare, urcă Scara Acoperită spre Biserica din Deal și dormi într-o casă monument istoric plină de farmec transilvănean.",
-    "bookingUrl": "https://www.booking.com/hotel/ro/fronius-residence.ro.html?checkin=2027-02-12&checkout=2027-02-14&group_adults=2&no_rooms=1&aid=304142",
+    "bookingUrl": "https://www.booking.com/searchresults.ro.html?ss=Fronius+Residence+Sighi%C8%99oara+Romania&checkin=2027-02-12&checkout=2027-02-14&group_adults=2&no_rooms=1&aid=304142",
     "featured": true,
     "publishedAt": "2026-12-01T09:37:20.631296+00:00",
     "lastVerifiedAt": "2026-12-04T07:20:29.736109+00:00",
@@ -138,7 +196,7 @@
       "Acceptă carduri de vacanță"
     ],
     "description": "Aer tare de munte și zăpadă abundentă la 1.600 metri altitudine pe cea mai înaltă șosea din România! Pârtii de schi chiar lângă cabană, priveliști spectaculoase asupra Vârfului Păpușa și relaxare desăvârșită în ciubărul încălzit în mijlocul peisajului hibernal.",
-    "bookingUrl": "https://www.booking.com/hotel/ro/cabana-parang-ranca.ro.html?checkin=2027-01-22&checkout=2027-01-25&group_adults=2&no_rooms=1&aid=304142",
+    "bookingUrl": "https://www.booking.com/searchresults.ro.html?ss=Cabana+Par%C3%A2ng+R%C3%A2nca+Romania&checkin=2027-01-22&checkout=2027-01-25&group_adults=2&no_rooms=1&aid=304142",
     "featured": true,
     "publishedAt": "2026-11-26T19:10:51.811643+00:00",
     "lastVerifiedAt": "2026-12-04T07:20:29.736109+00:00",
@@ -167,7 +225,7 @@
       "Acceptă carduri și vouchere de vacanță (Sodexo, Edenred, Up)"
     ],
     "description": "Trăiește magia Maramureșului autentic în cel mai frumos sat tradițional din România! La Breb timpul are altă curgere: te relaxezi în ciubărul aburind sub cerul înstelat, ești întâmpinat cu plăcinte calde pe lespede, horincă curată și căldura inegalabilă a gazdelor moroșene.",
-    "bookingUrl": "https://www.booking.com/hotel/ro/casa-din-breb.ro.html?checkin=2027-01-15&checkout=2027-01-18&group_adults=2&no_rooms=1&aid=304142",
+    "bookingUrl": "https://www.booking.com/searchresults.ro.html?ss=Casa+din+Breb+Breb+Romania&checkin=2027-01-15&checkout=2027-01-18&group_adults=2&no_rooms=1&aid=304142",
     "featured": true,
     "publishedAt": "2026-11-26T19:10:51.811643+00:00",
     "lastVerifiedAt": "2026-12-04T07:20:29.736109+00:00",

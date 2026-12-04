@@ -1,5 +1,958 @@
 [
   {
+    "id": "deal-targ-gdansk-2026",
+    "slug": "targ-de-craciun-gdansk-polonia-marea-baltica-175-euro",
+    "title": "Târgul de Crăciun din Gdańsk (Nr. 1 în Europa): 3 nopți la Radisson Hotel & Suites 4★ pe Râul Motława + Zbor",
+    "destination": "Gdańsk (Centrul Vechi & Marea Baltică)",
+    "country": "Polonia",
+    "flag": "🇵🇱",
+    "originCity": "București",
+    "originCode": "OTP",
+    "destinationCode": "GDN",
+    "dates": "17 – 20 Decembrie 2026",
+    "departureDate": "2026-12-17",
+    "returnDate": "2026-12-20",
+    "nights": 3,
+    "category": "Târguri de Crăciun",
+    "badge": "🏆 Votat Cel Mai Bun Târg de Crăciun din Europa",
+    "image": "https://images.unsplash.com/photo-1519197924294-4ba991a11128?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 175,
+    "discountPercent": 46,
+    "transportType": "flight",
+    "flight": {
+      "airline": "Wizz Air / Ryanair",
+      "airlineCode": "W4",
+      "route": "OTP – GDN (Zbor optim spre Gdańsk)",
+      "price": 65,
+      "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=GDN&departure=2026-12-17&return=2026-12-20&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20GDN%20on%202026-12-17%20returning%202026-12-20&curr=EUR&hl=ro",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/gdn/261217/261220/?adultsv2=2",
+      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=GDN&departure=2026-12-17&return=2026-12-20&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "momondoLink": "https://www.momondo.ro/flight-search/OTP-GDN/2026-12-17/2026-12-20/2adults",
+      "isConnecting": false
+    },
+    "alternativeAirlines": [
+      {
+        "name": "LOT Polish Airlines",
+        "price": 129,
+        "route": "OTP – WAW – GDN"
+      }
+    ],
+    "hotel": {
+      "name": "Radisson Hotel & Suites Gdańsk 4★",
+      "provider": "Booking.com",
+      "rating": 8.9,
+      "reviewsCount": 7450,
+      "distance": "Direct pe Insula Granary de pe râul Motława, la 4 minute de mers pe jos de Poarta Verde și Târgul de Crăciun",
+      "amenities": [
+        "Piscină interioară încălzită, jacuzzi & centru Spa modern",
+        "Camere elegante cu vedere spre canalul istoric",
+        "Restaurant & bar lounge chiar pe faleza pietonală",
+        "Wi-Fi gratuit de mare viteză"
+      ],
+      "priceTotal": 220,
+      "pricePerPerson": 110,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Radisson+Hotel+Suites+Gdansk&checkin=2026-12-17&checkout=2026-12-20&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "provider": "Booking.com",
+        "providerId": "booking",
+        "badge": "★ Recomandat (Direct la hotel)",
+        "name": "Radisson Hotel & Suites Gdańsk 4★",
+        "rating": 8.9,
+        "priceTotal": 220,
+        "pricePerPerson": 110,
+        "type": "Disponibilitate confirmată • Pagina hotelului",
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Radisson+Hotel+Suites+Gdansk&checkin=2026-12-17&checkout=2026-12-20&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "provider": "Agoda",
+        "providerId": "agoda",
+        "badge": "Alternativă Agoda (Partener Oficial)",
+        "name": "Alte hoteluri centrale în Gdańsk",
+        "rating": 8.7,
+        "priceTotal": 220,
+        "pricePerPerson": 110,
+        "type": "Compară prețuri • Oferte de sezon pe Agoda",
+        "link": "https://www.agoda.com/ro-ro/?cid=1980047"
+      }
+    ],
+    "alternativeDates": [
+      {
+        "dates": "18 – 21 Decembrie 2026",
+        "price": 185,
+        "departureDate": "2026-12-18",
+        "returnDate": "2026-12-21",
+        "link": "https://www.kiwi.com/deep?from=OTP&to=GDN&departure=2026-12-18&return=2026-12-21&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
+      }
+    ],
+    "description": "Câștigătorul titlului de Cel Mai Frumos Târg de Crăciun din Europa (European Best Destinations)! Gdańsk cucerește prin fațadele colorate hanseatice, caruselul venețian luminat, cerbul vorbitor Lucek, chihlimbarul baltic și prețurile prietenoase din Polonia.",
+    "featured": true,
+    "publishedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedFormatted": "04 December 2026, 14:05"
+  },
+  {
+    "id": "deal-targ-basel-2026",
+    "slug": "targ-de-craciun-basel-elvetia-din-cluj-225-euro",
+    "title": "Târgul de Crăciun din Basel (Elveția) din Cluj-Napoca: 3 nopți la Hotel Victoria 4★ + Zbor Direct",
+    "destination": "Basel (Barfüsserplatz & Münsterplatz)",
+    "country": "Elveția",
+    "flag": "🇨🇭",
+    "originCity": "Cluj-Napoca",
+    "originCode": "CLJ",
+    "destinationCode": "BSL",
+    "dates": "18 – 21 Decembrie 2026",
+    "departureDate": "2026-12-18",
+    "returnDate": "2026-12-21",
+    "nights": 3,
+    "category": "Târguri de Crăciun",
+    "badge": "🎄 Plecare Directă din Cluj & Pădurea de Brazi",
+    "image": "https://images.unsplash.com/photo-1527668752968-14dc70a27c95?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 225,
+    "discountPercent": 43,
+    "transportType": "flight",
+    "flight": {
+      "airline": "Wizz Air",
+      "airlineCode": "W4",
+      "route": "CLJ – BSL (Direct Cluj-Napoca – Basel Mulhouse)",
+      "price": 65,
+      "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
+      "link": "https://www.kiwi.com/deep?from=CLJ&to=BSL&departure=2026-12-18&return=2026-12-21&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20CLJ%20to%20BSL%20on%202026-12-18%20returning%202026-12-21&curr=EUR&hl=ro",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/clj/bsl/261218/261221/?adultsv2=2",
+      "kiwiLink": "https://www.kiwi.com/deep?from=CLJ&to=BSL&departure=2026-12-18&return=2026-12-21&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "momondoLink": "https://www.momondo.ro/flight-search/CLJ-BSL/2026-12-18/2026-12-21/2adults",
+      "isConnecting": false
+    },
+    "alternativeAirlines": [
+      {
+        "name": "Lufthansa",
+        "price": 169,
+        "route": "CLJ – MUC – BSL"
+      }
+    ],
+    "hotel": {
+      "name": "Hotel Victoria Basel 4★",
+      "provider": "Booking.com",
+      "rating": 8.5,
+      "reviewsCount": 3120,
+      "distance": "Chiar în fața gării centrale Basel SBB, cu transport gratuit în oraș (BaselCard inclus) spre Barfüsserplatz",
+      "amenities": [
+        "BaselCard gratuit inclus (transport public & reduceri muzee)",
+        "Camere rafinate în stil clasic elvețian",
+        "Bar lounge & restaurant tradițional",
+        "Wi-Fi de mare viteză gratuit"
+      ],
+      "priceTotal": 320,
+      "pricePerPerson": 160,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Victoria+Basel&checkin=2026-12-18&checkout=2026-12-21&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "provider": "Booking.com",
+        "providerId": "booking",
+        "badge": "★ Recomandat (Direct la hotel)",
+        "name": "Hotel Victoria Basel 4★",
+        "rating": 8.5,
+        "priceTotal": 320,
+        "pricePerPerson": 160,
+        "type": "Disponibilitate confirmată • Pagina hotelului",
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Victoria+Basel&checkin=2026-12-18&checkout=2026-12-21&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "provider": "Agoda",
+        "providerId": "agoda",
+        "badge": "Alternativă Agoda (Partener Oficial)",
+        "name": "Alte hoteluri centrale în Basel",
+        "rating": 8.5,
+        "priceTotal": 320,
+        "pricePerPerson": 160,
+        "type": "Compară prețuri • Oferte de sezon pe Agoda",
+        "link": "https://www.agoda.com/ro-ro/?cid=1980047"
+      }
+    ],
+    "alternativeDates": [
+      {
+        "dates": "14 – 17 Decembrie 2026",
+        "price": 235,
+        "departureDate": "2026-12-14",
+        "returnDate": "2026-12-17",
+        "link": "https://www.kiwi.com/deep?from=CLJ&to=BSL&departure=2026-12-14&return=2026-12-17&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
+      }
+    ],
+    "description": "Zbor direct din Cluj-Napoca spre unul dintre cele mai vechi și autentice târguri de Crăciun din Elveția! Peste 150 de cabane din lemn, celebra piramidă de 13 metri din Barfüsserplatz, brânză raclette topită pe pâine caldă și posibilitatea unei excursii de o zi în Colmar (la doar 45 min distanță!).",
+    "featured": true,
+    "publishedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedFormatted": "04 December 2026, 14:05"
+  },
+  {
+    "id": "deal-revelion-paris-2027",
+    "slug": "revelion-2027-paris-champs-elysees-turnul-eiffel-369-euro",
+    "title": "Revelion 2027 la Paris: 4 nopți la Mercure Paris Centre Tour Eiffel 4★ + Zbor & Artificii pe Champs-Élysées",
+    "destination": "Paris (Turnul Eiffel & Champs-Élysées)",
+    "country": "Franța",
+    "flag": "🇫🇷",
+    "originCity": "București",
+    "originCode": "OTP",
+    "destinationCode": "BVA",
+    "dates": "29 Decembrie 2026 – 2 Ianuarie 2027",
+    "departureDate": "2026-12-29",
+    "returnDate": "2027-01-02",
+    "nights": 4,
+    "category": "Revelion",
+    "badge": "🗼 Show Video pe Arcul de Triumf & Artificii",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 369,
+    "discountPercent": 45,
+    "transportType": "flight",
+    "flight": {
+      "airline": "Ryanair / Wizz Air",
+      "airlineCode": "FR",
+      "route": "OTP – BVA (Direct Paris Beauvais)",
+      "price": 119,
+      "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=BVA&departure=2026-12-29&return=2027-01-02&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2026-12-29&dateIn=2027-01-02&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=BVA",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20BVA%20on%202026-12-29%20returning%202027-01-02&curr=EUR&hl=ro",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/bva/261229/270102/?adultsv2=2",
+      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=BVA&departure=2026-12-29&return=2027-01-02&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "momondoLink": "https://www.momondo.ro/flight-search/OTP-BVA/2026-12-29/2027-01-02/2adults",
+      "isConnecting": false
+    },
+    "alternativeAirlines": [
+      {
+        "name": "Air France",
+        "price": 229,
+        "route": "OTP – CDG (Direct)"
+      }
+    ],
+    "hotel": {
+      "name": "Mercure Paris Centre Tour Eiffel 4★",
+      "provider": "Booking.com",
+      "rating": 8.4,
+      "reviewsCount": 6240,
+      "distance": "La doar 2 minute de mers pe jos de Turnul Eiffel, Champ de Mars și malul Senei",
+      "amenities": [
+        "Locație de excepție lângă Turnul Eiffel & stația RER Bir-Hakeim",
+        "Camere moderne cu vedere la oraș sau spre Turnul Eiffel",
+        "Centru fitness & bistro parizian cu terasă",
+        "Wi-Fi gratuit de mare viteză"
+      ],
+      "priceTotal": 500,
+      "pricePerPerson": 250,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Mercure+Paris+Centre+Tour+Eiffel&checkin=2026-12-29&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "provider": "Booking.com",
+        "providerId": "booking",
+        "badge": "★ Recomandat (Direct la hotel)",
+        "name": "Mercure Paris Centre Tour Eiffel 4★",
+        "rating": 8.4,
+        "priceTotal": 500,
+        "pricePerPerson": 250,
+        "type": "Disponibilitate confirmată • Pagina hotelului",
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Mercure+Paris+Centre+Tour+Eiffel&checkin=2026-12-29&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "provider": "Agoda",
+        "providerId": "agoda",
+        "badge": "Alternativă Agoda (Partener Oficial)",
+        "name": "Alte oferte de Revelion în Paris",
+        "rating": 8.5,
+        "priceTotal": 500,
+        "pricePerPerson": 250,
+        "type": "Compară prețuri • Oferte de sezon pe Agoda",
+        "link": "https://www.agoda.com/ro-ro/?cid=1980047"
+      }
+    ],
+    "alternativeDates": [
+      {
+        "dates": "30 Decembrie 2026 – 3 Ianuarie 2027",
+        "price": 389,
+        "departureDate": "2026-12-30",
+        "returnDate": "2027-01-03",
+        "link": "https://www.kiwi.com/deep?from=OTP&to=BVA&departure=2026-12-30&return=2027-01-03&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
+      }
+    ],
+    "description": "Un Revelion de film în Orașul Luminilor! Urmărește grandiosul show de lumini, video-mapping și artificii de pe Arcul de Triumf și Champs-Élysées, plimbă-te cu vaporașul pe Sena și trezește-te pe 1 ianuarie la 200 de metri de Turnul Eiffel.",
+    "featured": true,
+    "publishedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedFormatted": "04 December 2026, 14:05"
+  },
+  {
+    "id": "deal-revelion-salonic-2027",
+    "slug": "revelion-2027-salonic-grecia-piata-aristotelous-transport-propriu-185-euro",
+    "title": "Revelion 2027 la Salonic (Grecia): 3 nopți la Colors Urban Hotel 4★ lângă Piața Aristotelous (Transport Propriu)",
+    "destination": "Salonic (Piața Aristotelous & Marea Egee)",
+    "country": "Grecia",
+    "flag": "🇬🇷",
+    "originCity": "București / Sudul României",
+    "originCode": "AUTO",
+    "destinationCode": "SKG",
+    "dates": "30 Decembrie 2026 – 2 Ianuarie 2027",
+    "departureDate": "2026-12-30",
+    "returnDate": "2027-01-02",
+    "nights": 3,
+    "category": "Revelion",
+    "badge": "🌊 Artificii la Marea Egee & Taverne Grecești",
+    "image": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 185,
+    "discountPercent": 41,
+    "transportType": "car",
+    "flight": {
+      "airline": "Transport propriu (cu mașina)",
+      "airlineCode": "CAR",
+      "route": "Rută directă via Ruse – Sofia – Kulata (cca. 7h30 din București)",
+      "price": 0,
+      "baggageInfo": "Fără restricții de bagaje",
+      "link": "https://www.google.com/maps/dir/Bucuresti/Thessaloniki,+Greece",
+      "directAirlineLink": "https://www.google.com/maps/dir/Bucuresti/Thessaloniki,+Greece",
+      "googleFlightsLink": "https://www.google.com/maps/dir/Bucuresti/Thessaloniki,+Greece",
+      "skyscannerLink": "https://www.google.com/maps/dir/Bucuresti/Thessaloniki,+Greece",
+      "kiwiLink": "https://www.google.com/maps/dir/Bucuresti/Thessaloniki,+Greece",
+      "momondoLink": "https://www.google.com/maps/dir/Bucuresti/Thessaloniki,+Greece",
+      "isConnecting": false
+    },
+    "hotel": {
+      "name": "Colors Urban Hotel Thessaloniki 4★",
+      "provider": "Booking.com",
+      "rating": 8.9,
+      "reviewsCount": 3480,
+      "distance": "În centrul vibrant al Salonicului, la 2 minute de Piața Aristotelous, cartierul Ladadika și promenada mării",
+      "amenities": [
+        "Design boutique colorat & camere spațioase",
+        "Mic dejun grecesc artizanal inclus",
+        "Zonă de masaj & relaxare în hotel",
+        "La 3 minute de cele mai bune taverne cu fructe de mare din Ladadika"
+      ],
+      "priceTotal": 370,
+      "pricePerPerson": 185,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Colors+Urban+Hotel+Thessaloniki&checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "provider": "Booking.com",
+        "providerId": "booking",
+        "badge": "★ Recomandat (Direct la hotel)",
+        "name": "Colors Urban Hotel Thessaloniki 4★",
+        "rating": 8.9,
+        "priceTotal": 370,
+        "pricePerPerson": 185,
+        "type": "Disponibilitate confirmată • Pagina hotelului",
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Colors+Urban+Hotel+Thessaloniki&checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "provider": "Agoda",
+        "providerId": "agoda",
+        "badge": "Alternativă Agoda (Partener Oficial)",
+        "name": "Alte hoteluri de Revelion în Salonic",
+        "rating": 8.7,
+        "priceTotal": 370,
+        "pricePerPerson": 185,
+        "type": "Compară prețuri • Oferte de sezon pe Agoda",
+        "link": "https://www.agoda.com/ro-ro/?cid=1980047"
+      }
+    ],
+    "alternativeDates": [
+      {
+        "dates": "29 Decembrie 2026 – 1 Ianuarie 2027",
+        "price": 195,
+        "departureDate": "2026-12-29",
+        "returnDate": "2027-01-01",
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Colors+Urban+Hotel+Thessaloniki&checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&aid=304142"
+      }
+    ],
+    "description": "Capitala gastronomică a Greciei te primește cu soare blând (14°C), muzică live bouzouki pe străzile din Ladadika, fructe de mare proaspete și un spectacol de artificii spectaculos peste Golful Thermaic și Turnul Alb!",
+    "featured": true,
+    "publishedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedFormatted": "04 December 2026, 14:05"
+  },
+  {
+    "id": "deal-ski-saalbach-2027",
+    "slug": "vacanta-schi-saalbach-hinterglemm-skicircus-austria-349-euro",
+    "title": "Schi în Saalbach-Hinterglemm (Skicircus Austria): 5 nopți la Hotel Panther'A 4★ cu Spa + Zbor",
+    "destination": "Saalbach-Hinterglemm (Skicircus, Austria)",
+    "country": "Austria",
+    "flag": "🇦🇹",
+    "originCity": "București",
+    "originCode": "OTP",
+    "destinationCode": "MUC",
+    "dates": "21 – 26 Ianuarie 2027",
+    "departureDate": "2027-01-21",
+    "returnDate": "2027-01-26",
+    "nights": 5,
+    "category": "Schi & Sporturi de Iarnă",
+    "badge": "⛷️ 270 km Pârtii Conectate & Piscină Încălzită",
+    "image": "https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 349,
+    "discountPercent": 44,
+    "transportType": "flight",
+    "flight": {
+      "airline": "HiSky / Lufthansa",
+      "airlineCode": "H4",
+      "route": "OTP – MUC (Direct München + Transfer Alpii Salzburg)",
+      "price": 79,
+      "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=MUC&departure=2027-01-21&return=2027-01-26&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://hisky.aero/ro",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20MUC%20on%202027-01-21%20returning%202027-01-26&curr=EUR&hl=ro",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/muc/270121/270126/?adultsv2=2",
+      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=MUC&departure=2027-01-21&return=2027-01-26&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "momondoLink": "https://www.momondo.ro/flight-search/OTP-MUC/2027-01-21/2027-01-26/2adults",
+      "isConnecting": false
+    },
+    "alternativeAirlines": [
+      {
+        "name": "Lufthansa",
+        "price": 139,
+        "route": "OTP – MUC (Direct)"
+      }
+    ],
+    "hotel": {
+      "name": "Hotel Panther'A Saalbach 4★",
+      "provider": "Booking.com",
+      "rating": 8.9,
+      "reviewsCount": 870,
+      "distance": "În inima pietonalei din Saalbach, la doar 150m de telegondolele Kohlmaisbahn și Bernkogelbahn",
+      "amenities": [
+        "Piscină exterioară încălzită tot anul, saună finlandeză & baie de aburi",
+        "Mic dejun austriac bogat & gustare après-ski după-amiaza",
+        "Depozit încălzit pentru echipamentul de schi",
+        "Wi-Fi gratuit în întregul hotel"
+      ],
+      "priceTotal": 540,
+      "pricePerPerson": 270,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Panther+Saalbach&checkin=2027-01-21&checkout=2027-01-26&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "provider": "Booking.com",
+        "providerId": "booking",
+        "badge": "★ Recomandat (Direct la hotel)",
+        "name": "Hotel Panther'A Saalbach 4★",
+        "rating": 8.9,
+        "priceTotal": 540,
+        "pricePerPerson": 270,
+        "type": "Disponibilitate confirmată • Pagina hotelului",
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Panther+Saalbach&checkin=2027-01-21&checkout=2027-01-26&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "provider": "Agoda",
+        "providerId": "agoda",
+        "badge": "Alternativă Agoda (Partener Oficial)",
+        "name": "Alte cazări în Saalbach-Hinterglemm",
+        "rating": 8.7,
+        "priceTotal": 540,
+        "pricePerPerson": 270,
+        "type": "Compară prețuri • Oferte de sezon pe Agoda",
+        "link": "https://www.agoda.com/ro-ro/?cid=1980047"
+      }
+    ],
+    "alternativeDates": [
+      {
+        "dates": "28 Ianuarie – 2 Februarie 2027",
+        "price": 365,
+        "departureDate": "2027-01-28",
+        "returnDate": "2027-02-02",
+        "link": "https://www.kiwi.com/deep?from=OTP&to=MUC&departure=2027-01-28&return=2027-02-02&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
+      }
+    ],
+    "description": "Unul dintre cele mai vaste și moderne domenii schiabile ale Europei: Skicircus Saalbach–Hinterglemm–Leogang–Fieberbrunn oferă 270 km de pârtii impecabile, 70 de instalații rapide și cabane alpine premiate.",
+    "featured": true,
+    "publishedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedFormatted": "04 December 2026, 14:05"
+  },
+  {
+    "id": "deal-ski-sestriere-2027",
+    "slug": "vacanta-schi-sestriere-via-lattea-italia-din-timisoara-299-euro",
+    "title": "Schi Olimpic în Sestriere (Via Lattea, 400 km Pârtii) din Timișoara: 5 nopți la 2.035m + Zbor Direct",
+    "destination": "Sestriere — Via Lattea (Alpii Italieni)",
+    "country": "Italia",
+    "flag": "🇮🇹",
+    "originCity": "Timișoara",
+    "originCode": "TSR",
+    "destinationCode": "BGY",
+    "dates": "4 – 9 Februarie 2027",
+    "departureDate": "2027-02-04",
+    "returnDate": "2027-02-09",
+    "nights": 5,
+    "category": "Schi & Sporturi de Iarnă",
+    "badge": "🏅 400 km Pârtii Olimpice & Plecare din Timișoara",
+    "image": "https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 299,
+    "discountPercent": 47,
+    "transportType": "flight",
+    "flight": {
+      "airline": "Wizz Air",
+      "airlineCode": "W4",
+      "route": "TSR – BGY (Direct Timișoara – Milano Bergamo)",
+      "price": 49,
+      "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
+      "link": "https://www.kiwi.com/deep?from=TSR&to=BGY&departure=2027-02-04&return=2027-02-09&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20TSR%20to%20BGY%20on%202027-02-04%20returning%202027-02-09&curr=EUR&hl=ro",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/tsr/bgy/270204/270209/?adultsv2=2",
+      "kiwiLink": "https://www.kiwi.com/deep?from=TSR&to=BGY&departure=2027-02-04&return=2027-02-09&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "momondoLink": "https://www.momondo.ro/flight-search/TSR-BGY/2027-02-04/2027-02-09/2adults",
+      "isConnecting": false
+    },
+    "alternativeAirlines": [
+      {
+        "name": "Ryanair",
+        "price": 55,
+        "route": "OTP – BGY (Direct din București)"
+      }
+    ],
+    "hotel": {
+      "name": "Hotel Shackleton Mountain Resort Sestriere 4★",
+      "provider": "Booking.com",
+      "rating": 8.6,
+      "reviewsCount": 940,
+      "distance": "La 2.035m altitudine în Sestriere, la 300m de instalațiile olimpice ale domeniului Via Lattea",
+      "amenities": [
+        "Design alpin boutique cu camere panoramice din lemn",
+        "Zonă Wellness cu saună, jacuzzi & masaj post-schi",
+        "Shuttle gratuit direct până la baza pârtiei & depozit clăpari",
+        "Mic dejun italian generos inclus"
+      ],
+      "priceTotal": 500,
+      "pricePerPerson": 250,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Shackleton+Mountain+Resort+Sestriere&checkin=2027-02-04&checkout=2027-02-09&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "provider": "Booking.com",
+        "providerId": "booking",
+        "badge": "★ Recomandat (Direct la hotel)",
+        "name": "Hotel Shackleton Mountain Resort Sestriere 4★",
+        "rating": 8.6,
+        "priceTotal": 500,
+        "pricePerPerson": 250,
+        "type": "Disponibilitate confirmată • Pagina hotelului",
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Shackleton+Mountain+Resort+Sestriere&checkin=2027-02-04&checkout=2027-02-09&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "provider": "Agoda",
+        "providerId": "agoda",
+        "badge": "Alternativă Agoda (Partener Oficial)",
+        "name": "Alte hoteluri de schi în Sestriere",
+        "rating": 8.5,
+        "priceTotal": 500,
+        "pricePerPerson": 250,
+        "type": "Compară prețuri • Oferte de sezon pe Agoda",
+        "link": "https://www.agoda.com/ro-ro/?cid=1980047"
+      }
+    ],
+    "alternativeDates": [
+      {
+        "dates": "11 – 16 Februarie 2027",
+        "price": 315,
+        "departureDate": "2027-02-11",
+        "returnDate": "2027-02-16",
+        "link": "https://www.kiwi.com/deep?from=TSR&to=BGY&departure=2027-02-11&return=2027-02-16&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
+      }
+    ],
+    "description": "Gazda Jocurilor Olimpice de Iarnă și parte din colosalul domeniu transfrontalier Via Lattea (400 km de pârtii între Italia și Franța – Montgenèvre)! Altitudinea de peste 2.000m garantează zăpadă naturală excelentă și coborâri panoramice de neuitat.",
+    "featured": true,
+    "publishedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedFormatted": "04 December 2026, 14:05"
+  },
+  {
+    "id": "deal-exotic-oman-2027",
+    "slug": "vacanta-exotica-oman-muscat-desert-plaje-turcoaz-625-euro",
+    "title": "Oman Exotic (Muscat, Wadi Shab & Deșertul Wahiba): 7 nopți la Crowne Plaza Muscat 4★ pe Ocean + Zbor",
+    "destination": "Oman (Muscat & Golful Oman)",
+    "country": "Oman",
+    "flag": "🇴🇲",
+    "originCity": "București",
+    "originCode": "OTP",
+    "destinationCode": "MCT",
+    "dates": "11 – 18 Februarie 2027",
+    "departureDate": "2027-02-11",
+    "returnDate": "2027-02-18",
+    "nights": 7,
+    "category": "Exotic & Soare de Iarnă",
+    "badge": "🏜️ 26°C, Oaze de Smarald & Plajă Privată",
+    "image": "https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 625,
+    "discountPercent": 46,
+    "transportType": "flight",
+    "flight": {
+      "airline": "Flydubai / Qatar Airways",
+      "airlineCode": "FZ",
+      "route": "OTP – MCT (Escală scurtă Dubai/Doha)",
+      "price": 345,
+      "baggageInfo": "Bagaj de mână inclus (bagaj de cală opțional)",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=MCT&departure=2027-02-11&return=2027-02-18&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.flydubai.com",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20MCT%20on%202027-02-11%20returning%202027-02-18&curr=EUR&hl=ro",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/mct/270211/270218/?adultsv2=2",
+      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=MCT&departure=2027-02-11&return=2027-02-18&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "momondoLink": "https://www.momondo.ro/flight-search/OTP-MCT/2027-02-11/2027-02-18/2adults",
+      "isConnecting": true
+    },
+    "alternativeAirlines": [
+      {
+        "name": "Wizz Air + SalamAir",
+        "price": 299,
+        "route": "OTP – AUH – MCT (Self-transfer)"
+      }
+    ],
+    "hotel": {
+      "name": "Crowne Plaza Muscat 4★",
+      "provider": "Booking.com",
+      "rating": 8.6,
+      "reviewsCount": 2980,
+      "distance": "Amplasat spectaculos pe o faleză privată deasupra Golfului Qurum, cu acces direct la plaja privată",
+      "amenities": [
+        "Plajă privată într-un golf liniștit cu apă caldă turcoaz",
+        "Piscină infinity panoramică cu vedere la apusurile din Golful Oman",
+        "Saună, baie de aburi, terenuri de tenis & fitness",
+        "Shuttle gratuit spre Marea Moschee și souk-ul tradițional Mutrah"
+      ],
+      "priceTotal": 560,
+      "pricePerPerson": 280,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Crowne+Plaza+Muscat&checkin=2027-02-11&checkout=2027-02-18&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "provider": "Booking.com",
+        "providerId": "booking",
+        "badge": "★ Recomandat (Direct la hotel)",
+        "name": "Crowne Plaza Muscat 4★",
+        "rating": 8.6,
+        "priceTotal": 560,
+        "pricePerPerson": 280,
+        "type": "Disponibilitate confirmată • Pagina hotelului",
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Crowne+Plaza+Muscat&checkin=2027-02-11&checkout=2027-02-18&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "provider": "Agoda",
+        "providerId": "agoda",
+        "badge": "Alternativă Agoda (Partener Oficial)",
+        "name": "Alte resorturi pe ocean în Muscat",
+        "rating": 8.6,
+        "priceTotal": 560,
+        "pricePerPerson": 280,
+        "type": "Compară prețuri • Oferte de sezon pe Agoda",
+        "link": "https://www.agoda.com/ro-ro/?cid=1980047"
+      }
+    ],
+    "alternativeDates": [
+      {
+        "dates": "18 – 25 Februarie 2027",
+        "price": 649,
+        "departureDate": "2027-02-18",
+        "returnDate": "2027-02-25",
+        "link": "https://www.kiwi.com/deep?from=OTP&to=MCT&departure=2027-02-18&return=2027-02-25&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
+      }
+    ],
+    "description": "Cea mai sigură și autentică perlă a Peninsulei Arabe! Înoată în bazinele naturale de smarald din canionul Wadi Shab, admiră delfinii în largul Golfului Oman, vizitează dunele aurii Wahiba Sands și bucură-te de 26°C și ospitalitate legendară.",
+    "featured": true,
+    "publishedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedFormatted": "04 December 2026, 14:05"
+  },
+  {
+    "id": "deal-exotic-sri-lanka-2027",
+    "slug": "vacanta-exotica-sri-lanka-galle-mirissa-resort-5-stele-769-euro",
+    "title": "Sri Lanka Exotică (Plajele Galle & Mirissa): 7 nopți la Radisson Blu Resort Galle 5★ pe Ocean + Zbor",
+    "destination": "Sri Lanka (Galle, Mirissa & Oceanul Indian)",
+    "country": "Sri Lanka",
+    "flag": "🇱🇰",
+    "originCity": "București",
+    "originCode": "OTP",
+    "destinationCode": "CMB",
+    "dates": "20 – 28 Februarie 2027",
+    "departureDate": "2027-02-20",
+    "returnDate": "2027-02-28",
+    "nights": 7,
+    "category": "Exotic & Soare de Iarnă",
+    "badge": "🐘 Resort 5★ pe Plajă, Elefanți & Plantații de Ceai",
+    "image": "https://images.unsplash.com/photo-1588416936097-41850ab3d86d?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 769,
+    "discountPercent": 49,
+    "transportType": "flight",
+    "flight": {
+      "airline": "Flydubai / Qatar Airways",
+      "airlineCode": "FZ",
+      "route": "OTP – CMB (Escală optimă Dubai/Doha)",
+      "price": 499,
+      "baggageInfo": "Bagaj de mână + bagaj de cală inclus",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=CMB&departure=2027-02-20&return=2027-02-28&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.flydubai.com",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20CMB%20on%202027-02-20%20returning%202027-02-28&curr=EUR&hl=ro",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/cmb/270220/270228/?adultsv2=2",
+      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=CMB&departure=2027-02-20&return=2027-02-28&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "momondoLink": "https://www.momondo.ro/flight-search/OTP-CMB/2027-02-20/2027-02-28/2adults",
+      "isConnecting": true
+    },
+    "alternativeAirlines": [
+      {
+        "name": "Emirates",
+        "price": 569,
+        "route": "OTP – DXB – CMB"
+      }
+    ],
+    "hotel": {
+      "name": "Radisson Blu Resort Galle 5★",
+      "provider": "Booking.com",
+      "rating": 8.7,
+      "reviewsCount": 2650,
+      "distance": "Direct pe plaja aurie a Oceanului Indian, la 10 minute de fortăreața olandeză UNESCO din Galle",
+      "amenities": [
+        "Toate camerele au balcon privat cu vedere frontală la Oceanul Indian",
+        "Piscină uriașă pe malul mării & rooftop bar spectaculos",
+        "Mic dejun bufet exotic inclus & centru Spa Ayurveda",
+        "Excursii ușoare spre plaja cu țestoase Unawatuna și safari cu elefanți"
+      ],
+      "priceTotal": 540,
+      "pricePerPerson": 270,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Radisson+Blu+Resort+Galle&checkin=2027-02-21&checkout=2027-02-28&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "provider": "Booking.com",
+        "providerId": "booking",
+        "badge": "★ Recomandat (Direct la hotel)",
+        "name": "Radisson Blu Resort Galle 5★",
+        "rating": 8.7,
+        "priceTotal": 540,
+        "pricePerPerson": 270,
+        "type": "Disponibilitate confirmată • Pagina hotelului",
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Radisson+Blu+Resort+Galle&checkin=2027-02-21&checkout=2027-02-28&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "provider": "Agoda",
+        "providerId": "agoda",
+        "badge": "Alternativă Agoda (Partener Oficial)",
+        "name": "Alte resorturi de 5★ în Sri Lanka",
+        "rating": 8.8,
+        "priceTotal": 540,
+        "pricePerPerson": 270,
+        "type": "Compară prețuri • Oferte de sezon pe Agoda",
+        "link": "https://www.agoda.com/ro-ro/?cid=1980047"
+      }
+    ],
+    "alternativeDates": [
+      {
+        "dates": "27 Februarie – 7 Martie 2027",
+        "price": 789,
+        "departureDate": "2027-02-27",
+        "returnDate": "2027-03-07",
+        "link": "https://www.kiwi.com/deep?from=OTP&to=CMB&departure=2027-02-27&return=2027-03-07&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
+      }
+    ],
+    "description": "Perla Oceanului Indian în plin sezon uscat pe coasta de sud-vest (30°C)! Îmbină relaxarea la un resort de 5 stele direct pe ocean cu safari printre elefanți sălbatici în Udawalawe, plaja cu palmieri din Mirissa și celebrul drum cu trenul albastru prin plantațiile de ceai.",
+    "featured": true,
+    "publishedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedFormatted": "04 December 2026, 14:05"
+  },
+  {
+    "id": "deal-city-stockholm-2027",
+    "slug": "city-break-stockholm-gamla-stan-suedia-215-euro",
+    "title": "City Break la Stockholm & Gamla Stan: 3 nopți la Clarion Hotel Sign 4★ cu Piscină pe Acoperiș + Zbor",
+    "destination": "Stockholm (Gamla Stan & Arhipelagul Suedez)",
+    "country": "Suedia",
+    "flag": "🇸🇪",
+    "originCity": "București",
+    "originCode": "OTP",
+    "destinationCode": "ARN",
+    "dates": "9 – 12 Aprilie 2027",
+    "departureDate": "2027-04-09",
+    "returnDate": "2027-04-12",
+    "nights": 3,
+    "category": "City Break",
+    "badge": "👑 14 Insule, Design Nordic & Muzeul Vasa",
+    "image": "https://images.unsplash.com/photo-1509356843151-3e7d96241e11?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 215,
+    "discountPercent": 45,
+    "transportType": "flight",
+    "flight": {
+      "airline": "Wizz Air / Norwegian",
+      "airlineCode": "W4",
+      "route": "OTP – ARN (Direct Stockholm Arlanda)",
+      "price": 65,
+      "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=ARN&departure=2027-04-09&return=2027-04-12&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20ARN%20on%202027-04-09%20returning%202027-04-12&curr=EUR&hl=ro",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/arn/270409/270412/?adultsv2=2",
+      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=ARN&departure=2027-04-09&return=2027-04-12&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "momondoLink": "https://www.momondo.ro/flight-search/OTP-ARN/2027-04-09/2027-04-12/2adults",
+      "isConnecting": false
+    },
+    "alternativeAirlines": [
+      {
+        "name": "Norwegian Air",
+        "price": 85,
+        "route": "OTP – ARN (Direct)"
+      }
+    ],
+    "hotel": {
+      "name": "Clarion Hotel Sign Stockholm 4★",
+      "provider": "Booking.com",
+      "rating": 8.6,
+      "reviewsCount": 8920,
+      "distance": "În inima Stockholmului, la 4 minute de Gara Centrală (Arlanda Express) și 10 min de centrul medieval Gamla Stan",
+      "amenities": [
+        "Mic dejun bufet scandinav premiat inclus în tarif",
+        "Selma City Spa pe acoperiș cu piscină exterioară încălzită panoramică",
+        "Design iconic semnat de arhitecți scandinavi celebri",
+        "Wi-Fi gratuit de mare viteză"
+      ],
+      "priceTotal": 300,
+      "pricePerPerson": 150,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Clarion+Hotel+Sign+Stockholm&checkin=2027-04-09&checkout=2027-04-12&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "provider": "Booking.com",
+        "providerId": "booking",
+        "badge": "★ Recomandat (Direct la hotel)",
+        "name": "Clarion Hotel Sign Stockholm 4★",
+        "rating": 8.6,
+        "priceTotal": 300,
+        "pricePerPerson": 150,
+        "type": "Disponibilitate confirmată • Pagina hotelului",
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Clarion+Hotel+Sign+Stockholm&checkin=2027-04-09&checkout=2027-04-12&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "provider": "Agoda",
+        "providerId": "agoda",
+        "badge": "Alternativă Agoda (Partener Oficial)",
+        "name": "Alte hoteluri centrale în Stockholm",
+        "rating": 8.5,
+        "priceTotal": 300,
+        "pricePerPerson": 150,
+        "type": "Compară prețuri • Oferte de sezon pe Agoda",
+        "link": "https://www.agoda.com/ro-ro/?cid=1980047"
+      }
+    ],
+    "alternativeDates": [
+      {
+        "dates": "16 – 19 Aprilie 2027",
+        "price": 229,
+        "departureDate": "2027-04-16",
+        "returnDate": "2027-04-19",
+        "link": "https://www.kiwi.com/deep?from=OTP&to=ARN&departure=2027-04-16&return=2027-04-19&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
+      }
+    ],
+    "description": "Veneția Nordului construită pe 14 insule legate de 57 de poduri! Descoperă străduțele colorate din Gamla Stan, corabia regală intactă din secolul XVII de la Muzeul Vasa, Muzeul ABBA și celebrele pauze suedeze „fika” cu rulouri proaspete cu scorțișoară.",
+    "featured": true,
+    "publishedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedFormatted": "04 December 2026, 14:05"
+  },
+  {
+    "id": "deal-city-palermo-2027",
+    "slug": "city-break-palermo-mondello-sicilia-169-euro",
+    "title": "Primăvară în Palermo & Plaja Mondello (Sicilia): 3 nopți la Palazzo Sitano 4★ Central + Zbor Direct",
+    "destination": "Palermo & Plaja Mondello (Sicilia)",
+    "country": "Italia",
+    "flag": "🇮🇹",
+    "originCity": "București",
+    "originCode": "OTP",
+    "destinationCode": "PMO",
+    "dates": "12 – 15 Martie 2027",
+    "departureDate": "2027-03-12",
+    "returnDate": "2027-03-15",
+    "nights": 3,
+    "category": "City Break",
+    "badge": "🍋 21°C, Street Food Sicilian & Palate Baroce",
+    "image": "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 169,
+    "discountPercent": 48,
+    "transportType": "flight",
+    "flight": {
+      "airline": "Ryanair",
+      "airlineCode": "FR",
+      "route": "OTP – PMO (Direct Palermo Falcone-Borsellino)",
+      "price": 49,
+      "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=PMO&departure=2027-03-12&return=2027-03-15&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-12&dateIn=2027-03-15&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=PMO",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20PMO%20on%202027-03-12%20returning%202027-03-15&curr=EUR&hl=ro",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/pmo/270312/270315/?adultsv2=2",
+      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=PMO&departure=2027-03-12&return=2027-03-15&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "momondoLink": "https://www.momondo.ro/flight-search/OTP-PMO/2027-03-12/2027-03-15/2adults",
+      "isConnecting": false
+    },
+    "alternativeAirlines": [
+      {
+        "name": "Wizz Air",
+        "price": 59,
+        "route": "OTP – CTA (Direct Catania)"
+      }
+    ],
+    "hotel": {
+      "name": "Palazzo Sitano Palermo 4★",
+      "provider": "Booking.com",
+      "rating": 8.6,
+      "reviewsCount": 2410,
+      "distance": "Chiar pe artera istorică Corso Vittorio Emanuele, la 5 minute de Quattro Canti, Fontana Pretoria și piața Ballarò",
+      "amenities": [
+        "Palat baroc din secolul XVIII restaurat cu interioare elegante",
+        "Mic dejun sicilian delicios cu cannoli proaspeți inclus",
+        "Centru wellness & saună",
+        "Wi-Fi gratuit de mare viteză"
+      ],
+      "priceTotal": 240,
+      "pricePerPerson": 120,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Palazzo+Sitano+Palermo&checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "provider": "Booking.com",
+        "providerId": "booking",
+        "badge": "★ Recomandat (Direct la hotel)",
+        "name": "Palazzo Sitano Palermo 4★",
+        "rating": 8.6,
+        "priceTotal": 240,
+        "pricePerPerson": 120,
+        "type": "Disponibilitate confirmată • Pagina hotelului",
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Palazzo+Sitano+Palermo&checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "provider": "Agoda",
+        "providerId": "agoda",
+        "badge": "Alternativă Agoda (Partener Oficial)",
+        "name": "Alte hoteluri centrale în Palermo",
+        "rating": 8.5,
+        "priceTotal": 240,
+        "pricePerPerson": 120,
+        "type": "Compară prețuri • Oferte de sezon pe Agoda",
+        "link": "https://www.agoda.com/ro-ro/?cid=1980047"
+      }
+    ],
+    "alternativeDates": [
+      {
+        "dates": "19 – 22 Martie 2027",
+        "price": 179,
+        "departureDate": "2027-03-19",
+        "returnDate": "2027-03-22",
+        "link": "https://www.kiwi.com/deep?from=OTP&to=PMO&departure=2027-03-19&return=2027-03-22&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
+      }
+    ],
+    "description": "Capitala vibrantă a Siciliei, unde primăvara începe din martie la 20–22°C! Gustă cele mai bune arancini și cannoli din piețele istorice Ballarò și Vucciria, admiră mozaicurile aurite ale Catedralei din Monreale și relaxează-te pe plaja cu ape turcoaz din Mondello.",
+    "featured": true,
+    "publishedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedAt": "2026-12-04T14:05:12.591025+00:00",
+    "lastVerifiedFormatted": "04 December 2026, 14:05"
+  },
+  {
     "id": "deal-targ-zurich-2026",
     "slug": "targ-de-craciun-zurich-elvetia-wienachtsdorf-259-euro",
     "title": "Târgul de Crăciun din Zürich (Wienachtsdorf): 3 nopți la Ruby Mimi Hotel Zurich 4★ Central + Zbor",
@@ -25,8 +978,8 @@
       "route": "OTP – BSL (Direct Basel + Tren 50 min Zürich HB)",
       "price": 79,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
-      "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/BSL/2026-12-17/2026-12-20/2/0/0",
-      "directAirlineLink": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/BSL/2026-12-17/2026-12-20/2/0/0",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=BSL&departure=2026-12-17&return=2026-12-20&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
       "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20BSL%20on%202026-12-17%20returning%202026-12-20&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/bsl/261217/261220/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=BSL&departure=2026-12-17&return=2026-12-20&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
@@ -54,7 +1007,7 @@
       ],
       "priceTotal": 360,
       "pricePerPerson": 180,
-      "link": "https://www.booking.com/hotel/ch/ruby-mimi-zurich.ro.html?checkin=2026-12-17&checkout=2026-12-20&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Ruby+Mimi+Hotel+Zurich+Z%C3%BCrich&checkin=2026-12-17&checkout=2026-12-20&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -66,7 +1019,7 @@
         "priceTotal": 360,
         "pricePerPerson": 180,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/ch/ruby-mimi-zurich.ro.html?checkin=2026-12-17&checkout=2026-12-20&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Ruby+Mimi+Hotel+Zurich+Z%C3%BCrich&checkin=2026-12-17&checkout=2026-12-20&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -86,7 +1039,7 @@
         "price": 269,
         "departureDate": "2026-12-11",
         "returnDate": "2026-12-14",
-        "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/BSL/2026-12-11/2026-12-14/2/0/0"
+        "link": "https://www.kiwi.com/deep?from=OTP&to=BSL&departure=2026-12-11&return=2026-12-14&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
       }
     ],
     "description": "Magia elvețiană a sărbătorilor pe malul Lacului Zürich! Descoperă faimosul Wienachtsdorf din fața Operei cu peste 100 de căsuțe alpine, cel mai mare târg acoperit din Europa din Gara Centrală, faimosul Singing Christmas Tree și savurează fondue de brânză și ciocolată elvețiană autentică.",
@@ -150,7 +1103,7 @@
       ],
       "priceTotal": 260,
       "pricePerPerson": 130,
-      "link": "https://www.booking.com/hotel/be/academie.ro.html?checkin=2026-12-18&checkout=2026-12-21&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Academie+Bruges&checkin=2026-12-18&checkout=2026-12-21&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -162,7 +1115,7 @@
         "priceTotal": 260,
         "pricePerPerson": 130,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/be/academie.ro.html?checkin=2026-12-18&checkout=2026-12-21&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Academie+Bruges&checkin=2026-12-18&checkout=2026-12-21&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -246,7 +1199,7 @@
       ],
       "priceTotal": 400,
       "pricePerPerson": 200,
-      "link": "https://www.booking.com/hotel/at/austria-trend-savoyen-vienna.ro.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Austria+Trend+Hotel+Savoyen+Vienna+Viena&checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -258,7 +1211,7 @@
         "priceTotal": 400,
         "pricePerPerson": 200,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/at/austria-trend-savoyen-vienna.ro.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Austria+Trend+Hotel+Savoyen+Vienna+Viena&checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -313,8 +1266,8 @@
       "route": "OTP – LCA (Direct Larnaca)",
       "price": 99,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
-      "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/LCA/2026-12-29/2027-01-02/2/0/0",
-      "directAirlineLink": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/LCA/2026-12-29/2027-01-02/2/0/0",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=LCA&departure=2026-12-29&return=2027-01-02&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
       "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20LCA%20on%202026-12-29%20returning%202027-01-02&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/lca/261229/270102/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=LCA&departure=2026-12-29&return=2027-01-02&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
@@ -342,7 +1295,7 @@
       ],
       "priceTotal": 300,
       "pricePerPerson": 150,
-      "link": "https://www.booking.com/hotel/cy/sun-hall.ro.html?checkin=2026-12-29&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Sun+Hall+Hotel+Larnaca&checkin=2026-12-29&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -354,7 +1307,7 @@
         "priceTotal": 300,
         "pricePerPerson": 150,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/cy/sun-hall.ro.html?checkin=2026-12-29&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Sun+Hall+Hotel+Larnaca&checkin=2026-12-29&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -374,7 +1327,7 @@
         "price": 265,
         "departureDate": "2026-12-30",
         "returnDate": "2027-01-03",
-        "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/LCA/2026-12-30/2027-01-03/2/0/0"
+        "link": "https://www.kiwi.com/deep?from=OTP&to=LCA&departure=2026-12-30&return=2027-01-03&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
       }
     ],
     "description": "Revelion blând și însorit la doar 2 ore de zbor din România! În Larnaca te bucuri de 19–20°C la prânz, taverne pe plajă cu meze cipriot, faimoșii flamingo roz de pe Lacul Sărat (doar iarna!) și focuri de artificii reflectate în Marea Mediterană.",
@@ -409,8 +1362,8 @@
       "route": "OTP – FMM (Direct Memmingen + Transfer Valea Paznaun)",
       "price": 59,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus (echipament schi opțional)",
-      "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/FMM/2027-01-17/2027-01-22/2/0/0",
-      "directAirlineLink": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/FMM/2027-01-17/2027-01-22/2/0/0",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=FMM&departure=2027-01-17&return=2027-01-22&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
       "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20FMM%20on%202027-01-17%20returning%202027-01-22&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/fmm/270117/270122/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=FMM&departure=2027-01-17&return=2027-01-22&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
@@ -438,7 +1391,7 @@
       ],
       "priceTotal": 620,
       "pricePerPerson": 310,
-      "link": "https://www.booking.com/hotel/at/solaria-ischgl.ro.html?checkin=2027-01-17&checkout=2027-01-22&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Solaria+Ischgl&checkin=2027-01-17&checkout=2027-01-22&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -450,7 +1403,7 @@
         "priceTotal": 620,
         "pricePerPerson": 310,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/at/solaria-ischgl.ro.html?checkin=2027-01-17&checkout=2027-01-22&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Solaria+Ischgl&checkin=2027-01-17&checkout=2027-01-22&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -470,7 +1423,7 @@
         "price": 385,
         "departureDate": "2027-01-24",
         "returnDate": "2027-01-29",
-        "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/FMM/2027-01-24/2027-01-29/2/0/0"
+        "link": "https://www.kiwi.com/deep?from=OTP&to=FMM&departure=2027-01-24&return=2027-01-29&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
       }
     ],
     "description": "Capitala europeană a schiului de înaltă altitudine (90% din domeniu se află între 2.000 și 2.872m)! Pe schiuri poți trece direct din Austria în stațiunea elvețiană duty-free Samnaun, te bucuri de cele mai rapide instalații pe cablu din Alpi și de o atmosferă après-ski de neuitat.",
@@ -505,8 +1458,8 @@
       "route": "OTP – BCN (Direct Barcelona + Transfer direct Andorra)",
       "price": 69,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
-      "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/BCN/2027-01-24/2027-01-29/2/0/0",
-      "directAirlineLink": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/BCN/2027-01-24/2027-01-29/2/0/0",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=BCN&departure=2027-01-24&return=2027-01-29&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
       "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20BCN%20on%202027-01-24%20returning%202027-01-29&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/bcn/270124/270129/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=BCN&departure=2027-01-24&return=2027-01-29&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
@@ -534,7 +1487,7 @@
       ],
       "priceTotal": 500,
       "pricePerPerson": 250,
-      "link": "https://www.booking.com/hotel/ad/magic-pas.ro.html?checkin=2027-01-24&checkout=2027-01-29&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Magic+Pas+Andorra&checkin=2027-01-24&checkout=2027-01-29&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -546,7 +1499,7 @@
         "priceTotal": 500,
         "pricePerPerson": 250,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/ad/magic-pas.ro.html?checkin=2027-01-24&checkout=2027-01-29&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Magic+Pas+Andorra&checkin=2027-01-24&checkout=2027-01-29&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -566,7 +1519,7 @@
         "price": 335,
         "departureDate": "2027-02-07",
         "returnDate": "2027-02-12",
-        "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/BCN/2027-02-07/2027-02-12/2/0/0"
+        "link": "https://www.kiwi.com/deep?from=OTP&to=BCN&departure=2027-02-07&return=2027-02-12&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
       }
     ],
     "description": "Cel mai mare domeniu schiabil din sudul Europei: 215 km de pârtii însorite în Munții Pirinei, cu peste 300 de zile de soare pe an! Combină schiul excelent cu relaxarea în celebrul complex termal Caldea și cumpărături fără taxe în Principatul Andorrei.",
@@ -630,7 +1583,7 @@
       ],
       "priceTotal": 450,
       "pricePerPerson": 225,
-      "link": "https://www.booking.com/hotel/id/alaya-ubud.ro.html?checkin=2027-03-03&checkout=2027-03-11&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Alaya+Resort+Ubud+Bali&checkin=2027-03-03&checkout=2027-03-11&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -642,7 +1595,7 @@
         "priceTotal": 450,
         "pricePerPerson": 225,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/id/alaya-ubud.ro.html?checkin=2027-03-03&checkout=2027-03-11&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Alaya+Resort+Ubud+Bali&checkin=2027-03-03&checkout=2027-03-11&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -726,7 +1679,7 @@
       ],
       "priceTotal": 520,
       "pricePerPerson": 260,
-      "link": "https://www.booking.com/hotel/cv/morabeza.ro.html?checkin=2027-02-08&checkout=2027-02-15&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Morabeza+Capul+Verde&checkin=2027-02-08&checkout=2027-02-15&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -738,7 +1691,7 @@
         "priceTotal": 520,
         "pricePerPerson": 260,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/cv/morabeza.ro.html?checkin=2027-02-08&checkout=2027-02-15&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Morabeza+Capul+Verde&checkin=2027-02-08&checkout=2027-02-15&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -793,8 +1746,8 @@
       "route": "OTP – SVQ (Direct Sevilia)",
       "price": 65,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
-      "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/SVQ/2027-03-19/2027-03-22/2/0/0",
-      "directAirlineLink": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/SVQ/2027-03-19/2027-03-22/2/0/0",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=SVQ&departure=2027-03-19&return=2027-03-22&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
       "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20SVQ%20on%202027-03-19%20returning%202027-03-22&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/svq/270319/270322/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=SVQ&departure=2027-03-19&return=2027-03-22&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
@@ -822,7 +1775,7 @@
       ],
       "priceTotal": 260,
       "pricePerPerson": 130,
-      "link": "https://www.booking.com/hotel/es/becquer.ro.html?checkin=2027-03-19&checkout=2027-03-22&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Becquer+Sevilla+Sevilia&checkin=2027-03-19&checkout=2027-03-22&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -834,7 +1787,7 @@
         "priceTotal": 260,
         "pricePerPerson": 130,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/es/becquer.ro.html?checkin=2027-03-19&checkout=2027-03-22&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Becquer+Sevilla+Sevilia&checkin=2027-03-19&checkout=2027-03-22&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -854,7 +1807,7 @@
         "price": 209,
         "departureDate": "2027-03-26",
         "returnDate": "2027-03-29",
-        "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/SVQ/2027-03-26/2027-03-29/2/0/0"
+        "link": "https://www.kiwi.com/deep?from=OTP&to=SVQ&departure=2027-03-26&return=2027-03-29&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
       }
     ],
     "description": "Martie este cea mai frumoasă lună din an pentru a vizita Sevilia: 24°C, soare plin și miros îmbătător de flori de portocal pe fiecare stradă! Admiră spectaculoasa Plaza de España, palatele maure Real Alcázar și bucură-te de seri vibrante de tapas și flamenco autentic în Triana.",
@@ -889,8 +1842,8 @@
       "route": "OTP – CPH (Direct Copenhaga Kastrup)",
       "price": 65,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
-      "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/CPH/2027-04-16/2027-04-19/2/0/0",
-      "directAirlineLink": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/CPH/2027-04-16/2027-04-19/2/0/0",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=CPH&departure=2027-04-16&return=2027-04-19&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
       "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20CPH%20on%202027-04-16%20returning%202027-04-19&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/cph/270416/270419/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=CPH&departure=2027-04-16&return=2027-04-19&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
@@ -918,7 +1871,7 @@
       ],
       "priceTotal": 320,
       "pricePerPerson": 160,
-      "link": "https://www.booking.com/hotel/dk/palacehotelcopenhagen.ro.html?checkin=2027-04-16&checkout=2027-04-19&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Scandic+Palace+Hotel+Copenhagen+Copenhaga&checkin=2027-04-16&checkout=2027-04-19&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -930,7 +1883,7 @@
         "priceTotal": 320,
         "pricePerPerson": 160,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/dk/palacehotelcopenhagen.ro.html?checkin=2027-04-16&checkout=2027-04-19&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Scandic+Palace+Hotel+Copenhagen+Copenhaga&checkin=2027-04-16&checkout=2027-04-19&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -950,7 +1903,7 @@
         "price": 239,
         "departureDate": "2027-04-23",
         "returnDate": "2027-04-26",
-        "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/CPH/2027-04-23/2027-04-26/2/0/0"
+        "link": "https://www.kiwi.com/deep?from=OTP&to=CPH&departure=2027-04-23&return=2027-04-26&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
       }
     ],
     "description": "Capitala mondială a fericirii și a designului scandinav! Plimbă-te printre casele colorate din portul Nyhavn, admiră cireșii înfloriți din parcul Bispebjerg, vizitează Palatul Amalienborg și Grădinile Tivoli și savurează faimoasele produse de patiserie daneze.",
@@ -1014,7 +1967,7 @@
       ],
       "priceTotal": 280,
       "pricePerPerson": 140,
-      "link": "https://www.booking.com/hotel/de/courtyard-munich-city-center.ro.html?checkin=2026-12-12&checkout=2026-12-15&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Courtyard+by+Marriott+Munich+City+Center+M%C3%BCnchen&checkin=2026-12-12&checkout=2026-12-15&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -1026,7 +1979,7 @@
         "priceTotal": 280,
         "pricePerPerson": 140,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/de/courtyard-munich-city-center.ro.html?checkin=2026-12-12&checkout=2026-12-15&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Courtyard+by+Marriott+Munich+City+Center+M%C3%BCnchen&checkin=2026-12-12&checkout=2026-12-15&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -1081,8 +2034,8 @@
       "route": "OTP – CGN (Direct Köln/Bonn)",
       "price": 59,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
-      "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/CGN/2026-12-11/2026-12-14/2/0/0",
-      "directAirlineLink": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/CGN/2026-12-11/2026-12-14/2/0/0",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=CGN&departure=2026-12-11&return=2026-12-14&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
       "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20CGN%20on%202026-12-11%20returning%202026-12-14&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/cgn/261211/261214/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=CGN&departure=2026-12-11&return=2026-12-14&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
@@ -1110,7 +2063,7 @@
       ],
       "priceTotal": 260,
       "pricePerPerson": 130,
-      "link": "https://www.booking.com/hotel/de/maritim-koeln.ro.html?checkin=2026-12-11&checkout=2026-12-14&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Maritim+Hotel+K%C3%B6ln&checkin=2026-12-11&checkout=2026-12-14&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -1122,7 +2075,7 @@
         "priceTotal": 260,
         "pricePerPerson": 130,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/de/maritim-koeln.ro.html?checkin=2026-12-11&checkout=2026-12-14&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Maritim+Hotel+K%C3%B6ln&checkin=2026-12-11&checkout=2026-12-14&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -1142,7 +2095,7 @@
         "price": 199,
         "departureDate": "2026-12-17",
         "returnDate": "2026-12-20",
-        "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/CGN/2026-12-17/2026-12-20/2/0/0"
+        "link": "https://www.kiwi.com/deep?from=OTP&to=CGN&departure=2026-12-17&return=2026-12-20&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
       }
     ],
     "description": "Unul dintre cele mai spectaculoase orașe de Crăciun din Europa, cu 7 piețe tematice conectate de un trenuleț festiv! Admiră bradul imens de sub arcadele gotice ale Domului din Köln, patinează pe patinoarul uriaș din Heumarkt și vizitează târgul portuar de lângă Muzeul Ciocolatei.",
@@ -1177,8 +2130,8 @@
       "route": "OTP – LIS (Direct Lisabona)",
       "price": 159,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
-      "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/LIS/2026-12-29/2027-01-02/2/0/0",
-      "directAirlineLink": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/LIS/2026-12-29/2027-01-02/2/0/0",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=LIS&departure=2026-12-29&return=2027-01-02&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
       "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20LIS%20on%202026-12-29%20returning%202027-01-02&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/lis/261229/270102/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=LIS&departure=2026-12-29&return=2027-01-02&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
@@ -1206,7 +2159,7 @@
       ],
       "priceTotal": 380,
       "pricePerPerson": 190,
-      "link": "https://www.booking.com/hotel/pt/hffenixlisboa.ro.html?checkin=2026-12-29&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=HF+F%C3%A9nix+Lisboa+Lisabona&checkin=2026-12-29&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -1218,7 +2171,7 @@
         "priceTotal": 380,
         "pricePerPerson": 190,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/pt/hffenixlisboa.ro.html?checkin=2026-12-29&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=HF+F%C3%A9nix+Lisboa+Lisabona&checkin=2026-12-29&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -1238,7 +2191,7 @@
         "price": 369,
         "departureDate": "2026-12-30",
         "returnDate": "2027-01-03",
-        "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/LIS/2026-12-30/2027-01-03/2/0/0"
+        "link": "https://www.kiwi.com/deep?from=OTP&to=LIS&departure=2026-12-30&return=2027-01-03&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
       }
     ],
     "description": "Întâmpină Anul Nou 2027 la temperaturi blânde de primăvară (16–18°C) pe malul Oceanului Atlantic! Lisabona organizează concerte gratuite și un show pirotehnic grandios în Praça do Comércio, completat de plimbări cu tramvaiul galben 28, seri de Fado în Alfama și o excursie de o zi la palatele din Sintra.",
@@ -1295,7 +2248,7 @@
       ],
       "priceTotal": 338,
       "pricePerPerson": 169,
-      "link": "https://www.booking.com/hotel/hu/danubiushotelastoria.ro.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Danubius+Hotel+Astoria+City+Center+Budapesta&checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -1307,7 +2260,7 @@
         "priceTotal": 338,
         "pricePerPerson": 169,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/hu/danubiushotelastoria.ro.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Danubius+Hotel+Astoria+City+Center+Budapesta&checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -1362,8 +2315,8 @@
       "route": "OTP – FMM (Direct Memmingen / Alpii Bavarezi)",
       "price": 55,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus (echipament sportiv opțional)",
-      "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/FMM/2027-01-24/2027-01-29/2/0/0",
-      "directAirlineLink": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/FMM/2027-01-24/2027-01-29/2/0/0",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=FMM&departure=2027-01-24&return=2027-01-29&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
       "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20FMM%20on%202027-01-24%20returning%202027-01-29&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/fmm/270124/270129/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=FMM&departure=2027-01-24&return=2027-01-29&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
@@ -1391,7 +2344,7 @@
       ],
       "priceTotal": 580,
       "pricePerPerson": 290,
-      "link": "https://www.booking.com/hotel/at/albona-st-anton.ro.html?checkin=2027-01-24&checkout=2027-01-29&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Garni+Albona+St.+Anton+St.+Anton+am+Arlberg&checkin=2027-01-24&checkout=2027-01-29&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -1403,7 +2356,7 @@
         "priceTotal": 580,
         "pricePerPerson": 290,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/at/albona-st-anton.ro.html?checkin=2027-01-24&checkout=2027-01-29&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Garni+Albona+St.+Anton+St.+Anton+am+Arlberg&checkin=2027-01-24&checkout=2027-01-29&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -1423,7 +2376,7 @@
         "price": 359,
         "departureDate": "2027-01-31",
         "returnDate": "2027-02-05",
-        "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/FMM/2027-01-31/2027-02-05/2/0/0"
+        "link": "https://www.kiwi.com/deep?from=OTP&to=FMM&departure=2027-01-31&return=2027-02-05&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
       }
     ],
     "description": "Cel mai mare domeniu schiabil conectat din Austria (Ski Arlberg — peste 300 km de pârtii impecabile și 200 km de freeride)! St. Anton combină zăpada garantată până primăvara, instalațiile ultra-moderne și legendarul après-ski tirolez de la MooserWirt și Krazy Kanguruh.",
@@ -1487,7 +2440,7 @@
       ],
       "priceTotal": 540,
       "pricePerPerson": 270,
-      "link": "https://www.booking.com/hotel/it/blitzburg.ro.html?checkin=2027-02-06&checkout=2027-02-11&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Blitzburg+Brunico+Kronplatz+%2F+Plan+de+Corones&checkin=2027-02-06&checkout=2027-02-11&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -1499,7 +2452,7 @@
         "priceTotal": 540,
         "pricePerPerson": 270,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/it/blitzburg.ro.html?checkin=2027-02-06&checkout=2027-02-11&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Blitzburg+Brunico+Kronplatz+%2F+Plan+de+Corones&checkin=2027-02-06&checkout=2027-02-11&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -1583,7 +2536,7 @@
       ],
       "priceTotal": 560,
       "pricePerPerson": 280,
-      "link": "https://www.booking.com/hotel/mv/kaani-palm-beach.ro.html?checkin=2027-02-15&checkout=2027-02-22&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Kaani+Palm+Beach+Maldive&checkin=2027-02-15&checkout=2027-02-22&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -1595,7 +2548,7 @@
         "priceTotal": 560,
         "pricePerPerson": 280,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/mv/kaani-palm-beach.ro.html?checkin=2027-02-15&checkout=2027-02-22&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Kaani+Palm+Beach+Maldive&checkin=2027-02-15&checkout=2027-02-22&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -1679,7 +2632,7 @@
       ],
       "priceTotal": 470,
       "pricePerPerson": 235,
-      "link": "https://www.booking.com/hotel/es/barcelo-la-galeon.ro.html?checkin=2027-01-25&checkout=2027-01-31&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Barcel%C3%B3+Teguise+Beach+-+Lanzarote&checkin=2027-01-25&checkout=2027-01-31&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -1691,7 +2644,7 @@
         "priceTotal": 470,
         "pricePerPerson": 235,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/es/barcelo-la-galeon.ro.html?checkin=2027-01-25&checkout=2027-01-31&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Barcel%C3%B3+Teguise+Beach+-+Lanzarote&checkin=2027-01-25&checkout=2027-01-31&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -1746,8 +2699,8 @@
       "route": "OTP – EIN (Direct Eindhoven + Tren/Bus 1h15 Amsterdam Centraal)",
       "price": 69,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
-      "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/EIN/2027-03-26/2027-03-29/2/0/0",
-      "directAirlineLink": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/EIN/2027-03-26/2027-03-29/2/0/0",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=EIN&departure=2027-03-26&return=2027-03-29&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
       "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20EIN%20on%202027-03-26%20returning%202027-03-29&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/ein/270326/270329/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=EIN&departure=2027-03-26&return=2027-03-29&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
@@ -1775,7 +2728,7 @@
       ],
       "priceTotal": 320,
       "pricePerPerson": 160,
-      "link": "https://www.booking.com/hotel/nl/mercier.ro.html?checkin=2027-03-26&checkout=2027-03-29&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Mercier+Amsterdam&checkin=2027-03-26&checkout=2027-03-29&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -1787,7 +2740,7 @@
         "priceTotal": 320,
         "pricePerPerson": 160,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/nl/mercier.ro.html?checkin=2027-03-26&checkout=2027-03-29&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Mercier+Amsterdam&checkin=2027-03-26&checkout=2027-03-29&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -1807,7 +2760,7 @@
         "price": 245,
         "departureDate": "2027-04-02",
         "returnDate": "2027-04-05",
-        "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/EIN/2027-04-02/2027-04-05/2/0/0"
+        "link": "https://www.kiwi.com/deep?from=OTP&to=EIN&departure=2027-04-02&return=2027-04-05&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
       }
     ],
     "description": "Prinde deschiderea spectaculosului sezon al lalelelor la Grădinile Keukenhof (peste 7 milioane de flori înflorite)! Combină o croazieră pe canalele din Amsterdam, muzeele Van Gogh și Rijksmuseum și plimbările pe bicicletă printre morile de vânt din Zaanse Schans.",
@@ -1871,7 +2824,7 @@
       ],
       "priceTotal": 240,
       "pricePerPerson": 120,
-      "link": "https://www.booking.com/hotel/pt/eurostars-porto-centro.ro.html?checkin=2027-03-19&checkout=2027-03-22&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Eurostars+Porto+Centro&checkin=2027-03-19&checkout=2027-03-22&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -1883,7 +2836,7 @@
         "priceTotal": 240,
         "pricePerPerson": 120,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/pt/eurostars-porto-centro.ro.html?checkin=2027-03-19&checkout=2027-03-22&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Eurostars+Porto+Centro&checkin=2027-03-19&checkout=2027-03-22&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -2029,9 +2982,9 @@
       "route": "OTP – VLC (Direct Valencia)",
       "price": 65,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
-      "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/VLC/2027-03-05/2027-03-08/2/0/0",
-      "directAirlineLink": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/VLC/2027-03-05/2027-03-08/2/0/0",
-      "googleFlightsLink": "https://www.google.com/search?q=zboruri+Bucuresti+Valencia+5+-+8+Martie+2027",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=VLC&departure=2027-03-05&return=2027-03-08&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20VLC%20on%202027-03-05%20returning%202027-03-08&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/vlc/270305/270308/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=VLC&departure=2027-03-05&return=2027-03-08&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
       "momondoLink": "https://www.momondo.ro/flight-search/OTP-VLC/2027-03-05/2027-03-08/2adults",
@@ -2058,7 +3011,7 @@
       ],
       "priceTotal": 230,
       "pricePerPerson": 115,
-      "link": "https://www.booking.com/hotel/es/primus-valencia.ro.html?checkin=2027-03-05&checkout=2027-03-08&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Primus+Valencia&checkin=2027-03-05&checkout=2027-03-08&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -2070,7 +3023,7 @@
         "priceTotal": 230,
         "pricePerPerson": 115,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/es/primus-valencia.ro.html?checkin=2027-03-05&checkout=2027-03-08&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Primus+Valencia&checkin=2027-03-05&checkout=2027-03-08&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -2090,7 +3043,7 @@
         "price": 199,
         "departureDate": "2027-03-12",
         "returnDate": "2027-03-15",
-        "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/VLC/2027-03-12/2027-03-15/2/0/0"
+        "link": "https://www.kiwi.com/deep?from=OTP&to=VLC&departure=2027-03-12&return=2027-03-15&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
       }
     ],
     "description": "Orașul soarelui mediteranean, al arhitecturii futuriste semnate de Santiago Calatrava și al adevăratei Paella Valenciana! Grădinile Turia de 9 km, plaja largă Malvarrosa și atmosfera efervescentă fac din Valencia evadarea perfectă de primăvară.",
@@ -2127,7 +3080,7 @@
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-12&dateIn=2027-03-15&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=PSA",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-12&dateIn=2027-03-15&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=PSA",
-      "googleFlightsLink": "https://www.google.com/search?q=zboruri+Bucuresti+Pisa+Florența+12+-+15+Martie+2027",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20PSA%20on%202027-03-12%20returning%202027-03-15&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/psa/270312/270315/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=PSA&departure=2027-03-12&return=2027-03-15&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
       "momondoLink": "https://www.momondo.ro/flight-search/OTP-PSA/2027-03-12/2027-03-15/2adults",
@@ -2154,7 +3107,7 @@
       ],
       "priceTotal": 276,
       "pricePerPerson": 138,
-      "link": "https://www.booking.com/hotel/it/ambasciatori.ro.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=c-hotels+Ambasciatori+Floren%C8%9Ba&checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -2166,7 +3119,7 @@
         "priceTotal": 276,
         "pricePerPerson": 138,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/it/ambasciatori.ro.html?checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=c-hotels+Ambasciatori+Floren%C8%9Ba&checkin=2027-03-12&checkout=2027-03-15&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -2223,7 +3176,7 @@
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus",
       "link": "https://www.kiwi.com/deep?from=OTP&to=FUE&departure=2027-01-21&return=2027-01-27&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
       "directAirlineLink": "https://www.ryanair.com",
-      "googleFlightsLink": "https://www.google.com/search?q=zboruri+Bucuresti+Fuerteventura+21+-+27+Ianuarie+2027",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20FUE%20on%202027-01-21%20returning%202027-01-27&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/fue/270121/270127/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=FUE&departure=2027-01-21&return=2027-01-27&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
       "momondoLink": "https://www.momondo.ro/flight-search/OTP-FUE/2027-01-21/2027-01-27/2adults",
@@ -2250,7 +3203,7 @@
       ],
       "priceTotal": 430,
       "pricePerPerson": 215,
-      "link": "https://www.booking.com/hotel/es/suite-hotel-atlantis-fuerteventura-resort.ro.html?checkin=2027-01-21&checkout=2027-01-27&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Alua+Suites+Fuerteventura&checkin=2027-01-21&checkout=2027-01-27&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -2262,7 +3215,7 @@
         "priceTotal": 430,
         "pricePerPerson": 215,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/es/suite-hotel-atlantis-fuerteventura-resort.ro.html?checkin=2027-01-21&checkout=2027-01-27&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Alua+Suites+Fuerteventura&checkin=2027-01-21&checkout=2027-01-27&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -2319,7 +3272,7 @@
       "baggageInfo": "Bagaj de mână + bagaj de cală inclus",
       "link": "https://www.kiwi.com/deep?from=OTP&to=HKT&departure=2027-02-18&return=2027-02-26&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
       "directAirlineLink": "https://www.qatarairways.com",
-      "googleFlightsLink": "https://www.google.com/search?q=zboruri+Bucuresti+Phuket+18+-+26+Februarie+2027",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20HKT%20on%202027-02-18%20returning%202027-02-26&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/hkt/270218/270226/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=HKT&departure=2027-02-18&return=2027-02-26&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
       "momondoLink": "https://www.momondo.ro/flight-search/OTP-HKT/2027-02-18/2027-02-26/2adults",
@@ -2346,7 +3299,7 @@
       ],
       "priceTotal": 430,
       "pricePerPerson": 215,
-      "link": "https://www.booking.com/hotel/th/the-nature-phuket.ro.html?checkin=2027-02-19&checkout=2027-02-26&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=The+Nature+Phuket+Beach+Resort&checkin=2027-02-19&checkout=2027-02-26&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -2358,7 +3311,7 @@
         "priceTotal": 430,
         "pricePerPerson": 215,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/th/the-nature-phuket.ro.html?checkin=2027-02-19&checkout=2027-02-26&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=The+Nature+Phuket+Beach+Resort&checkin=2027-02-19&checkout=2027-02-26&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -2413,9 +3366,9 @@
       "route": "OTP – DWC / DXB (Direct)",
       "price": 219,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
-      "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/DWC/2026-12-29/2027-01-03/2/0/0",
-      "directAirlineLink": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/DWC/2026-12-29/2027-01-03/2/0/0",
-      "googleFlightsLink": "https://www.google.com/search?q=zboruri+Bucuresti+Dubai+29+Decembrie+2026+-+3+Ianuarie+2027",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=DWC&departure=2026-12-29&return=2027-01-03&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20DWC%20on%202026-12-29%20returning%202027-01-03&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/dwc/261229/270103/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=DWC&departure=2026-12-29&return=2027-01-03&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
       "momondoLink": "https://www.momondo.ro/flight-search/OTP-DWC/2026-12-29/2027-01-03/2adults",
@@ -2442,7 +3395,7 @@
       ],
       "priceTotal": 540,
       "pricePerPerson": 270,
-      "link": "https://www.booking.com/hotel/ae/millennium-place-dubai-marina.ro.html?checkin=2026-12-29&checkout=2027-01-03&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Millennium+Place+Dubai+Marina&checkin=2026-12-29&checkout=2027-01-03&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -2454,7 +3407,7 @@
         "priceTotal": 540,
         "pricePerPerson": 270,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/ae/millennium-place-dubai-marina.ro.html?checkin=2026-12-29&checkout=2027-01-03&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Millennium+Place+Dubai+Marina&checkin=2026-12-29&checkout=2027-01-03&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -2474,7 +3427,7 @@
         "price": 510,
         "departureDate": "2026-12-28",
         "returnDate": "2027-01-02",
-        "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/DWC/2026-12-28/2027-01-02/2/0/0"
+        "link": "https://www.kiwi.com/deep?from=OTP&to=DWC&departure=2026-12-28&return=2027-01-02&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687"
       }
     ],
     "description": "Spectacolul mondial al artificiilor de Anul Nou în metropola viitorului! Zbor direct din București și 5 nopți într-una dintre cele mai vibrante locații din lume, Dubai Marina, la 26°C, cu plajă, zgârie-nori luxoși și shopping de top.",
@@ -2509,9 +3462,9 @@
       "route": "OTP – PRG (Direct Praga Václav Havel)",
       "price": 135,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
-      "link": "https://www.google.com/search?q=zboruri+Bucuresti+Praga+30+Decembrie+2026+-+3+Ianuarie+2027",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=PRG&departure=2026-12-30&return=2027-01-03&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
       "directAirlineLink": "https://www.tarom.ro",
-      "googleFlightsLink": "https://www.google.com/search?q=zboruri+Bucuresti+Praga+30+Decembrie+2026+-+3+Ianuarie+2027",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20PRG%20on%202026-12-30%20returning%202027-01-03&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/prg/261230/270103/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=PRG&departure=2026-12-30&return=2027-01-03&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
       "momondoLink": "https://www.momondo.ro/flight-search/OTP-PRG/2026-12-30/2027-01-03/2adults",
@@ -2538,7 +3491,7 @@
       ],
       "priceTotal": 370,
       "pricePerPerson": 185,
-      "link": "https://www.booking.com/hotel/cz/grand-majestic-plaza.ro.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Grand+Majestic+Hotel+Prague+Praga&checkin=2026-12-30&checkout=2027-01-03&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -2550,7 +3503,7 @@
         "priceTotal": 370,
         "pricePerPerson": 185,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/cz/grand-majestic-plaza.ro.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Grand+Majestic+Hotel+Prague+Praga&checkin=2026-12-30&checkout=2027-01-03&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -2627,7 +3580,7 @@
       ],
       "priceTotal": 390,
       "pricePerPerson": 195,
-      "link": "https://www.booking.com/hotel/rs/grand-kopaonik.ro.html?checkin=2027-02-04&checkout=2027-02-08&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Grand+Hotel+%26+Spa+Kopaonik+Mun%C8%9Bii+Kopaonik&checkin=2027-02-04&checkout=2027-02-08&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -2639,7 +3592,7 @@
         "priceTotal": 390,
         "pricePerPerson": 195,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/rs/grand-kopaonik.ro.html?checkin=2027-02-04&checkout=2027-02-08&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Grand+Hotel+%26+Spa+Kopaonik+Mun%C8%9Bii+Kopaonik&checkin=2027-02-04&checkout=2027-02-08&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -2696,7 +3649,7 @@
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-20&dateIn=2027-01-25&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=BGY",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-20&dateIn=2027-01-25&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=BGY",
-      "googleFlightsLink": "https://www.google.com/search?q=zboruri+Bucuresti+Milano+Bergamo+20+-+25+Ianuarie+2027",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20BGY%20on%202027-01-20%20returning%202027-01-25&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/bgy/270120/270125/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=BGY&departure=2027-01-20&return=2027-01-25&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
       "momondoLink": "https://www.momondo.ro/flight-search/OTP-BGY/2027-01-20/2027-01-25/2adults",
@@ -2723,7 +3676,7 @@
       ],
       "priceTotal": 560,
       "pricePerPerson": 280,
-      "link": "https://www.booking.com/hotel/it/garni-planaces.ro.html?checkin=2027-01-20&checkout=2027-01-25&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Garni+Planaces+Ortisei+Val+Gardena&checkin=2027-01-20&checkout=2027-01-25&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -2735,7 +3688,7 @@
         "priceTotal": 560,
         "pricePerPerson": 280,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/it/garni-planaces.ro.html?checkin=2027-01-20&checkout=2027-01-25&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Garni+Planaces+Ortisei+Val+Gardena&checkin=2027-01-20&checkout=2027-01-25&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -2790,9 +3743,9 @@
       "route": "OTP – MUC (Direct Munchen + Tren 1h15 direct Salzburg)",
       "price": 75,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
-      "link": "https://www.google.com/search?q=zboruri+Bucuresti+Munchen+11+-+14+Decembrie+2026",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=MUC&departure=2026-12-11&return=2026-12-14&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
       "directAirlineLink": "https://hisky.aero/ro",
-      "googleFlightsLink": "https://www.google.com/search?q=zboruri+Bucuresti+Munchen+11+-+14+Decembrie+2026",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20MUC%20on%202026-12-11%20returning%202026-12-14&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/muc/261211/261214/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=MUC&departure=2026-12-11&return=2026-12-14&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
       "momondoLink": "https://www.momondo.ro/flight-search/OTP-MUC/2026-12-11/2026-12-14/2adults",
@@ -2819,7 +3772,7 @@
       ],
       "priceTotal": 270,
       "pricePerPerson": 135,
-      "link": "https://www.booking.com/hotel/at/crowne-plaza-salzburg.ro.html?checkin=2026-12-11&checkout=2026-12-14&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=IMLAUER+Hotel+Pitter+Salzburg&checkin=2026-12-11&checkout=2026-12-14&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -2831,7 +3784,7 @@
         "priceTotal": 270,
         "pricePerPerson": 135,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/at/crowne-plaza-salzburg.ro.html?checkin=2026-12-11&checkout=2026-12-14&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=IMLAUER+Hotel+Pitter+Salzburg&checkin=2026-12-11&checkout=2026-12-14&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -2870,9 +3823,9 @@
     "originCity": "București",
     "originCode": "OTP",
     "destinationCode": "TLL",
-    "dates": "4 – 7 Decembrie 2026",
-    "departureDate": "2026-12-04",
-    "returnDate": "2026-12-07",
+    "dates": "18 – 21 Decembrie 2026",
+    "departureDate": "2026-12-18",
+    "returnDate": "2026-12-21",
     "nights": 3,
     "category": "Târguri de Crăciun",
     "badge": "🎄 Cel Mai Frumos Târg Medieval din Europa",
@@ -2886,12 +3839,12 @@
       "route": "OTP – TLL (Conexiune optimă)",
       "price": 89,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
-      "link": "https://www.kiwi.com/deep?from=OTP&to=TLL&departure=2026-12-04&return=2026-12-07&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=TLL&departure=2026-12-18&return=2026-12-21&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
       "directAirlineLink": "https://www.airbaltic.com/ro-RO/index",
-      "googleFlightsLink": "https://www.google.com/search?q=zboruri+Bucuresti+Tallinn+4+-+7+Decembrie+2026",
-      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/tll/261204/261207/?adultsv2=2",
-      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=TLL&departure=2026-12-04&return=2026-12-07&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
-      "momondoLink": "https://www.momondo.ro/flight-search/OTP-TLL/2026-12-04/2026-12-07/2adults",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20TLL%20on%202026-12-18%20returning%202026-12-21&curr=EUR&hl=ro",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/tll/261218/261221/?adultsv2=2",
+      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=TLL&departure=2026-12-18&return=2026-12-21&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "momondoLink": "https://www.momondo.ro/flight-search/OTP-TLL/2026-12-18/2026-12-21/2adults",
       "isConnecting": true
     },
     "alternativeAirlines": [
@@ -2915,7 +3868,7 @@
       ],
       "priceTotal": 210,
       "pricePerPerson": 105,
-      "link": "https://www.booking.com/hotel/ee/l-ermitage.ro.html?checkin=2026-12-04&checkout=2026-12-07&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+L%27Ermitage+Tallinn&checkin=2026-12-04&checkout=2026-12-07&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -2927,7 +3880,7 @@
         "priceTotal": 210,
         "pricePerPerson": 105,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/hotel/ee/l-ermitage.ro.html?checkin=2026-12-04&checkout=2026-12-07&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+L%27Ermitage+Tallinn&checkin=2026-12-04&checkout=2026-12-07&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -2982,8 +3935,8 @@
       "route": "OTP – PRG (Direct)",
       "price": 65,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus sub scaun",
-      "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/PRG/2026-12-10/2026-12-13/2/0/0",
-      "directAirlineLink": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/PRG/2026-12-10/2026-12-13/2/0/0",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=PRG&departure=2026-12-10&return=2026-12-13&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
       "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20PRG%20on%202026-12-10%20returning%202026-12-13&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/prg/261210/261213/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=PRG&departure=2026-12-10&return=2026-12-13&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
@@ -3062,8 +4015,8 @@
       "route": "OTP – FMM (Direct) + Shuttle Tirol",
       "price": 49,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus sub scaun",
-      "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/FMM/2027-01-22/2027-01-26/2/0/0",
-      "directAirlineLink": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/FMM/2027-01-22/2027-01-26/2/0/0",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=FMM&departure=2027-01-22&return=2027-01-26&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
       "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20FMM%20on%202027-01-22%20returning%202027-01-26&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/fmm/270122/270126/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=FMM&departure=2027-01-22&return=2027-01-26&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
@@ -3219,8 +4172,8 @@
       "route": "OTP – BCN (Direct)",
       "price": 125,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus sub scaun",
-      "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/BCN/2026-12-30/2027-01-03/2/0/0",
-      "directAirlineLink": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/BCN/2026-12-30/2027-01-03/2/0/0",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=BCN&departure=2026-12-30&return=2027-01-03&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro",
       "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20BCN%20on%202026-12-30%20returning%202027-01-03&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/bcn/261230/270103/?adultsv2=2",
       "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=BCN&departure=2026-12-30&return=2027-01-03&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
@@ -3453,9 +4406,9 @@
     "originCity": "București",
     "originCode": "OTP",
     "destinationCode": "BSL",
-    "dates": "4 – 7 Decembrie 2026",
-    "departureDate": "2026-12-04",
-    "returnDate": "2026-12-07",
+    "dates": "18 – 21 Decembrie 2026",
+    "departureDate": "2026-12-18",
+    "returnDate": "2026-12-21",
     "nights": 3,
     "category": "Târguri de Crăciun",
     "badge": "⭐ Capitala Europeană a Crăciunului",
@@ -3469,11 +4422,11 @@
       "route": "OTP – BSL (Direct)",
       "price": 65,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus sub scaun",
-      "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/BSL/2026-12-04/2026-12-07/2/0/0",
-      "directAirlineLink": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/BSL/2026-12-04/2026-12-07/2/0/0",
-      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20BSL%20on%202026-12-04%20returning%202026-12-07&curr=EUR&hl=ro",
-      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/bsl/261204/261207/?adultsv2=2",
-      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=BSL&departure=2026-12-04&return=2026-12-07&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
+      "link": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/BSL/2026-12-18/2026-12-21/2/0/0",
+      "directAirlineLink": "https://www.wizzair.com/ro-ro/booking/select-flight/OTP/BSL/2026-12-18/2026-12-21/2/0/0",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20BSL%20on%202026-12-18%20returning%202026-12-21&curr=EUR&hl=ro",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/bsl/261218/261221/?adultsv2=2",
+      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=BSL&departure=2026-12-18&return=2026-12-21&passengers=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687",
       "isConnecting": false
     },
     "hotel": {

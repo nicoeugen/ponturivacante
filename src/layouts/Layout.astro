@@ -8,13 +8,43 @@ interface Props {
   title: string;
   description?: string;
   image?: string;
+  ogType?: string;
 }
 
 const { 
   title, 
-  description = "Călătorește pe cont propriu la jumătate de preț: oferte verificate de zbor low-cost + cazare, city break-uri europene, destinații exotice, schi, croaziere și cabane în România. Calculator live de buget pe fiecare ofertă.",
-  image = "https://ponturivacante.ro/og-image.jpg?v=2"
+  description = "Vacanțe pe cont propriu la jumătate de preț: zboruri low-cost + cazări 4★ verificate, city break-uri, schi, exotice, croaziere și cabane în România.",
+  image = "https://ponturivacante.ro/og-image.jpg?v=2",
+  ogType = "website"
 } = Astro.props;
+
+const trimWords = (str: string, maxLen: number) => {
+  const clean = (str || '').replace(/\s+/g, ' ').trim();
+  if (clean.length <= maxLen) return clean;
+  const cut = clean.slice(0, maxLen - 1);
+  const lastSpace = cut.lastIndexOf(' ');
+  return (lastSpace > maxLen * 0.55 ? cut.slice(0, lastSpace) : cut).replace(/[:,\-–—(]+$/, '').trim() + '…';
+};
+
+const seoTitle = (() => {
+  const raw = (title || 'PonturiVacanțe').replace(/\s+/g, ' ').trim();
+  const brand = ' — PonturiVacanțe';
+  const hasBrand = raw.toLowerCase().includes('ponturivacanțe') || raw.toLowerCase().includes('ponturivacante');
+  if (!hasBrand && raw.length + brand.length <= 64) {
+    return `${raw}${brand}`;
+  }
+  if (raw.length <= 64) return raw;
+  // Preserve trailing price tag like " — 175€" when trimming offer titles
+  const priceMatch = raw.match(/(\s*[—\-|]\s*\d+\s*€)$/);
+  if (priceMatch) {
+    const suffix = priceMatch[1];
+    const base = raw.slice(0, raw.length - suffix.length);
+    return `${trimWords(base, 64 - suffix.length)}${suffix}`;
+  }
+  return trimWords(raw, 64);
+})();
+
+const seoDescription = trimWords(description, 156);
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://ponturivacante.ro');
 
@@ -48,37 +78,39 @@ const structuredData = {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="theme-color" content="#e11d48" />
     <meta name="generator" content={Astro.generator} />
 
     <!-- SEO Meta Tags -->
-    <title>{title} — PonturiVacanțe</title>
-    <meta name="description" content={description} />
+    <title>{seoTitle}</title>
+    <meta name="description" content={seoDescription} />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="canonical" href={canonicalURL} />
     <link rel="alternate" type="application/rss+xml" title="PonturiVacanțe RSS Feed" href="/rss.xml" />
 
     <!-- Open Graph / Facebook / WhatsApp -->
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:url" content={canonicalURL} />
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
+    <meta property="og:title" content={seoTitle} />
+    <meta property="og:description" content={seoDescription} />
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:secure_url" content={ogImage} />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="PonturiVacanțe — Călătorește pe cont propriu la jumătate de preț" />
+    <meta property="og:image:alt" content={seoTitle} />
     <meta property="og:site_name" content="PonturiVacanțe" />
     <meta property="og:locale" content="ro_RO" />
     <link rel="image_src" href={ogImage} />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:title" content={seoTitle} />
+    <meta name="twitter:description" content={seoDescription} />
     <meta name="twitter:image" content={ogImage} />
 
     <!-- Schema.org JSON-LD -->

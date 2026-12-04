@@ -33,9 +33,10 @@ interface Props {
       pricePerPerson: number;
     }>;
   };
+  eager?: boolean;
 }
 
-const { deal } = Astro.props;
+const { deal, eager = false } = Astro.props;
 
 // Multi-category categorization tags for cross-filtering
 const categoryTags = (() => {
@@ -116,7 +117,11 @@ const isCar = deal.transportType === 'car' ||
       <img 
         src={deal.image} 
         alt={deal.destination}
-        loading="lazy"
+        loading={eager ? "eager" : "lazy"}
+        decoding={eager ? "sync" : "async"}
+        fetchpriority={eager ? "high" : "auto"}
+        width="600"
+        height="340"
         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
       />
       <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent"></div>

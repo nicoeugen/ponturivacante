@@ -1,11 +1,59 @@
 ---
 import Layout from '../layouts/Layout.astro';
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "De ce sunt prețurile atât de mici comparativ cu o agenție?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Agențiile de turism adaugă comisioane de intermediere și costuri operaționale. În modelul DIY (pe cont propriu), cumperi biletul direct de la compania aeriană low-cost (Wizz Air, Ryanair) la prețul de bază și rezervi hotelul direct pe Booking.com, fără intermediari."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ce fac dacă prețul zborului s-a modificat când dau click?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Companiile aeriene actualizează tarifele în timp real în funcție de locurile rămase. Îți recomandăm să urmărești canalele noastre de Telegram și WhatsApp pentru a prinde ofertele chiar la publicare sau să verifici datele alternative."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ce bagaj este inclus în prețul afișat?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Prețul de bază include întotdeauna bagajul mic de mână gratuit (rucsac 40x30x20 cm sau 40x25x20 cm) sub scaun. Trollerul de cabină sau bagajul de cală pot fi adăugate opțional la check-out."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Cum procedez cu rezervarea cazării?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Apeși butonul de rezervare cazare, ești direcționat pe Booking.com sau Agoda cu datele pre-completate și finalizezi rezervarea direct cu contul tău. Multe unități oferă anulare gratuită sau plată la proprietate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pot călători singur sau cu copiii?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da! Pe pagina fiecărei oferte există comutatorul Duo vs Solo care calculează tariful pentru un singur călător, iar pe Booking poți selecta camere triple sau suite de familie."
+      }
+    }
+  ]
+};
 ---
 
 <Layout 
-  title="Întrebări Frecvente (FAQ) — Cum funcționează ofertele"
+  title="Întrebări Frecvente (FAQ) — Vacanțe pe Cont Propriu"
   description="Tot ce trebuie să știi despre rezervarea vacanțelor DIY: bilete de avion, bagaje, cazare pe Booking și fluctuația tarifelor."
 >
+  <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />
   <div class="max-w-3xl mx-auto px-4 sm:px-6 py-12">
     <div class="text-center mb-12">
       <span class="text-rose-500 font-extrabold text-xs uppercase tracking-wider">Ghidul Călătorului Isteț</span>

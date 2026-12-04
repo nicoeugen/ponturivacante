@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import CommunityBanner from '../../components/CommunityBanner.astro';
+import ShareBar from '../../components/ShareBar.astro';
 import cruises from '../../../data/cruises.json';
 
 export async function getStaticPaths() {
@@ -11,6 +12,33 @@ export async function getStaticPaths() {
 }
 
 const { cruise } = Astro.props;
+const canonicalCruiseUrl = `https://ponturivacante.ro/croaziere/${cruise.slug}/`;
+const cruiseJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": cruise.title,
+  "description": cruise.description,
+  "image": cruise.image,
+  "brand": { "@type": "Brand", "name": cruise.cruiseLine || "PonturiVacanțe" },
+  "category": "Croaziere",
+  "offers": {
+    "@type": "Offer",
+    "url": canonicalCruiseUrl,
+    "priceCurrency": "EUR",
+    "price": cruise.priceTotalPerPerson,
+    "availability": "https://schema.org/InStock",
+    "priceValidUntil": cruise.departureDate || "2027-06-30"
+  }
+};
+const cruiseBreadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Acasă", "item": "https://ponturivacante.ro/" },
+    { "@type": "ListItem", "position": 2, "name": "Croaziere", "item": "https://ponturivacante.ro/croaziere/" },
+    { "@type": "ListItem", "position": 3, "name": cruise.destination, "item": canonicalCruiseUrl }
+  ]
+};
 ---
 
 <Layout 
@@ -74,6 +102,15 @@ const { cruise } = Astro.props;
           <span class="text-xs text-slate-300">/ persoană</span>
         </div>
       </div>
+
+      <ShareBar
+        title={cruise.title}
+        price={cruise.priceTotalPerPerson}
+        url={canonicalCruiseUrl}
+        destination={cruise.destination}
+      />
+      <script type="application/ld+json" set:html={JSON.stringify(cruiseJsonLd)} />
+      <script type="application/ld+json" set:html={JSON.stringify(cruiseBreadcrumbJsonLd)} />
 
       <!-- Quick Summary Box -->
       <div class="bg-gradient-to-r from-indigo-50 via-sky-50 to-blue-50 rounded-3xl p-6 border border-indigo-200/60 mb-10">

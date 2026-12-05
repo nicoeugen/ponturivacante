@@ -26,8 +26,8 @@ const otherAirports = airports.filter(a => a.code !== airport.code);
 ---
 
 <Layout 
-  title={`Vacanțe & Zboruri Ieftine din ${airport.city} (${airport.code})`}
-  description={`Descoperă ofertele de zbor + cazare cu plecare de pe aeroportul ${airport.name} din ${airport.city}. City break-uri și vacanțe ieftine DIY.`}
+  title={`City Break & Zboruri Ieftine din ${airport.city} (${airport.code})`}
+  description={`Oferte City Break din ${airport.city} (${airport.code}): zboruri directe ieftine de pe aeroportul ${airport.name} + cazări verificate pe cont propriu, fără comisioane.`}
 >
   <!-- City Hero Header -->
   <section class="gradient-hero text-white py-14 px-4 sm:px-6 lg:px-8">
@@ -37,7 +37,7 @@ const otherAirports = airports.filter(a => a.code !== airport.code);
       </div>
 
       <h1 class="text-3xl sm:text-5xl font-black tracking-tight mb-3">
-        Vacanțe & Zboruri Ieftine din <span class="text-amber-300">{airport.city}</span>
+        City Break & Zboruri Ieftine din <span class="text-amber-300">{airport.city}</span>
       </h1>
 
       <p class="text-slate-300 text-sm sm:text-base max-w-2xl leading-relaxed">

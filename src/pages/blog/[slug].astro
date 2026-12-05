@@ -48,8 +48,11 @@ const relatedDeals = deals.filter(d => {
   if (tag === 'cipru') {
     return country.includes('cipru') || dest.includes('paphos') || dest.includes('larnaca');
   }
+  if (tag === 'zanzibar') {
+    return dest.includes('zanzibar') || slug.includes('zanzibar') || cat.includes('exotic');
+  }
   if (tag === 'maldive' || tag === 'exotice') {
-    return cat.includes('exotic') || dest.includes('maldive') || dest.includes('tenerife') || dest.includes('dubai');
+    return cat.includes('exotic') || dest.includes('maldive') || dest.includes('zanzibar') || dest.includes('tenerife') || dest.includes('dubai');
   }
   if (tag === 'croaziere') {
     return cat.includes('croazier');
@@ -73,7 +76,7 @@ const blogPostingJsonLd = {
   "description": article.excerpt,
   "image": article.image,
   "datePublished": article.publishedAt,
-  "dateModified": article.publishedAt,
+  "dateModified": article.updatedAt || article.publishedAt,
   "author": {
     "@type": "Organization",
     "name": article.author || "Echipa PonturiVacanțe",
@@ -86,6 +89,18 @@ const blogPostingJsonLd = {
   },
   "mainEntityOfPage": { "@type": "WebPage", "@id": canonicalArticleUrl }
 };
+const blogFaqJsonLd = (article.faqs && article.faqs.length > 0) ? {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": article.faqs.map(item => ({
+    "@type": "Question",
+    "name": item.q,
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": item.a
+    }
+  }))
+} : null;
 const blogBreadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -106,6 +121,7 @@ const blogBreadcrumbJsonLd = {
   <article class="pb-16">
     <script type="application/ld+json" set:html={JSON.stringify(blogPostingJsonLd)} />
     <script type="application/ld+json" set:html={JSON.stringify(blogBreadcrumbJsonLd)} />
+    {blogFaqJsonLd && <script type="application/ld+json" set:html={JSON.stringify(blogFaqJsonLd)} />}
     <!-- Breadcrumb -->
     <div class="bg-slate-100 border-b border-slate-200 py-3">
       <div class="max-w-3xl mx-auto px-4 sm:px-6 text-xs text-slate-500 flex items-center gap-2">
@@ -167,6 +183,28 @@ const blogBreadcrumbJsonLd = {
           return <p class="leading-relaxed">{block.text}</p>;
         })}
       </div>
+
+      <!-- FAQ Section (SEO & Google Rich Snippets) -->
+      {article.faqs && article.faqs.length > 0 && (
+        <section class="mt-12 pt-8 border-t border-slate-200">
+          <h2 class="text-xl sm:text-2xl font-black text-slate-900 mb-5">
+            ❓ Întrebări frecvente
+          </h2>
+          <div class="space-y-3">
+            {article.faqs.map(item => (
+              <details class="group bg-slate-50 rounded-2xl border border-slate-200 p-4 sm:p-5 open:bg-white open:shadow-sm transition-all">
+                <summary class="font-bold text-slate-900 text-sm sm:text-base cursor-pointer list-none flex items-center justify-between gap-3">
+                  <span>{item.q}</span>
+                  <span class="text-rose-600 font-black text-lg group-open:rotate-45 transition-transform">+</span>
+                </summary>
+                <p class="mt-3 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                  {item.a}
+                </p>
+              </details>
+            ))}
+          </div>
+        </section>
+      )}
 
       <!-- Secțiune Oferte Relevante pentru Destinația Articolului -->
       {displayDeals.length > 0 && (

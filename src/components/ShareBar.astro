@@ -29,7 +29,8 @@ const facebookHref = `https://www.facebook.com/sharer/sharer.php?u=${encodeURICo
         href={whatsappHref}
         target="_blank"
         rel="noopener noreferrer"
-        class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-extrabold text-xs sm:text-sm shadow-sm hover:shadow-md transition-all"
+        data-share-channel="whatsapp"
+        class="share-track-link inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-extrabold text-xs sm:text-sm shadow-sm hover:shadow-md transition-all"
       >
         <span>💬</span>
         <span>Trimite pe WhatsApp</span>
@@ -39,7 +40,8 @@ const facebookHref = `https://www.facebook.com/sharer/sharer.php?u=${encodeURICo
         href={telegramHref}
         target="_blank"
         rel="noopener noreferrer"
-        class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-[#229ED9] hover:bg-[#1c8bc0] text-white font-bold text-xs sm:text-sm shadow-sm transition-all"
+        data-share-channel="telegram"
+        class="share-track-link inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-[#229ED9] hover:bg-[#1c8bc0] text-white font-bold text-xs sm:text-sm shadow-sm transition-all"
       >
         <span>✈️</span>
         <span>Telegram</span>
@@ -49,7 +51,8 @@ const facebookHref = `https://www.facebook.com/sharer/sharer.php?u=${encodeURICo
         href={facebookHref}
         target="_blank"
         rel="noopener noreferrer"
-        class="inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-[#1877F2] hover:bg-[#1465cc] text-white font-bold text-xs sm:text-sm shadow-sm transition-all"
+        data-share-channel="facebook"
+        class="share-track-link inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-[#1877F2] hover:bg-[#1465cc] text-white font-bold text-xs sm:text-sm shadow-sm transition-all"
         aria-label="Distribuie pe Facebook"
       >
         <span>📘</span>
@@ -69,11 +72,30 @@ const facebookHref = `https://www.facebook.com/sharer/sharer.php?u=${encodeURICo
 </div>
 
 <script is:inline>
+  document.querySelectorAll('.share-track-link').forEach((el) => {
+    if (el.dataset.bound) return;
+    el.dataset.bound = '1';
+    el.addEventListener('click', () => {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'share_offer',
+        channel: el.getAttribute('data-share-channel') || 'unknown',
+        page_path: window.location.pathname
+      });
+    });
+  });
+
   document.querySelectorAll('.copy-share-btn').forEach((btn) => {
     if (btn.dataset.bound) return;
     btn.dataset.bound = '1';
     btn.addEventListener('click', async () => {
       const link = btn.getAttribute('data-copy-url') || window.location.href;
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'share_offer',
+        channel: 'copy_link',
+        page_path: window.location.pathname
+      });
       try {
         await navigator.clipboard.writeText(link);
         const label = btn.querySelector('.copy-label');

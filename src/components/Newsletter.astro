@@ -74,6 +74,8 @@
         const data = await res.json().catch(() => ({}));
 
         if (res.ok && data.success) {
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({ event: 'newsletter_subscribe', page_path: window.location.pathname });
           form.classList.add('hidden');
           if (successBox) {
             successBox.innerText = data.message || '🎉 Felicitări! Te-ai abonat cu succes la ofertele PonturiVacanțe.';

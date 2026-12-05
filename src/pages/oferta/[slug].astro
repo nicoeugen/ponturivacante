@@ -223,6 +223,11 @@ const currentAirline = airlines.find(a => a.name.toLowerCase() === deal.flight.a
 };
 
 const canonicalOfferUrl = `https://ponturivacante.ro/oferta/${deal.slug}/`;
+const aptCity = (deal.destination || '').split('(')[0].trim();
+const apartmentsBookingUrl = `https://www.booking.com/searchresults.ro.html?ss=${encodeURIComponent(aptCity)}&checkin=${deal.departureDate || ''}&checkout=${deal.returnDate || ''}&group_adults=2&no_rooms=1&nflt=ht_id%3D201%3Bht_id%3D220%3Bht_id%3D213%3Bht_id%3D228&order=review_score_and_price&aid=304142`;
+const agodaExploreUrl = (deal.accommodationOptions && deal.accommodationOptions[1]?.link && deal.accommodationOptions[1].link.includes('agoda.com'))
+  ? deal.accommodationOptions[1].link
+  : 'https://www.agoda.com/ro-ro/?cid=1980047';
 const todayIso = new Date().toISOString().split('T')[0];
 const offerValidUntil = (deal.departureDate && deal.departureDate >= todayIso) ? deal.departureDate : "2027-06-30";
 const offerDescription = (deal.description && deal.description.trim())
@@ -1358,9 +1363,31 @@ const breadcrumbJsonLd = {
 
 
 
+        <!-- Apartamente, Vile & Cabane (tip Airbnb — 100% prin Booking.com fără taxe ascunse) -->
+        <div class="mt-5 pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 bg-gradient-to-r from-rose-50/80 via-amber-50/40 to-white p-4 rounded-2xl border border-rose-200/80 shadow-sm">
+          <div class="space-y-0.5">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-xs font-black uppercase tracking-wider text-rose-950">🏠 Preferi Apartament, Vilă sau Cabană (tip Airbnb)?</span>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-100 text-rose-800">Fără taxe ascunse de serviciu</span>
+            </div>
+            <p class="text-xs text-slate-600">
+              Călătorești cu familia sau grupul? Vezi apartamente întregi, vile și cabane disponibile în <strong>{aptCity}</strong> exact pe datele acestei oferte ({deal.dates}).
+            </p>
+          </div>
+          <a 
+            href={`/go/hotel/?url=${encodeURIComponent(apartmentsBookingUrl)}&deal=${deal.id}&provider=booking_apartments`}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-4 py-2.5 bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs rounded-xl shadow-sm transition-all whitespace-nowrap flex items-center gap-1.5 shrink-0"
+          >
+            <span>Vezi Apartamente & Vile</span>
+            <span>&rarr;</span>
+          </a>
+        </div>
+
         <!-- Agoda Alternative Properties & Zone Explorer -->
 
-        <div class="mt-5 pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 bg-gradient-to-r from-cyan-50/80 via-sky-50/50 to-white p-4 rounded-2xl border border-cyan-200/80 shadow-sm">
+        <div class="mt-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 bg-gradient-to-r from-cyan-50/80 via-sky-50/50 to-white p-4 rounded-2xl border border-cyan-200/80 shadow-sm">
 
           <div class="space-y-0.5">
 
@@ -1382,7 +1409,7 @@ const breadcrumbJsonLd = {
 
           <a 
 
-            href={`/go/hotel/?url=${encodeURIComponent((deal.accommodationOptions && deal.accommodationOptions[1]?.link) ? deal.accommodationOptions[1].link : 'https://www.agoda.com/ro-ro/?cid=1980047')}&deal=${deal.id}&provider=agoda`}
+            href={`/go/hotel/?url=${encodeURIComponent(agodaExploreUrl)}&deal=${deal.id}&provider=agoda`}
 
             target="_blank"
 
@@ -1702,13 +1729,18 @@ const breadcrumbJsonLd = {
             {deal.alternativeDates.map(alt => {
 
 
-              const baseHotelUrl = deal.hotel?.link ? deal.hotel.link.split('?')[0] : '';
-
-              const altHotelUrl = (alt.departureDate && alt.returnDate && baseHotelUrl)
-
-                ? `${baseHotelUrl}?checkin=${alt.departureDate}&checkout=${alt.returnDate}&group_adults=2&no_rooms=1`
-
-                : (alt.link || deal.hotel?.link || '#');
+              let altHotelUrl = alt.link || deal.hotel?.link || '#';
+              if (alt.departureDate && alt.returnDate && deal.hotel?.link) {
+                try {
+                  const uAlt = new URL(deal.hotel.link);
+                  uAlt.searchParams.set('checkin', alt.departureDate);
+                  uAlt.searchParams.set('checkout', alt.returnDate);
+                  uAlt.searchParams.set('group_adults', '2');
+                  uAlt.searchParams.set('no_rooms', '1');
+                  if (uAlt.hostname.includes('booking.com')) uAlt.searchParams.set('aid', '304142');
+                  altHotelUrl = uAlt.toString();
+                } catch {}
+              }
 
               const targetUrl = isCar 
 

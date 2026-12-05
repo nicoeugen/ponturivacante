@@ -14,6 +14,14 @@ export async function getStaticPaths() {
 
 const { deal } = Astro.props;
 const canonicalRoUrl = `https://ponturivacante.ro/romania/${deal.slug}/`;
+let roCheckin = '2026-12-18';
+let roCheckout = '2026-12-20';
+try {
+  const roParsed = new URL(deal.bookingUrl);
+  roCheckin = roParsed.searchParams.get('checkin') || roCheckin;
+  roCheckout = roParsed.searchParams.get('checkout') || roCheckout;
+} catch {}
+const roApartmentsUrl = `https://www.booking.com/searchresults.ro.html?ss=${encodeURIComponent(`${deal.destination}, Romania`)}&checkin=${roCheckin}&checkout=${roCheckout}&group_adults=2&no_rooms=1&nflt=ht_id%3D201%3Bht_id%3D220%3Bht_id%3D213%3Bht_id%3D228&order=review_score_and_price&aid=304142`;
 const todayIso = new Date().toISOString().split('T')[0];
 const roDescription = (deal.description && deal.description.trim())
   ? deal.description.trim()
@@ -193,6 +201,28 @@ const roBreadcrumbJsonLd = {
             class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm shadow-lg hover:shadow-emerald-600/30 transition-all cursor-pointer"
           >
             <span>Verifică Disponibilitatea & Rezervă</span>
+            <span>&rarr;</span>
+          </a>
+        </div>
+
+        <!-- Apartamente, Cabane & Vile (tip Airbnb) în aceeași zonă -->
+        <div class="mt-5 pt-4 border-t border-emerald-200/60 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 bg-white/90 p-4 rounded-2xl border border-rose-200/70 shadow-sm">
+          <div class="space-y-0.5">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-xs font-black uppercase tracking-wider text-rose-950">🏠 Preferi Cabană Întreagă, Vilă sau Apartament (tip Airbnb)?</span>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-100 text-rose-800">Ideal pentru grupuri</span>
+            </div>
+            <p class="text-xs text-slate-600">
+              Compară toate cabanele, vilele și apartamentele disponibile în <strong>{deal.destination}</strong> (fără taxe ascunse de serviciu).
+            </p>
+          </div>
+          <a 
+            href={`/go/hotel/?url=${encodeURIComponent(roApartmentsUrl)}&deal=${deal.id}&provider=booking_apartments`}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-4 py-2.5 bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs rounded-xl shadow-sm transition-all whitespace-nowrap flex items-center gap-1.5 shrink-0"
+          >
+            <span>Vezi Cabane & Apartamente</span>
             <span>&rarr;</span>
           </a>
         </div>

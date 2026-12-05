@@ -76,12 +76,12 @@ const facebookHref = `https://www.facebook.com/sharer/sharer.php?u=${encodeURICo
     if (el.dataset.bound) return;
     el.dataset.bound = '1';
     el.addEventListener('click', () => {
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({
-        event: 'share_offer',
-        channel: el.getAttribute('data-share-channel') || 'unknown',
-        page_path: window.location.pathname
-      });
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'share_offer', {
+          channel: el.getAttribute('data-share-channel') || 'unknown',
+          page_path: window.location.pathname
+        });
+      }
     });
   });
 
@@ -90,12 +90,12 @@ const facebookHref = `https://www.facebook.com/sharer/sharer.php?u=${encodeURICo
     btn.dataset.bound = '1';
     btn.addEventListener('click', async () => {
       const link = btn.getAttribute('data-copy-url') || window.location.href;
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({
-        event: 'share_offer',
-        channel: 'copy_link',
-        page_path: window.location.pathname
-      });
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'share_offer', {
+          channel: 'copy_link',
+          page_path: window.location.pathname
+        });
+      }
       try {
         await navigator.clipboard.writeText(link);
         const label = btn.querySelector('.copy-label');

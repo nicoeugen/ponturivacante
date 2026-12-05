@@ -223,21 +223,61 @@ const currentAirline = airlines.find(a => a.name.toLowerCase() === deal.flight.a
 };
 
 const canonicalOfferUrl = `https://ponturivacante.ro/oferta/${deal.slug}/`;
+const todayIso = new Date().toISOString().split('T')[0];
+const offerValidUntil = (deal.departureDate && deal.departureDate >= todayIso) ? deal.departureDate : "2027-06-30";
+const offerDescription = (deal.description && deal.description.trim())
+  ? deal.description.trim()
+  : `${deal.title} — ${deal.destination} (${deal.dates || '2026-2027'}), de la ${deal.priceTotalPerPerson}€ / persoană.`;
 const offerJsonLd = {
   "@context": "https://schema.org",
   "@type": "Product",
   "name": deal.title,
-  "description": deal.description,
+  "description": offerDescription,
+  "sku": String(deal.id || deal.slug),
   "image": deal.image,
   "brand": { "@type": "Brand", "name": "PonturiVacanțe" },
   "category": deal.category,
   "offers": {
     "@type": "Offer",
     "url": canonicalOfferUrl,
+    "description": offerDescription,
     "priceCurrency": "EUR",
     "price": deal.priceTotalPerPerson,
     "availability": "https://schema.org/InStock",
-    "priceValidUntil": deal.departureDate || "2027-06-30"
+    "validFrom": todayIso,
+    "priceValidUntil": offerValidUntil,
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": 0,
+        "currency": "EUR"
+      },
+      "shippingDestination": {
+        "@type": "DefinedRegion",
+        "addressCountry": "RO"
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+        },
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+        }
+      }
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "RO",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+    }
   },
   ...(deal.hotel?.rating ? {
     "aggregateRating": {

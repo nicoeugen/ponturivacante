@@ -13,21 +13,61 @@ export async function getStaticPaths() {
 
 const { cruise } = Astro.props;
 const canonicalCruiseUrl = `https://ponturivacante.ro/croaziere/${cruise.slug}/`;
+const todayIso = new Date().toISOString().split('T')[0];
+const cruiseValidUntil = (cruise.departureDate && cruise.departureDate >= todayIso) ? cruise.departureDate : "2027-06-30";
+const cruiseDescription = (cruise.description && cruise.description.trim())
+  ? cruise.description.trim()
+  : `${cruise.title} — Croazieră ${cruise.cruiseLine || ''} (${cruise.dates || '2026-2027'}), de la ${cruise.priceTotalPerPerson}€ / persoană.`;
 const cruiseJsonLd = {
   "@context": "https://schema.org",
   "@type": "Product",
   "name": cruise.title,
-  "description": cruise.description,
+  "description": cruiseDescription,
+  "sku": String(cruise.id || cruise.slug),
   "image": cruise.image,
   "brand": { "@type": "Brand", "name": cruise.cruiseLine || "PonturiVacanțe" },
   "category": "Croaziere",
   "offers": {
     "@type": "Offer",
     "url": canonicalCruiseUrl,
+    "description": cruiseDescription,
     "priceCurrency": "EUR",
     "price": cruise.priceTotalPerPerson,
     "availability": "https://schema.org/InStock",
-    "priceValidUntil": cruise.departureDate || "2027-06-30"
+    "validFrom": todayIso,
+    "priceValidUntil": cruiseValidUntil,
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": 0,
+        "currency": "EUR"
+      },
+      "shippingDestination": {
+        "@type": "DefinedRegion",
+        "addressCountry": "RO"
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+        },
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+        }
+      }
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "RO",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+    }
   }
 };
 const cruiseBreadcrumbJsonLd = {

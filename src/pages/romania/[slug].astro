@@ -14,21 +14,60 @@ export async function getStaticPaths() {
 
 const { deal } = Astro.props;
 const canonicalRoUrl = `https://ponturivacante.ro/romania/${deal.slug}/`;
+const todayIso = new Date().toISOString().split('T')[0];
+const roDescription = (deal.description && deal.description.trim())
+  ? deal.description.trim()
+  : `${deal.title} — Cazare verificată în ${deal.destination}, România, de la ${deal.priceTotalPerPerson}€ / persoană.`;
 const roOfferJsonLd = {
   "@context": "https://schema.org",
   "@type": "Product",
   "name": deal.title,
-  "description": deal.description,
+  "description": roDescription,
+  "sku": String(deal.id || deal.slug),
   "image": deal.image,
   "brand": { "@type": "Brand", "name": "PonturiVacanțe România" },
   "category": deal.category,
   "offers": {
     "@type": "Offer",
     "url": canonicalRoUrl,
+    "description": roDescription,
     "priceCurrency": "EUR",
     "price": deal.priceTotalPerPerson,
     "availability": "https://schema.org/InStock",
-    "priceValidUntil": "2027-06-30"
+    "validFrom": todayIso,
+    "priceValidUntil": "2027-06-30",
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": 0,
+        "currency": "EUR"
+      },
+      "shippingDestination": {
+        "@type": "DefinedRegion",
+        "addressCountry": "RO"
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+        },
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+        }
+      }
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "RO",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+    }
   }
 };
 const roBreadcrumbJsonLd = {

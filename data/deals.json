@@ -1,5 +1,705 @@
 [
   {
+    "id": "dec6-targ-milano-cluj",
+    "slug": "targ-de-craciun-milano-duomo-din-cluj-195-euro",
+    "title": "Târg de Crăciun la Milano (Piazza Duomo & Navigli) din Cluj-Napoca: 2 nopți la Hotel 4★ + Zbor Direct 93€",
+    "destination": "Milano",
+    "country": "Italia",
+    "flag": "🇮🇹",
+    "originCity": "Cluj-Napoca",
+    "originCode": "CLJ",
+    "destinationCode": "BGY",
+    "dates": "12 – 14 Decembrie 2026",
+    "departureDate": "2026-12-12",
+    "returnDate": "2026-12-14",
+    "nights": 2,
+    "category": "Târguri de Crăciun",
+    "badge": "🎄 Weekend de Crăciun • Din Cluj",
+    "image": "https://images.unsplash.com/photo-1513581166391-887a96ddeafd?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 195,
+    "originalPrice": 270,
+    "discountPercent": 28,
+    "transportType": "flight",
+    "flight": {
+      "airline": "Ryanair",
+      "price": 93,
+      "stops": "Direct",
+      "baggage": "Bagaj mic de mână inclus (40×20×25 cm)",
+      "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2026-12-12&dateIn=2026-12-14&isConnectedFlight=false&isReturn=true&discount=0&originIata=CLJ&destinationIata=BGY",
+      "kiwiLink": "https://www.kiwi.com/deep?from=CLJ&to=BGY&departure=2026-12-12&return=2026-12-14&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/clj/bgy/261212/261214/",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Flights%20to%20BGY%20from%20CLJ%20on%202026-12-12%20through%202026-12-14"
+    },
+    "hotel": {
+      "name": "NH Milano Touring 4★",
+      "stars": 4,
+      "rating": 8.6,
+      "reviewsCount": 4120,
+      "distance": "15 min pe jos de Piazza Duomo",
+      "pricePerPerson": 102,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=NH+Milano+Touring+Milan&checkin=2026-12-12&checkout=2026-12-14&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "tier": "Recomandat 4★",
+        "name": "NH Milano Touring 4★",
+        "rating": 8.6,
+        "pricePerPerson": 102,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=NH+Milano+Touring+Milan&checkin=2026-12-12&checkout=2026-12-14&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Buget",
+        "name": "B&B Hotel Milano Central Station",
+        "rating": 8.3,
+        "pricePerPerson": 84,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=B%26B+Hotel+Milano+Central+Station+Milan&checkin=2026-12-12&checkout=2026-12-14&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Premium",
+        "name": "Rosa Grand Milano Starhotels Collezione 4★",
+        "rating": 9.0,
+        "pricePerPerson": 175,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Rosa+Grand+Milano+Milan&checkin=2026-12-12&checkout=2026-12-14&group_adults=2&no_rooms=1&aid=304142"
+      }
+    ],
+    "alternativeDates": [],
+    "description": "Descoperă magia Crăciunului italian în Milano cu plecare directă din Cluj-Napoca: bradul monumental din Piazza Duomo, căsuțele festive de la Mercatino di Natale și canalele iluminate din cartierul Navigli, într-un weekend prelungit de 2 nopți la hotel 4★.",
+    "featured": true,
+    "publishedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedFormatted": "6 Decembrie 2026"
+  },
+  {
+    "id": "dec6-revelion-como-cluj",
+    "slug": "revelion-2027-lacul-como-milano-din-cluj-269-euro",
+    "title": "Revelion 2027 la Lacul Como & Milano din Cluj-Napoca: 3 nopți la Hotel 4★ + Zbor Direct 112€",
+    "destination": "Lacul Como",
+    "country": "Italia",
+    "flag": "🇮🇹",
+    "originCity": "Cluj-Napoca",
+    "originCode": "CLJ",
+    "destinationCode": "BGY",
+    "dates": "29 Decembrie 2026 – 1 Ianuarie 2027",
+    "departureDate": "2026-12-29",
+    "returnDate": "2027-01-01",
+    "nights": 3,
+    "category": "Revelion",
+    "badge": "🎆 Revelion 2027 • Din Cluj",
+    "image": "https://images.unsplash.com/photo-1536663815808-535e2280d2c2?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 269,
+    "originalPrice": 370,
+    "discountPercent": 27,
+    "transportType": "flight",
+    "flight": {
+      "airline": "Ryanair",
+      "price": 112,
+      "stops": "Direct",
+      "baggage": "Bagaj mic de mână inclus (40×20×25 cm)",
+      "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2026-12-29&dateIn=2027-01-01&isConnectedFlight=false&isReturn=true&discount=0&originIata=CLJ&destinationIata=BGY",
+      "kiwiLink": "https://www.kiwi.com/deep?from=CLJ&to=BGY&departure=2026-12-29&return=2027-01-01&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/clj/bgy/261229/270101/",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Flights%20to%20BGY%20from%20CLJ%20on%202026-12-29%20through%202027-01-01"
+    },
+    "hotel": {
+      "name": "Palace Hotel Lake Como 4★",
+      "stars": 4,
+      "rating": 8.8,
+      "reviewsCount": 2850,
+      "distance": "Direct pe promenada Lacului Como",
+      "pricePerPerson": 157,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Palace+Hotel+Lake+Como&checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "tier": "Recomandat 4★",
+        "name": "Palace Hotel Lake Como 4★",
+        "rating": 8.8,
+        "pricePerPerson": 157,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Palace+Hotel+Lake+Como&checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Buget",
+        "name": "B&B Hotel Como City Center",
+        "rating": 8.4,
+        "pricePerPerson": 128,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=B%26B+Hotel+Como+City+Center+Como&checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Premium",
+        "name": "Hilton Lake Como 4★",
+        "rating": 9.0,
+        "pricePerPerson": 240,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hilton+Lake+Como&checkin=2026-12-29&checkout=2027-01-01&group_adults=2&no_rooms=1&aid=304142"
+      }
+    ],
+    "alternativeDates": [],
+    "description": "Întâmpină Anul Nou 2027 pe malul Lacului Como, printre proiecțiile spectaculoase de lumini Città dei Balocchi și artificiile de la miezul nopții peste apă. Zbor direct Ryanair din Cluj-Napoca și 3 nopți de cazare 4★.",
+    "featured": true,
+    "publishedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedFormatted": "6 Decembrie 2026"
+  },
+  {
+    "id": "dec6-revelion-bruxelles",
+    "slug": "revelion-2027-bruxelles-bruges-grand-place-329-euro",
+    "title": "Revelion 2027 la Bruxelles & Bruges (Grand-Place): 4 nopți la Hotel 4★ Central + Zbor Direct 144€",
+    "destination": "Bruxelles",
+    "country": "Belgia",
+    "flag": "🇧🇪",
+    "originCity": "București",
+    "originCode": "OTP",
+    "destinationCode": "CRL",
+    "dates": "28 Decembrie 2026 – 1 Ianuarie 2027",
+    "departureDate": "2026-12-28",
+    "returnDate": "2027-01-01",
+    "nights": 4,
+    "category": "Revelion",
+    "badge": "🎆 Revelion 2027 • Spectacol Grand-Place",
+    "image": "https://images.unsplash.com/photo-1559113202-c916b8e44373?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 329,
+    "originalPrice": 455,
+    "discountPercent": 28,
+    "transportType": "flight",
+    "flight": {
+      "airline": "Ryanair",
+      "price": 144,
+      "stops": "Direct",
+      "baggage": "Bagaj mic de mână inclus (40×20×25 cm)",
+      "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2026-12-28&dateIn=2027-01-01&isConnectedFlight=false&isReturn=true&discount=0&originIata=OTP&destinationIata=CRL",
+      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=CRL&departure=2026-12-28&return=2027-01-01&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/crl/261228/270101/",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Flights%20to%20CRL%20from%20OTP%20on%202026-12-28%20through%202027-01-01"
+    },
+    "hotel": {
+      "name": "NH Collection Brussels Grand Sablon 4★",
+      "stars": 4,
+      "rating": 8.7,
+      "reviewsCount": 3490,
+      "distance": "7 min pe jos de Grand-Place",
+      "pricePerPerson": 185,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=NH+Collection+Brussels+Grand+Sablon&checkin=2026-12-28&checkout=2027-01-01&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "tier": "Recomandat 4★",
+        "name": "NH Collection Brussels Grand Sablon 4★",
+        "rating": 8.7,
+        "pricePerPerson": 185,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=NH+Collection+Brussels+Grand+Sablon&checkin=2026-12-28&checkout=2027-01-01&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Buget",
+        "name": "Motel One Brussels",
+        "rating": 8.6,
+        "pricePerPerson": 148,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Motel+One+Brussels&checkin=2026-12-28&checkout=2027-01-01&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Premium",
+        "name": "Hotel Amigo 5★",
+        "rating": 9.2,
+        "pricePerPerson": 310,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Amigo+Brussels&checkin=2026-12-28&checkout=2027-01-01&group_adults=2&no_rooms=1&aid=304142"
+      }
+    ],
+    "alternativeDates": [],
+    "description": "Petrece trecerea în 2027 cu spectacolul de lumini și muzică din Grand-Place, târgul Winter Wonders și o excursie de o zi cu trenul în medievalul Bruges. Pachet DIY complet cu zbor direct Ryanair și 4 nopți centrale 4★.",
+    "featured": true,
+    "publishedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedFormatted": "6 Decembrie 2026"
+  },
+  {
+    "id": "dec6-schi-cortina",
+    "slug": "vacanta-schi-cortina-dampezzo-dolomiti-italia-350-euro",
+    "title": "Schi în Dolomiți la Cortina d'Ampezzo (Italia): 6 nopți la Hotel 4★ Alpine + Zbor Direct 35€",
+    "destination": "Cortina d'Ampezzo",
+    "country": "Italia",
+    "flag": "🇮🇹",
+    "originCity": "București",
+    "originCode": "OTP",
+    "destinationCode": "TSF",
+    "dates": "23 – 29 Ianuarie 2027",
+    "departureDate": "2027-01-23",
+    "returnDate": "2027-01-29",
+    "nights": 6,
+    "category": "Schi",
+    "badge": "🎿 Zbor Direct 35€ • Dolomiți",
+    "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 350,
+    "originalPrice": 485,
+    "discountPercent": 28,
+    "transportType": "flight",
+    "flight": {
+      "airline": "Ryanair",
+      "price": 35,
+      "stops": "Direct",
+      "baggage": "Bagaj mic de mână inclus (40×20×25 cm)",
+      "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-23&dateIn=2027-01-29&isConnectedFlight=false&isReturn=true&discount=0&originIata=OTP&destinationIata=TSF",
+      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=TSF&departure=2027-01-23&return=2027-01-29&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/tsf/270123/270129/",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Flights%20to%20TSF%20from%20OTP%20on%202027-01-23%20through%202027-01-29"
+    },
+    "hotel": {
+      "name": "Hotel Cortina 4★",
+      "stars": 4,
+      "rating": 8.8,
+      "reviewsCount": 1240,
+      "distance": "În centrul stațiunii, lângă skibus",
+      "pricePerPerson": 315,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Cortina+Cortina+d%27Ampezzo&checkin=2027-01-23&checkout=2027-01-29&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "tier": "Recomandat 4★",
+        "name": "Hotel Cortina 4★",
+        "rating": 8.8,
+        "pricePerPerson": 315,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Cortina+Cortina+d%27Ampezzo&checkin=2027-01-23&checkout=2027-01-29&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Buget",
+        "name": "Hotel Meublè Oasi",
+        "rating": 8.5,
+        "pricePerPerson": 255,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Meuble+Oasi+Cortina+d%27Ampezzo&checkin=2027-01-23&checkout=2027-01-29&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Premium",
+        "name": "Grand Hotel Savoia Cortina d'Ampezzo 5★",
+        "rating": 9.1,
+        "pricePerPerson": 490,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Grand+Hotel+Savoia+Cortina+d%27Ampezzo&checkin=2027-01-23&checkout=2027-01-29&group_adults=2&no_rooms=1&aid=304142"
+      }
+    ],
+    "alternativeDates": [],
+    "description": "Schiază pe pârtiile olimpice din Cortina d'Ampezzo, supranumită Regina Dolomiților (parte din domeniul Dolomiti Superski), cu un zbor direct incredibil de doar 35€ dus-întors din București până la Treviso (transfer direct Cortina Express în 2h).",
+    "featured": true,
+    "publishedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedFormatted": "6 Decembrie 2026"
+  },
+  {
+    "id": "dec6-schi-garmisch-cluj",
+    "slug": "vacanta-schi-garmisch-partenkirchen-alpii-bavarezi-din-cluj-319-euro",
+    "title": "Schi în Alpii Bavarezi (Garmisch-Partenkirchen & Zugspitze) din Cluj: 5 nopți 4★ + Zbor Direct 61€",
+    "destination": "Garmisch-Partenkirchen",
+    "country": "Germania",
+    "flag": "🇩🇪",
+    "originCity": "Cluj-Napoca",
+    "originCode": "CLJ",
+    "destinationCode": "FMM",
+    "dates": "20 – 25 Ianuarie 2027",
+    "departureDate": "2027-01-20",
+    "returnDate": "2027-01-25",
+    "nights": 5,
+    "category": "Schi",
+    "badge": "🎿 Schi Alpi • Zbor Direct din Cluj",
+    "image": "https://images.unsplash.com/photo-1551524164-687a55dd1126?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 319,
+    "originalPrice": 440,
+    "discountPercent": 28,
+    "transportType": "flight",
+    "flight": {
+      "airline": "Wizz Air",
+      "price": 61,
+      "stops": "Direct",
+      "baggage": "Bagaj mic de mână inclus (40×20×25 cm)",
+      "link": "https://www.kiwi.com/deep?from=CLJ&to=FMM&departure=2027-01-20&return=2027-01-25&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
+      "kiwiLink": "https://www.kiwi.com/deep?from=CLJ&to=FMM&departure=2027-01-20&return=2027-01-25&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/clj/fmm/270120/270125/",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Flights%20to%20FMM%20from%20CLJ%20on%202027-01-20%20through%202027-01-25"
+    },
+    "hotel": {
+      "name": "Mercure Garmisch Partenkirchen 4★",
+      "stars": 4,
+      "rating": 8.5,
+      "reviewsCount": 2180,
+      "distance": "Aproape de gara montană Zugspitzbahn",
+      "pricePerPerson": 258,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Mercure+Garmisch+Partenkirchen&checkin=2027-01-20&checkout=2027-01-25&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "tier": "Recomandat 4★",
+        "name": "Mercure Garmisch Partenkirchen 4★",
+        "rating": 8.5,
+        "pricePerPerson": 258,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Mercure+Garmisch+Partenkirchen&checkin=2027-01-20&checkout=2027-01-25&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Buget",
+        "name": "Hotel Vier Jahreszeiten Garmisch",
+        "rating": 8.3,
+        "pricePerPerson": 215,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Vier+Jahreszeiten+Garmisch-Partenkirchen&checkin=2027-01-20&checkout=2027-01-25&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Premium",
+        "name": "Riessersee Hotel 4★ Spa",
+        "rating": 8.9,
+        "pricePerPerson": 345,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Riessersee+Hotel+Garmisch-Partenkirchen&checkin=2027-01-20&checkout=2027-01-25&group_adults=2&no_rooms=1&aid=304142"
+      }
+    ],
+    "alternativeDates": [],
+    "description": "Vacanță de schi pe ghețarul Zugspitze (cel mai înalt vârf din Germania, aproape 3.000 m) și domeniul Garmisch-Classic, cu zbor direct Wizz Air din Cluj-Napoca la Memmingen (61€ dus-întors) și 5 nopți de cazare 4★ cu piscină și saună.",
+    "featured": true,
+    "publishedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedFormatted": "6 Decembrie 2026"
+  },
+  {
+    "id": "dec6-soare-malaga-valentines",
+    "slug": "vacanta-soare-iarna-malaga-valentines-costa-del-sol-219-euro",
+    "title": "Soare de Iarnă & Valentine's la Malaga (Costa del Sol, 19°C): 4 nopți 4★ + Zbor Direct 63€",
+    "destination": "Malaga",
+    "country": "Spania",
+    "flag": "🇪🇸",
+    "originCity": "București",
+    "originCode": "OTP",
+    "destinationCode": "AGP",
+    "dates": "10 – 14 Februarie 2027",
+    "departureDate": "2027-02-10",
+    "returnDate": "2027-02-14",
+    "nights": 4,
+    "category": "Mare și Soare",
+    "badge": "☀️ Valentine's la 19°C • Zbor 63€",
+    "image": "https://images.unsplash.com/photo-1563789031959-4c02bcb41319?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 219,
+    "originalPrice": 300,
+    "discountPercent": 27,
+    "transportType": "flight",
+    "flight": {
+      "airline": "Ryanair",
+      "price": 63,
+      "stops": "Direct",
+      "baggage": "Bagaj mic de mână inclus (40×20×25 cm)",
+      "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-02-10&dateIn=2027-02-14&isConnectedFlight=false&isReturn=true&discount=0&originIata=OTP&destinationIata=AGP",
+      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=AGP&departure=2027-02-10&return=2027-02-14&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/agp/270210/270214/",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Flights%20to%20AGP%20from%20OTP%20on%202027-02-10%20through%202027-02-14"
+    },
+    "hotel": {
+      "name": "Barceló Málaga 4★",
+      "stars": 4,
+      "rating": 8.9,
+      "reviewsCount": 5140,
+      "distance": "10 min pe jos de centrul istoric și plajă",
+      "pricePerPerson": 156,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Barcelo+Malaga&checkin=2027-02-10&checkout=2027-02-14&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "tier": "Recomandat 4★",
+        "name": "Barceló Málaga 4★",
+        "rating": 8.9,
+        "pricePerPerson": 156,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Barcelo+Malaga&checkin=2027-02-10&checkout=2027-02-14&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Buget",
+        "name": "Ibis Málaga Centro Ciudad",
+        "rating": 8.4,
+        "pricePerPerson": 122,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Ibis+Malaga+Centro+Ciudad&checkin=2027-02-10&checkout=2027-02-14&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Premium",
+        "name": "Gran Hotel Miramar 5★ GL",
+        "rating": 9.3,
+        "pricePerPerson": 295,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Gran+Hotel+Miramar+Malaga&checkin=2027-02-10&checkout=2027-02-14&group_adults=2&no_rooms=1&aid=304142"
+      }
+    ],
+    "alternativeDates": [],
+    "description": "Fugi de frig chiar de Valentine's Day la 19°C pe Costa del Sol: plimbări pe faleza Muelle Uno, tapas în centrul vechi, Muzeul Picasso și apusuri la Alcazaba. Zbor direct Ryanair din București (63€) și 4 nopți la hotel 4★ de top.",
+    "featured": true,
+    "publishedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedFormatted": "6 Decembrie 2026"
+  },
+  {
+    "id": "dec6-citybreak-florenta-pisa",
+    "slug": "city-break-florenta-pisa-toscana-din-bucuresti-179-euro",
+    "title": "City Break Florența & Pisa (Toscana) din București: 4 nopți la Hotel 4★ + Zbor Direct 47€",
+    "destination": "Florența",
+    "country": "Italia",
+    "flag": "🇮🇹",
+    "originCity": "București",
+    "originCode": "OTP",
+    "destinationCode": "PSA",
+    "dates": "25 – 29 Ianuarie 2027",
+    "departureDate": "2027-01-25",
+    "returnDate": "2027-01-29",
+    "nights": 4,
+    "category": "City Break",
+    "badge": "🔥 Sub 180€ • Zbor Direct 47€",
+    "image": "https://images.unsplash.com/photo-1541370976299-4d24ebbc9077?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 179,
+    "originalPrice": 245,
+    "discountPercent": 27,
+    "transportType": "flight",
+    "flight": {
+      "airline": "Ryanair",
+      "price": 47,
+      "stops": "Direct",
+      "baggage": "Bagaj mic de mână inclus (40×20×25 cm)",
+      "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-25&dateIn=2027-01-29&isConnectedFlight=false&isReturn=true&discount=0&originIata=OTP&destinationIata=PSA",
+      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=PSA&departure=2027-01-25&return=2027-01-29&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/psa/270125/270129/",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Flights%20to%20PSA%20from%20OTP%20on%202027-01-25%20through%202027-01-29"
+    },
+    "hotel": {
+      "name": "Hotel Rivoli Boutique 4★",
+      "stars": 4,
+      "rating": 8.8,
+      "reviewsCount": 2940,
+      "distance": "5 min de Santa Maria Novella & Dom",
+      "pricePerPerson": 132,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Rivoli+Boutique+Florence&checkin=2027-01-25&checkout=2027-01-29&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "tier": "Recomandat 4★",
+        "name": "Hotel Rivoli Boutique 4★",
+        "rating": 8.8,
+        "pricePerPerson": 132,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Rivoli+Boutique+Florence&checkin=2027-01-25&checkout=2027-01-29&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Buget",
+        "name": "B&B Hotel Firenze Nuovo Palazzo di Giustizia",
+        "rating": 8.3,
+        "pricePerPerson": 98,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=B%26B+Hotel+Firenze+Nuovo+Palazzo+di+Giustizia+Florence&checkin=2027-01-25&checkout=2027-01-29&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Premium",
+        "name": "FH55 Grand Hotel Mediterraneo 4★",
+        "rating": 8.7,
+        "pricePerPerson": 170,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Grand+Hotel+Mediterraneo+Florence&checkin=2027-01-25&checkout=2027-01-29&group_adults=2&no_rooms=1&aid=304142"
+      }
+    ],
+    "alternativeDates": [],
+    "description": "Descoperă bijuteriile Toscanei fără aglomerația verii: Turnul Înclinat din Pisa, Domul din Florența, Ponte Vecchio și Galeriile Uffizi (tren rapid Pisa–Florența în 50 min). Zbor direct Ryanair 47€ dus-întors și 4 nopți boutique 4★.",
+    "featured": true,
+    "publishedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedFormatted": "6 Decembrie 2026"
+  },
+  {
+    "id": "dec6-citybreak-barcelona-cluj",
+    "slug": "city-break-barcelona-sagrada-familia-din-cluj-239-euro",
+    "title": "City Break Barcelona (Sagrada Família & Barceloneta) din Cluj-Napoca: 4 nopți 4★ + Zbor Direct 76€",
+    "destination": "Barcelona",
+    "country": "Spania",
+    "flag": "🇪🇸",
+    "originCity": "Cluj-Napoca",
+    "originCode": "CLJ",
+    "destinationCode": "BCN",
+    "dates": "30 Ianuarie – 3 Februarie 2027",
+    "departureDate": "2027-01-30",
+    "returnDate": "2027-02-03",
+    "nights": 4,
+    "category": "City Break",
+    "badge": "🏙️ Din Cluj • 4 Nopți la Soare",
+    "image": "https://images.unsplash.com/photo-1583422409516-2895a77efded?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 239,
+    "originalPrice": 330,
+    "discountPercent": 28,
+    "transportType": "flight",
+    "flight": {
+      "airline": "Wizz Air",
+      "price": 76,
+      "stops": "Direct",
+      "baggage": "Bagaj mic de mână inclus (40×20×25 cm)",
+      "link": "https://www.kiwi.com/deep?from=CLJ&to=BCN&departure=2027-01-30&return=2027-02-03&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
+      "kiwiLink": "https://www.kiwi.com/deep?from=CLJ&to=BCN&departure=2027-01-30&return=2027-02-03&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/clj/bcn/270130/270203/",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Flights%20to%20BCN%20from%20CLJ%20on%202027-01-30%20through%202027-02-03"
+    },
+    "hotel": {
+      "name": "Catalonia Eixample 1864 4★",
+      "stars": 4,
+      "rating": 8.7,
+      "reviewsCount": 3680,
+      "distance": "În Eixample, lângă Passeig de Gràcia",
+      "pricePerPerson": 163,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Catalonia+Eixample+1864+Barcelona&checkin=2027-01-30&checkout=2027-02-03&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "tier": "Recomandat 4★",
+        "name": "Catalonia Eixample 1864 4★",
+        "rating": 8.7,
+        "pricePerPerson": 163,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Catalonia+Eixample+1864+Barcelona&checkin=2027-01-30&checkout=2027-02-03&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Buget",
+        "name": "Acta Voraport 3★",
+        "rating": 8.6,
+        "pricePerPerson": 134,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Acta+Voraport+Barcelona&checkin=2027-01-30&checkout=2027-02-03&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Premium",
+        "name": "H10 Cubik 4★ Sup",
+        "rating": 9.1,
+        "pricePerPerson": 245,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=H10+Cubik+Barcelona&checkin=2027-01-30&checkout=2027-02-03&group_adults=2&no_rooms=1&aid=304142"
+      }
+    ],
+    "alternativeDates": [],
+    "description": "Evadare însorită în Barcelona cu zbor direct Wizz Air din Cluj-Napoca: Sagrada Família, Parcul Güell, cartierul Gotic și plimbări pe plaja Barceloneta la 15–17°C. 4 nopți centrale la hotel 4★ cu piscină pe acoperiș.",
+    "featured": true,
+    "publishedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedFormatted": "6 Decembrie 2026"
+  },
+  {
+    "id": "dec6-citybreak-dublin",
+    "slug": "city-break-dublin-temple-bar-irlanda-289-euro",
+    "title": "City Break Dublin (Temple Bar & Stâncile Moher): 4 nopți la Hotel 4★ + Zbor Direct 90€",
+    "destination": "Dublin",
+    "country": "Irlanda",
+    "flag": "🇮🇪",
+    "originCity": "București",
+    "originCode": "OTP",
+    "destinationCode": "DUB",
+    "dates": "29 Ianuarie – 2 Februarie 2027",
+    "departureDate": "2027-01-29",
+    "returnDate": "2027-02-02",
+    "nights": 4,
+    "category": "City Break",
+    "badge": "🍀 City Break Irlanda • Zbor Direct",
+    "image": "https://images.unsplash.com/photo-1549918864-48ac978761a4?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 289,
+    "originalPrice": 400,
+    "discountPercent": 28,
+    "transportType": "flight",
+    "flight": {
+      "airline": "Ryanair",
+      "price": 90,
+      "stops": "Direct",
+      "baggage": "Bagaj mic de mână inclus (40×20×25 cm)",
+      "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-02-02&isConnectedFlight=false&isReturn=true&discount=0&originIata=OTP&destinationIata=DUB",
+      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=DUB&departure=2027-01-29&return=2027-02-02&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/dub/270129/270202/",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Flights%20to%20DUB%20from%20OTP%20on%202027-01-29%20through%202027-02-02"
+    },
+    "hotel": {
+      "name": "Maldron Hotel Pearse Street 4★",
+      "stars": 4,
+      "rating": 8.5,
+      "reviewsCount": 4210,
+      "distance": "10 min pe jos de Trinity College & Temple Bar",
+      "pricePerPerson": 199,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Maldron+Hotel+Pearse+Street+Dublin&checkin=2027-01-29&checkout=2027-02-02&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "tier": "Recomandat 4★",
+        "name": "Maldron Hotel Pearse Street 4★",
+        "rating": 8.5,
+        "pricePerPerson": 199,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Maldron+Hotel+Pearse+Street+Dublin&checkin=2027-01-29&checkout=2027-02-02&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Buget",
+        "name": "Point A Hotel Dublin Parnell Street",
+        "rating": 8.4,
+        "pricePerPerson": 165,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Point+A+Hotel+Dublin+Parnell+Street&checkin=2027-01-29&checkout=2027-02-02&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Premium",
+        "name": "The Gresham Hotel Dublin 4★",
+        "rating": 8.8,
+        "pricePerPerson": 255,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Riu+Plaza+The+Gresham+Dublin&checkin=2027-01-29&checkout=2027-02-02&group_adults=2&no_rooms=1&aid=304142"
+      }
+    ],
+    "alternativeDates": [],
+    "description": "Atmosferă irlandeză autentică în Dublin: muzică live în pub-urile din Temple Bar, Biblioteca Veche Trinity College, Guinness Storehouse și excursie opțională de o zi la spectaculoasele Stânci Moher. Zbor direct Ryanair și 4 nopți centrale.",
+    "featured": false,
+    "publishedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedFormatted": "6 Decembrie 2026"
+  },
+  {
+    "id": "dec6-weekend-salonic",
+    "slug": "weekend-salonic-grecia-faleza-taverne-149-euro",
+    "title": "Weekend la Salonic (Grecia, Vineri–Luni): 3 nopți la Hotel 4★ Central + Zbor Direct 56€",
+    "destination": "Salonic",
+    "country": "Grecia",
+    "flag": "🇬🇷",
+    "originCity": "București",
+    "originCode": "OTP",
+    "destinationCode": "SKG",
+    "dates": "29 Ianuarie – 1 Februarie 2027",
+    "departureDate": "2027-01-29",
+    "returnDate": "2027-02-01",
+    "nights": 3,
+    "category": "Weekend",
+    "badge": "⚡ Weekend sub 150€ • Vineri–Luni",
+    "image": "https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?auto=format&fit=crop&w=1200&q=80",
+    "priceTotalPerPerson": 149,
+    "originalPrice": 205,
+    "discountPercent": 27,
+    "transportType": "flight",
+    "flight": {
+      "airline": "Ryanair",
+      "price": 56,
+      "stops": "Direct",
+      "baggage": "Bagaj mic de mână inclus (40×20×25 cm)",
+      "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-02-01&isConnectedFlight=false&isReturn=true&discount=0&originIata=OTP&destinationIata=SKG",
+      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=SKG&departure=2027-01-29&return=2027-02-01&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
+      "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/skg/270129/270201/",
+      "googleFlightsLink": "https://www.google.com/travel/flights?q=Flights%20to%20SKG%20from%20OTP%20on%202027-01-29%20through%202027-02-01"
+    },
+    "hotel": {
+      "name": "Colors Urban Hotel Thessaloniki 4★",
+      "stars": 4,
+      "rating": 8.9,
+      "reviewsCount": 2760,
+      "distance": "La 3 min de Piața Aristotelous și faleză",
+      "pricePerPerson": 93,
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Colors+Urban+Hotel+Thessaloniki&checkin=2027-01-29&checkout=2027-02-01&group_adults=2&no_rooms=1&aid=304142"
+    },
+    "accommodationOptions": [
+      {
+        "tier": "Recomandat 4★",
+        "name": "Colors Urban Hotel Thessaloniki 4★",
+        "rating": 8.9,
+        "pricePerPerson": 93,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Colors+Urban+Hotel+Thessaloniki&checkin=2027-01-29&checkout=2027-02-01&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Buget",
+        "name": "Blue Bottle Boutique Hotel",
+        "rating": 8.8,
+        "pricePerPerson": 78,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Blue+Bottle+Boutique+Hotel+Thessaloniki&checkin=2027-01-29&checkout=2027-02-01&group_adults=2&no_rooms=1&aid=304142"
+      },
+      {
+        "tier": "Premium",
+        "name": "Electra Palace Thessaloniki 5★",
+        "rating": 9.0,
+        "pricePerPerson": 165,
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Electra+Palace+Thessaloniki&checkin=2027-01-29&checkout=2027-02-01&group_adults=2&no_rooms=1&aid=304142"
+      }
+    ],
+    "alternativeDates": [],
+    "description": "Weekend relaxat în Grecia fără să-ți iei multe zile libere: zbor direct Ryanair Vineri–Luni (56€ dus-întors), fructe de mare și gyros în cartierul Ladadika, Turnul Alb și apusuri superbe pe faleza din Salonic.",
+    "featured": true,
+    "publishedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedFormatted": "6 Decembrie 2026"
+  },
+  {
     "id": "deal-targ-budapesta-auto-2026",
     "slug": "targ-de-craciun-budapesta-transport-propriu-hotel-moments-145-euro",
     "title": "Târgul de Crăciun din Budapesta (Bazilica Sf. Ștefan): 3 nopți la Hotel Mercure Korona 4★ (Transport Propriu)",
@@ -1156,14 +1856,14 @@
     "category": "Revelion",
     "badge": "🗼 Show Video pe Arcul de Triumf & Artificii",
     "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 176,
-    "discountPercent": 45,
+    "priceTotalPerPerson": 302,
+    "discountPercent": 27,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – BVA (Zbor Direct Ryanair)",
-      "price": 52,
+      "price": 178,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2026-12-30&dateIn=2027-01-01&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=BVA",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2026-12-30&dateIn=2027-01-01&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=BVA",
@@ -1233,7 +1933,8 @@
     "featured": true,
     "publishedAt": "2026-12-04T14:05:12.591025+00:00",
     "lastVerifiedAt": "2026-12-05T22:43:57.126049+00:00",
-    "lastVerifiedFormatted": "05 December 2026, 22:43"
+    "lastVerifiedFormatted": "05 December 2026, 22:43",
+    "originalPrice": 415
   },
   {
     "id": "deal-revelion-salonic-2027",
@@ -1334,27 +2035,27 @@
     "originCity": "București",
     "originCode": "OTP",
     "destinationCode": "MUC",
-    "dates": "14 – 19 Ianuarie 2027",
-    "departureDate": "2027-01-14",
-    "returnDate": "2027-01-19",
-    "nights": 5,
+    "dates": "28 Ianuarie – 1 Februarie 2027",
+    "departureDate": "2027-01-28",
+    "returnDate": "2027-02-01",
+    "nights": 4,
     "category": "Schi & Sporturi de Iarnă",
     "badge": "⛷️ 270 km Pârtii Conectate & Piscină Încălzită",
     "image": "https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 384,
+    "priceTotalPerPerson": 398,
     "discountPercent": 28,
     "transportType": "flight",
     "flight": {
       "airline": "Lufthansa",
       "airlineCode": "H4",
       "route": "OTP – MUC (Direct München + Transfer Alpii Salzburg)",
-      "price": 114,
+      "price": 128,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus",
-      "link": "https://www.kiwi.com/deep?from=OTP&to=MUC&departure=2027-01-14&return=2027-01-19&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=MUC&departure=2027-01-28&return=2027-02-01&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
       "directAirlineLink": "https://hisky.aero/ro",
       "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20MUC%20on%202027-01-21%20returning%202027-01-26&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/muc/270121/270126/?adultsv2=2",
-      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=MUC&departure=2027-01-14&return=2027-01-19&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
+      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=MUC&departure=2027-01-28&return=2027-02-01&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
       "momondoLink": "https://www.momondo.ro/flight-search/OTP-MUC/2027-01-21/2027-01-26/2adults",
       "isConnecting": false,
       "stops": "Direct"
@@ -1380,7 +2081,7 @@
       ],
       "priceTotal": 540,
       "pricePerPerson": 270,
-      "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Panther+Saalbach&checkin=2027-01-14&checkout=2027-01-19&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Panther+Saalbach&checkin=2027-01-28&checkout=2027-02-01&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -1392,7 +2093,7 @@
         "priceTotal": 540,
         "pricePerPerson": 270,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Panther+Saalbach&checkin=2027-01-14&checkout=2027-01-19&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Panther+Saalbach&checkin=2027-01-28&checkout=2027-02-01&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -1403,7 +2104,7 @@
         "priceTotal": 540,
         "pricePerPerson": 270,
         "type": "Compară prețuri • Oferte de sezon pe Agoda",
-        "link": "https://www.booking.com/searchresults.ro.html?ss=Alte+caz%C4%83ri+%C3%AEn+Saalbach-Hinterglemm&checkin=2027-01-14&checkout=2027-01-19&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Alte+caz%C4%83ri+%C3%AEn+Saalbach-Hinterglemm&checkin=2027-01-28&checkout=2027-02-01&group_adults=2&no_rooms=1&aid=304142"
       }
     ],
     "alternativeDates": [
@@ -1418,9 +2119,9 @@
     "description": "Unul dintre cele mai vaste și moderne domenii schiabile ale Europei: Skicircus Saalbach–Hinterglemm–Leogang–Fieberbrunn oferă 270 km de pârtii impecabile, 70 de instalații rapide și cabane alpine premiate.",
     "featured": true,
     "publishedAt": "2026-12-04T14:05:12.591025+00:00",
-    "lastVerifiedAt": "2026-12-05T22:43:57.126049+00:00",
-    "lastVerifiedFormatted": "05 December 2026, 22:43",
-    "originalPrice": 530
+    "lastVerifiedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedFormatted": "6 Decembrie 2026",
+    "originalPrice": 550
   },
   {
     "id": "deal-ski-sestriere-2027",
@@ -2308,9 +3009,9 @@
     "originCity": "București",
     "originCode": "OTP",
     "destinationCode": "MUC",
-    "dates": "14 – 19 Ianuarie 2027",
-    "departureDate": "2027-01-14",
-    "returnDate": "2027-01-19",
+    "dates": "5 – 10 Februarie 2027",
+    "departureDate": "2027-02-05",
+    "returnDate": "2027-02-10",
     "nights": 5,
     "category": "Schi & Sporturi de Iarnă",
     "badge": "⛷️ 239 km Pârtii transfrontaliere & Duty-Free Samnaun",
@@ -2324,11 +3025,11 @@
       "route": "OTP – FMM (Direct Memmingen + Transfer Valea Paznaun)",
       "price": 114,
       "baggageInfo": "Rucsac gratuit 40×30×20 cm inclus (echipament schi opțional)",
-      "link": "https://www.kiwi.com/deep?from=OTP&to=MUC&departure=2027-01-14&return=2027-01-19&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
+      "link": "https://www.kiwi.com/deep?from=OTP&to=MUC&departure=2027-02-05&return=2027-02-10&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
       "directAirlineLink": "https://www.wizzair.com/ro-ro",
       "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20FMM%20on%202027-01-17%20returning%202027-01-22&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/fmm/270117/270122/?adultsv2=2",
-      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=MUC&departure=2027-01-14&return=2027-01-19&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
+      "kiwiLink": "https://www.kiwi.com/deep?from=OTP&to=MUC&departure=2027-02-05&return=2027-02-10&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
       "momondoLink": "https://www.momondo.ro/flight-search/OTP-FMM/2027-01-17/2027-01-22/2adults",
       "isConnecting": false,
       "stops": "Direct"
@@ -2354,7 +3055,7 @@
       ],
       "priceTotal": 620,
       "pricePerPerson": 310,
-      "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Solaria+Ischgl&checkin=2027-01-14&checkout=2027-01-19&group_adults=2&no_rooms=1&aid=304142"
+      "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Solaria+Ischgl&checkin=2027-02-05&checkout=2027-02-10&group_adults=2&no_rooms=1&aid=304142"
     },
     "accommodationOptions": [
       {
@@ -2366,7 +3067,7 @@
         "priceTotal": 620,
         "pricePerPerson": 310,
         "type": "Disponibilitate confirmată • Pagina hotelului",
-        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Solaria+Ischgl&checkin=2027-01-14&checkout=2027-01-19&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Hotel+Solaria+Ischgl&checkin=2027-02-05&checkout=2027-02-10&group_adults=2&no_rooms=1&aid=304142"
       },
       {
         "provider": "Agoda",
@@ -2377,7 +3078,7 @@
         "priceTotal": 620,
         "pricePerPerson": 310,
         "type": "Compară prețuri • Oferte de sezon pe Agoda",
-        "link": "https://www.booking.com/searchresults.ro.html?ss=Alte+hoteluri+de+schi+%C3%AEn+Ischgl+Ischgl+%E2%80%94+Silvretta+Arena&checkin=2027-01-14&checkout=2027-01-19&group_adults=2&no_rooms=1&aid=304142"
+        "link": "https://www.booking.com/searchresults.ro.html?ss=Alte+hoteluri+de+schi+%C3%AEn+Ischgl+Ischgl+%E2%80%94+Silvretta+Arena&checkin=2027-02-05&checkout=2027-02-10&group_adults=2&no_rooms=1&aid=304142"
       }
     ],
     "alternativeDates": [
@@ -2392,8 +3093,8 @@
     "description": "Capitala europeană a schiului de înaltă altitudine (90% din domeniu se află între 2.000 și 2.872m)! Pe schiuri poți trece direct din Austria în stațiunea elvețiană duty-free Samnaun, te bucuri de cele mai rapide instalații pe cablu din Alpi și de o atmosferă après-ski de neuitat.",
     "featured": true,
     "publishedAt": "2026-12-03T17:04:07.241563+00:00",
-    "lastVerifiedAt": "2026-12-05T22:43:57.126049+00:00",
-    "lastVerifiedFormatted": "05 December 2026, 22:43",
+    "lastVerifiedAt": "2026-12-06T11:10:00Z",
+    "lastVerifiedFormatted": "6 Decembrie 2026",
     "originalPrice": 585
   },
   {
@@ -6184,14 +6885,14 @@
     "category": "City Break",
     "badge": "🛍️ Domul, Galeriile & Excursie la Lacul Como",
     "image": "https://images.unsplash.com/photo-1513581166391-887a96ddeafd?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 119,
-    "discountPercent": 48,
+    "priceTotalPerPerson": 139,
+    "discountPercent": 27,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – BGY (Direct)",
-      "price": 34,
+      "price": 54,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-15&dateIn=2027-01-18&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=BGY",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-15&dateIn=2027-01-18&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=BGY",
@@ -6247,7 +6948,8 @@
     "publishedAt": "2026-11-19T16:28:09.954599+00:00",
     "lastVerifiedAt": "2026-12-05T22:43:57.126049+00:00",
     "lastVerifiedFormatted": "05 December 2026, 22:43",
-    "description": "Ofertă verificată pe cont propriu pentru Milano & Domul Istoric (Lombardia, Italia): 3 nopți la Hotel Da Vinci 4★ Milano, cu zbor din București, în perioada 15 – 18 Ianuarie 2027, de la doar 122 €/persoană."
+    "description": "Ofertă verificată pe cont propriu pentru Milano & Domul Istoric (Lombardia, Italia): 3 nopți la Hotel Da Vinci 4★ Milano, cu zbor din București, în perioada 15 – 18 Ianuarie 2027, de la doar 122 €/persoană.",
+    "originalPrice": 190
   },
   {
     "id": "deal-exotic-aqaba-2027",
@@ -10364,13 +11066,13 @@
     "category": "City Break",
     "badge": "🗼 Turnul Eiffel & Luvru",
     "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 131,
-    "discountPercent": 52,
+    "priceTotalPerPerson": 148,
+    "discountPercent": 28,
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "IAS – BVA (Direct)",
-      "price": 50,
+      "price": 67,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-02-02&dateIn=2027-02-05&isConnectedFlight=false&isReturn=true&originIata=IAS&destinationIata=BVA",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-02-02&dateIn=2027-02-05&isConnectedFlight=false&isReturn=true&originIata=IAS&destinationIata=BVA",
@@ -10437,7 +11139,8 @@
     "publishedAt": "2026-11-09T17:48:58.195977+00:00",
     "transportType": "flight",
     "lastVerifiedAt": "2026-12-05T22:43:57.126049+00:00",
-    "lastVerifiedFormatted": "05 December 2026, 22:43"
+    "lastVerifiedFormatted": "05 December 2026, 22:43",
+    "originalPrice": 205
   },
   {
     "id": "deal-2028",

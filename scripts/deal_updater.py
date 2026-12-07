@@ -1724,31 +1724,22 @@ def run_comprehensive_update(discover_mode=True, max_new_deals=5):
 
                 if 'Ryanair' in airline:
 
-                    fares_cache = ryanair_by_origin.get(origin_code, ryanair_otp)
-
-                    target_iata = None
-
-                    for key, code in ryanair_dest_map.items():
-
-                        if key.lower() in dest.lower():
-
-                            target_iata = code
-
-                            break
-
-                    if target_iata and target_iata in fares_cache:
-
-                        live_price = fares_cache[target_iata].get('flight_price', int(round(fares_cache[target_iata].get('price', 0) * 2)))
-
-                        old_price = fl.get('price', 0)
-
-                        if 10 < live_price < old_price + 30:
-
-                            fl['price'] = live_price
-
-                            d['priceTotalPerPerson'] = live_price + ho.get('pricePerPerson', 0)
-
-                            updated_flights += 1
+                    # Verifică DOAR pe datele exacte ale ofertei (nu suprascrie Crăciun/Revelion cu minimul altei luni)
+                    dep_exact = d.get('departureDate')
+                    ret_exact = d.get('returnDate')
+                    dest_exact = d.get('destinationCode')
+                    if dep_exact and ret_exact and dest_exact:
+                        rt_exact = RyanairProvider.get_route_roundtrip(
+                            origin_code, dest_exact,
+                            min_duration=1, max_duration=14, max_price=500,
+                            date_from=dep_exact, date_to=ret_exact
+                        )
+                        if rt_exact and rt_exact.get('departure_date') == dep_exact and rt_exact.get('return_date') == ret_exact:
+                            live_price = rt_exact['flight_price']
+                            if live_price > 10 and live_price != fl.get('price', 0):
+                                fl['price'] = live_price
+                                d['priceTotalPerPerson'] = live_price + ho.get('pricePerPerson', 0)
+                                updated_flights += 1
 
                 else:
 

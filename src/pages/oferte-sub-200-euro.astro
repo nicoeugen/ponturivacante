@@ -43,10 +43,20 @@ const itemListJsonLd = {
 
   <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-      {budgetDeals.map(deal => (
+      {budgetDeals.slice(0, 48).map(deal => (
         <DealCard deal={deal} />
       ))}
     </div>
+    {budgetDeals.length > 48 && (
+      <div class="mt-10 text-center">
+        <a
+          href="/"
+          class="inline-flex items-center gap-2 px-7 py-3.5 rounded-2xl bg-slate-900 hover:bg-rose-600 text-white font-extrabold text-sm shadow-lg transition-colors"
+        >
+          <span>Explorează toate cele {budgetDeals.length} oferte sub 200 € &rarr;</span>
+        </a>
+      </div>
+    )}
   </section>
 
   <script type="application/ld+json" set:html={JSON.stringify(itemListJsonLd)} />

@@ -98,7 +98,11 @@ export function getStaticPaths() {
   });
 }
 
-const { cat, deals: catDeals } = Astro.props;
+const { cat, deals: rawCatDeals } = Astro.props;
+const catDeals = [...rawCatDeals].sort((a, b) =>
+  new Date(b.publishedAt || 0).getTime() - new Date(a.publishedAt || 0).getTime()
+);
+const visibleCatDeals = catDeals.slice(0, 48);
 
 const roSkiDeals = (() => {
   if (cat.slug === 'schi') {
@@ -184,12 +188,30 @@ const roSkiDeals = (() => {
       </a>
     </div>
 
-    {catDeals.length > 0 ? (
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-        {catDeals.map(deal => (
-          <DealCard deal={deal} />
-        ))}
-      </div>
+    {visibleCatDeals.length > 0 ? (
+      <>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+          {visibleCatDeals.map((deal, idx) => (
+            <DealCard deal={deal} eager={idx < 3} />
+          ))}
+        </div>
+        {catDeals.length > 48 && (
+          <div class="mt-10 text-center flex flex-wrap items-center justify-center gap-3">
+            <a
+              href="/oferte-sub-200-euro/"
+              class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-rose-600 hover:bg-rose-700 text-white font-extrabold text-xs sm:text-sm shadow-md transition-colors"
+            >
+              💸 Vezi top oferte sub 200 € &rarr;
+            </a>
+            <a
+              href="/"
+              class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-xs sm:text-sm shadow-md transition-colors"
+            >
+              🔍 Filtrează după oraș și buget &rarr;
+            </a>
+          </div>
+        )}
+      </>
     ) : (
       <div class="text-center py-16 bg-white rounded-3xl border border-slate-200 p-8 max-w-xl mx-auto">
         <div class="text-5xl mb-3">🎿</div>

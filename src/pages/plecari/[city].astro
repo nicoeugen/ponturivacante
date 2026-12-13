@@ -21,7 +21,11 @@ export function getStaticPaths() {
   });
 }
 
-const { airport, deals: cityDeals } = Astro.props;
+const { airport, deals: rawCityDeals } = Astro.props;
+const cityDeals = [...rawCityDeals].sort((a, b) =>
+  new Date(b.publishedAt || 0).getTime() - new Date(a.publishedAt || 0).getTime()
+);
+const visibleCityDeals = cityDeals.slice(0, 48);
 const otherAirports = airports.filter(a => a.code !== airport.code);
 ---
 
@@ -70,7 +74,9 @@ const otherAirports = airports.filter(a => a.code !== airport.code);
           Oferte active din {airport.city}
         </h2>
         <p class="text-xs sm:text-sm text-slate-500">
-          Găsite și verificate recent de algoritmul nostru.
+          {cityDeals.length > 48
+            ? `Afișăm cele mai recente 48 din ${cityDeals.length} oferte active, verificate recent.`
+            : 'Găsite și verificate recent de algoritmul nostru.'}
         </p>
       </div>
 
@@ -79,12 +85,30 @@ const otherAirports = airports.filter(a => a.code !== airport.code);
       </span>
     </div>
 
-    {cityDeals.length > 0 ? (
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-        {cityDeals.map(deal => (
-          <DealCard deal={deal} />
-        ))}
-      </div>
+    {visibleCityDeals.length > 0 ? (
+      <>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+          {visibleCityDeals.map((deal, idx) => (
+            <DealCard deal={deal} eager={idx < 3} />
+          ))}
+        </div>
+        {cityDeals.length > 48 && (
+          <div class="mt-10 text-center flex flex-wrap items-center justify-center gap-3">
+            <a
+              href="/oferte-sub-200-euro/"
+              class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-rose-600 hover:bg-rose-700 text-white font-extrabold text-xs sm:text-sm shadow-md transition-colors"
+            >
+              💸 Vezi top oferte sub 200 € &rarr;
+            </a>
+            <a
+              href="/paste-2027/"
+              class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-xs sm:text-sm shadow-md transition-colors"
+            >
+              🌷 Oferte Primăvară & Paște 2027 &rarr;
+            </a>
+          </div>
+        )}
+      </>
     ) : (
       <div class="text-center py-16 bg-white rounded-3xl border border-slate-200 p-8 max-w-xl mx-auto">
         <div class="text-5xl mb-3">✈️</div>

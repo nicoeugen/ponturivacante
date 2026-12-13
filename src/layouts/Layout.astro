@@ -49,12 +49,12 @@ const seoDescription = trimWords(description, 156);
 const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://ponturivacante.ro');
 
 // Imagine optimizată pentru Telegram, WhatsApp și rețele sociale
-// Pentru Unsplash folosim un singur parametru w=1200 (fără entități &amp;) pentru a menține dimensiunea sub 500 KB (Telegram respinge preview-uri > 5MB)
+// Pentru Unsplash folosim un singur parametru w=900 (fără entități &amp;) pentru a menține dimensiunea sub 300 KB (ideal pentru preview instant pe WhatsApp & Facebook)
 const ogImage = (() => {
   let img = image.startsWith('http') ? image : `https://ponturivacante.ro${image}`;
   if (img.includes('images.unsplash.com')) {
     const baseUrl = img.split('?')[0];
-    return `${baseUrl}?w=1200`;
+    return `${baseUrl}?w=900`;
   }
   return img;
 })();

@@ -301,6 +301,8 @@ searchIndex.sort((a, b) => b.count - a.count || a.minPrice - b.minPrice);
 
           if (sel.includes('craciun') || sel.includes('crăciun')) {
             matchCategory = cardCats.includes('craciun') || cardTitle.includes('craciun') || cardTitle.includes('crăciun');
+          } else if (sel.includes('paște') || sel.includes('paste')) {
+            matchCategory = cardCats.includes('paște') || cardCats.includes('paste') || cardTitle.includes('paște') || cardTitle.includes('paste') || cardTitle.includes('1 mai') || cardTitle.includes('primăvar') || cardTitle.includes('aprilie') || cardTitle.includes('martie');
           } else if (sel.includes('1 decembrie')) {
             matchCategory = cardCats.includes('1 decembrie') || cardTitle.includes('1 decembrie');
           } else if (sel.includes('revelion')) {

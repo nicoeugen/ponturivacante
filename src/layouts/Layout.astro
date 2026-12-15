@@ -134,32 +134,44 @@ const structuredData = {
           document.head.appendChild(script);
       })();
     </script>
-    <!-- Global Outbound Affiliate & Conversion Tracking (GA4 G-M00STPTRMY) -->
+    <!-- Global Outbound Affiliate, Mobile WebView Fix & Conversion Tracking (GA4 G-M00STPTRMY) -->
     <script is:inline>
-      document.addEventListener('click', function(e) {
-        const a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
-        if (!a || typeof window.gtag !== 'function') return;
-        const href = a.getAttribute('href') || '';
-        if (href.startsWith('/go/flight/')) {
-          const p = new URLSearchParams(href.split('?')[1] || '');
-          window.gtag('event', 'click_flight', {
-            deal_id: p.get('deal') || '',
-            airline: p.get('airline') || p.get('provider') || 'direct',
-            page_path: window.location.pathname
-          });
-        } else if (href.startsWith('/go/hotel/')) {
-          const p = new URLSearchParams(href.split('?')[1] || '');
-          window.gtag('event', 'click_hotel', {
-            deal_id: p.get('deal') || '',
-            provider: p.get('provider') || 'booking',
-            page_path: window.location.pathname
-          });
-        } else if (href.includes('t.me/')) {
-          window.gtag('event', 'click_community', { channel: 'telegram', page_path: window.location.pathname });
-        } else if (href.includes('whatsapp.com/channel')) {
-          window.gtag('event', 'click_community', { channel: 'whatsapp', page_path: window.location.pathname });
-        }
-      });
+      (function() {
+        var ua = navigator.userAgent || '';
+        var isMobileOrInApp = /Android|iPhone|iPad|iPod|Instagram|FBAN|FBAV|WhatsApp|Messenger|TikTok|Line\//i.test(ua);
+        document.addEventListener('click', function(e) {
+          var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+          if (!a) return;
+          var href = a.getAttribute('href') || '';
+
+          // Pe mobil si in browserele in-app (Instagram / WhatsApp / Facebook), target="_blank" pe linkurile /go/
+          // deschide frecvent o foaie goala cand se lanseaza aplicatia Booking sau compania aeriana.
+          if (isMobileOrInApp && a.getAttribute('target') === '_blank' && href.startsWith('/go/')) {
+            a.removeAttribute('target');
+          }
+
+          if (typeof window.gtag !== 'function') return;
+          if (href.startsWith('/go/flight/')) {
+            var p = new URLSearchParams(href.split('?')[1] || '');
+            window.gtag('event', 'click_flight', {
+              deal_id: p.get('deal') || '',
+              airline: p.get('airline') || p.get('provider') || 'direct',
+              page_path: window.location.pathname
+            });
+          } else if (href.startsWith('/go/hotel/')) {
+            var p2 = new URLSearchParams(href.split('?')[1] || '');
+            window.gtag('event', 'click_hotel', {
+              deal_id: p2.get('deal') || '',
+              provider: p2.get('provider') || 'booking',
+              page_path: window.location.pathname
+            });
+          } else if (href.includes('t.me/')) {
+            window.gtag('event', 'click_community', { channel: 'telegram', page_path: window.location.pathname });
+          } else if (href.includes('whatsapp.com/channel')) {
+            window.gtag('event', 'click_community', { channel: 'whatsapp', page_path: window.location.pathname });
+          }
+        });
+      })();
     </script>
   </head>
   <body class="min-h-screen flex flex-col justify-between">

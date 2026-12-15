@@ -1,13 +1,14 @@
 ---
 interface AccommodationOption {
-  provider: string;
-  providerId: string;
-  badge: string;
+  provider?: string;
+  providerId?: string;
+  badge?: string;
+  tier?: string;
   name: string;
   rating: number;
-  priceTotal: number;
+  priceTotal?: number;
   pricePerPerson: number;
-  type: string;
+  type?: string;
   link: string;
 }
 
@@ -18,11 +19,40 @@ interface Props {
 }
 
 const { options, dealId, nights } = Astro.props;
+
+const normalizedOptions = (options || []).map((opt, idx) => {
+  const link = opt.link || '';
+  const linkLower = link.toLowerCase();
+  const inferredId = opt.providerId
+    || (linkLower.includes('agoda.com') ? 'agoda'
+      : linkLower.includes('hostelworld.com') ? 'hostelworld'
+      : 'booking');
+  const inferredProvider = opt.provider
+    || (inferredId === 'agoda' ? 'Agoda'
+      : inferredId === 'hostelworld' ? 'Hostelworld'
+      : 'Booking.com');
+  const inferredBadge = opt.badge
+    || opt.tier
+    || (idx === 0 ? '⭐ Recomandat' : idx === 1 ? '💸 Opțiune Buget' : '✨ Confort Plus');
+  const inferredType = opt.type
+    || (inferredId === 'agoda' ? 'Ofertă partener'
+      : inferredId === 'hostelworld' ? 'Hostel / Buget'
+      : 'Hotel verificat • Anulare flexibilă');
+  return {
+    ...opt,
+    providerId: inferredId,
+    provider: inferredProvider,
+    badge: inferredBadge,
+    type: inferredType,
+    priceTotal: opt.priceTotal || (opt.pricePerPerson ? opt.pricePerPerson * 2 : 0),
+    link,
+  };
+});
 ---
 
 <div class="space-y-4">
-  <div class="flex items-center justify-between">
-    <h3 class="text-xl font-black text-slate-900 tracking-tight flex items-center gap-2">
+  <div class="flex flex-wrap items-center justify-between gap-2">
+    <h3 class="text-xl font-black text-slate-900 tracking-tight flex flex-wrap items-center gap-2">
       <span>🏨 Opțiuni de cazare verificate</span>
       <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-900">
         Disponibilitate confirmată
@@ -31,33 +61,35 @@ const { options, dealId, nights } = Astro.props;
   </div>
 
   <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-    {options.map((opt, idx) => {
+    {normalizedOptions.map((opt, idx) => {
       const isBooking = opt.providerId === 'booking';
       const isAgoda = opt.providerId === 'agoda';
-      const isHostel = opt.providerId === 'hostelworld';
+      const isPrimaryBooking = isBooking && idx === 0;
 
       return (
         <div class={`rounded-3xl p-5 border-2 flex flex-col justify-between transition-all duration-300 ${
-          isBooking 
+          isPrimaryBooking 
             ? 'bg-gradient-to-br from-blue-50/90 via-indigo-50/40 to-white border-blue-500/80 shadow-md ring-2 ring-blue-500/20' 
             : isAgoda 
             ? 'bg-gradient-to-br from-cyan-50/50 via-sky-50/30 to-white border-cyan-300 hover:border-cyan-400 shadow-sm'
-            : 'bg-white border-slate-200 hover:border-slate-300 shadow-sm'
+            : 'bg-white border-slate-200 hover:border-blue-300 shadow-sm'
         }`}>
           <div>
             <!-- Badge & Platform -->
-            <div class="flex items-center justify-between mb-3">
+            <div class="flex items-center justify-between gap-2 mb-3">
               <span class={`text-[11px] font-black px-2.5 py-1 rounded-full ${
-                isBooking 
+                isPrimaryBooking 
                   ? 'bg-blue-600 text-white' 
+                  : isBooking
+                  ? 'bg-slate-800 text-white'
                   : isAgoda 
                   ? 'bg-cyan-700 text-white' 
                   : 'bg-orange-500 text-white'
               }`}>
                 {opt.badge}
               </span>
-              <span class="text-xs font-bold text-slate-500">
-                pe {opt.provider} {isBooking && <span class="text-blue-700 font-extrabold">(Principal)</span>}
+              <span class="text-xs font-bold text-slate-500 whitespace-nowrap">
+                pe {opt.provider} {isPrimaryBooking && <span class="text-blue-700 font-extrabold">(Principal)</span>}
               </span>
             </div>
 

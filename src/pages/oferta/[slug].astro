@@ -185,7 +185,8 @@ const isCar = deal.transportType === 'car' ||
               (deal.flight && deal.flight.price === 0) || 
               (deal.flight && deal.flight.airline && deal.flight.airline.toLowerCase().includes('propriu'));
 
-const soloPrice = deal.flight.price + deal.hotel.priceTotal;
+const hotelTotalRoom = Number(deal.hotel?.priceTotal) || (Number(deal.hotel?.pricePerPerson || 0) * 2);
+const soloPrice = (isCar ? 0 : Number(deal.flight?.price || 0)) + hotelTotalRoom;
 const agencyEstimatedPrice = Math.round((deal.priceTotalPerPerson * 1.85) + 35);
 const savingsAmount = agencyEstimatedPrice - deal.priceTotalPerPerson;
 const savingsPercent = Math.round((savingsAmount / agencyEstimatedPrice) * 100);
@@ -1932,7 +1933,7 @@ const breadcrumbJsonLd = {
 
 
 
-  <script is:inline define:vars={{ duoPrice: deal.priceTotalPerPerson, soloPrice, duoHotel: deal.hotel.pricePerPerson, soloHotel: deal.hotel.priceTotal, dealFlightPrice: (isCar ? 0 : deal.flight.price), dealHotelTotal: deal.hotel.priceTotal, dealNights: deal.nights }}>
+  <script is:inline define:vars={{ duoPrice: deal.priceTotalPerPerson, soloPrice, duoHotel: deal.hotel.pricePerPerson, soloHotel: hotelTotalRoom, dealFlightPrice: (isCar ? 0 : deal.flight.price), dealHotelTotal: hotelTotalRoom, dealNights: deal.nights }}>
 
 
 

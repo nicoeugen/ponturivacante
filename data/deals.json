@@ -16,13 +16,13 @@
     "category": "Weekend",
     "badge": "🔥 Din Cluj • Doar 129€!",
     "image": "https://images.unsplash.com/photo-1513581166391-887a96ddeafd?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 129,
+    "priceTotalPerPerson": 125,
     "originalPrice": 215,
     "discountPercent": 40,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
-      "price": 43,
+      "price": 39,
       "stops": "Direct",
       "isConnecting": false,
       "baggageInfo": "Bagaj mic de mână inclus (40×20×25 cm)",
@@ -80,8 +80,8 @@
     "description": "Cel mai ieftin weekend al săptămânii cu plecare directă din Cluj-Napoca: zbor Ryanair de doar 43€ dus-întors (Vineri – Luni) + 3 nopți cazare centrală, ideal pentru Duomo, Navigli și Lacul Como.",
     "featured": true,
     "publishedAt": "2026-12-17T21:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec17-clj-bruges-149",
@@ -164,8 +164,8 @@
     "description": "Weekend prelungit (Vineri – Luni) din Cluj-Napoca spre Belgia cu zbor direct 50€ dus-întors: Grand-Place din Bruxelles, ciocolaterii artizanale și tren de 55 min spre canalele medievale din Bruges.",
     "featured": true,
     "publishedAt": "2026-12-17T21:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec17-otp-venetia-carnaval-169",
@@ -248,8 +248,8 @@
     "description": "Prinde deschiderea celebrului Carnaval de la Veneția cu zbor direct Ryanair de doar 59€ dus-întors: parade de măști pe Grand Canal, Piața San Marco și plimbare cu vaporetto pe insula colorată Burano.",
     "featured": true,
     "publishedAt": "2026-12-17T21:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec17-otp-bari-puglia-159",
@@ -332,8 +332,8 @@
     "description": "Weekend însorit în sudul Italiei (15°C și zero aglomerație): Bari Vecchia, stâncile spectaculoase din Polignano a Mare și căsuțele trulli UNESCO din Alberobello.",
     "featured": true,
     "publishedAt": "2026-12-17T21:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec17-otp-pisa-toscana-169",
@@ -416,8 +416,8 @@
     "description": "Explorează trei bijuterii ale Toscanei într-un singur weekend prelungit: Turnul Înclinat din Pisa, cetatea medievală Lucca și galeriile renascentiste din Florența.",
     "featured": true,
     "publishedAt": "2026-12-17T21:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec17-sbz-munchen-159",
@@ -500,8 +500,8 @@
     "description": "Weekend prelungit sub 160€ din Sibiu cu zbor direct Wizz Air de 62€ dus-întors: Marienplatz, Palatul Nymphenburg, berării bavareze și excursie opțională la Castelul Neuschwanstein.",
     "featured": true,
     "publishedAt": "2026-12-17T21:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec17-scv-milano-155",
@@ -584,8 +584,8 @@
     "description": "Escapadă de weekend din Bucovina direct în capitala modei: zbor direct Suceava – Bergamo de doar 66€ dus-întors + 3 nopți cazare centrală, ideal pentru Duomo, Città Alta și shopping.",
     "featured": true,
     "publishedAt": "2026-12-17T21:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec17-valentine-schi-alpi-209",
@@ -668,8 +668,8 @@
     "description": "Un Valentine's Day altfel, pe zăpadă și la spa în Alpii Italieni: zbor direct Ryanair de doar 43€ dus-întors (Joi – Luni) + 4 nopți la hotel montan 4★ lângă pârtii.",
     "featured": true,
     "publishedAt": "2026-12-17T21:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec17-valentine-schi-dolomiti-249",
@@ -752,8 +752,8 @@
     "description": "4 nopți romantice pe cele mai frumoase pârtii din Europa (Dolomiti Superski): zbor direct Ryanair spre Veneția-Treviso (72€ dus-întors) + cazare montană cu priveliște spre crestele UNESCO.",
     "featured": true,
     "publishedAt": "2026-12-17T21:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec17-8martie-valencia-259",
@@ -836,8 +836,8 @@
     "description": "Sărbătorește 8 Martie la 21°C în atmosfera spectaculoasă a festivalului Las Fallas din Valencia: paella autentică pe malul mării, Oceanogràfic, Grădinile Turia și artificii Mascletà zilnic.",
     "featured": true,
     "publishedAt": "2026-12-17T21:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec17-paste-viena-austrian-269",
@@ -920,8 +920,8 @@
     "description": "Unul dintre cele mai bune tarife de Paște & 1 Mai 2027: zbor direct de linie cu Austrian Airlines (bagaj de cabină 8 kg inclus!) de doar 106€ dus-întors + 5 nopți în grădinile înflorite de la Schönbrunn și Belvedere.",
     "featured": true,
     "publishedAt": "2026-12-17T21:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec17-paste-budapesta-tarom-259",
@@ -1004,8 +1004,8 @@
     "description": "5 nopți de Paște & 1 Mai 2027 în Perla Dunării cu zbor direct TAROM (troller de cabină inclus!): băi termale Széchenyi, croazieră de seară pe Dunăre pe lângă Parlament și Bastionul Pescarilor.",
     "featured": true,
     "publishedAt": "2026-12-17T21:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec17-8martie-marrakech-289",
@@ -1088,8 +1088,8 @@
     "description": "Evadare exotică la 25°C chiar de 8 Martie: 4 nopți într-un riad tradițional cu terasă panoramică în Marrakech, Grădinile Majorelle, souk-uri pline de culoare și cină sub stele în deșertul Agafay.",
     "featured": true,
     "publishedAt": "2026-12-17T21:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec17-8martie-tenerife-499",
@@ -1172,8 +1172,8 @@
     "description": "O săptămână la 24°C cu zbor direct București – Tenerife Sud chiar de 8 Martie: plaje oceanice, Loro Parque, croazieră printre delfini la Los Gigantes și peisajele lunare ale vulcanului Teide.",
     "featured": true,
     "publishedAt": "2026-12-17T21:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec16-8martie-bologna-129",
@@ -1256,8 +1256,8 @@
     "description": "Cadoul perfect de 8 Martie: zbor direct Ryanair verificat live la doar 43€ dus-întors (Sâmbătă–Luni) + 2 nopți în capitala gastronomiei italiene, cu opțiune de excursie de 37 min cu trenul până la Florența.",
     "featured": true,
     "publishedAt": "2026-12-16T18:45:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec16-1mai-bruges-iasi-239",
@@ -1340,8 +1340,8 @@
     "description": "Super pont din Iași chiar în minivacanța de 1 Mai & Paște 2027 (28 Aprilie – 2 Mai): zbor direct Ryanair verificat live (92€ dus-întors) + 4 nopți în centrul Bruxelles-ului, ideal pentru canalele din Bruges și Gent.",
     "featured": true,
     "publishedAt": "2026-12-16T18:45:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec16-gdansk-primavara-149",
@@ -1424,8 +1424,8 @@
     "description": "Una dintre cele mai fotogenice capitale hanseatice ale Europei la preț minuscul: zbor direct Ryanair 42€ dus-întors (Vineri–Marți) + 4 nopți la hotel de top 4★ în inima orașului vechi din Gdansk.",
     "featured": true,
     "publishedAt": "2026-12-16T18:45:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec16-catania-sicilia-139",
@@ -1508,8 +1508,8 @@
     "description": "Fugi de frigul din ianuarie în Sicilia însorită: weekend prelungit (Vineri–Luni) cu zbor direct Ryanair 46€ dus-întors și 3 nopți în Catania, cu acces rapid la Taormina, Etna și Siracuza.",
     "featured": true,
     "publishedAt": "2026-12-16T18:45:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec16-malaga-soare-159",
@@ -1592,8 +1592,8 @@
     "description": "Tapas pe terasă la 19°C în miezul iernii: zbor direct Ryanair Joi–Duminică (57€ dus-întors) + 3 nopți la hotel 4★ în Malaga, la doi pași de Alcazaba, Muzeul Picasso și faleza Muelle Uno.",
     "featured": true,
     "publishedAt": "2026-12-16T18:45:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec16-paris-cluj-primavara-239",
@@ -1676,8 +1676,8 @@
     "description": "5 nopți de primăvară în Paris cu magnolii înflorite și zbor direct Ryanair din Cluj-Napoca la doar 61€ dus-întors — suficient timp pentru Luvru, Montmartre, croazieră pe Sena și Disneyland.",
     "featured": true,
     "publishedAt": "2026-12-16T18:45:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec16-como-cluj-primavara-229",
@@ -1760,8 +1760,8 @@
     "description": "O săptămână întreagă în nordul Italiei cu zbor direct din Cluj la doar 44€ dus-întors: explorează Città Alta din Bergamo, satele Bellagio & Varenna pe Lacul Como și Duomo din Milano.",
     "featured": true,
     "publishedAt": "2026-12-16T18:45:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec16-londra-cluj-primavara-269",
@@ -1780,13 +1780,13 @@
     "category": "City Break",
     "badge": "🇬🇧 6 Nopți Londra • Din Cluj",
     "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 271,
+    "priceTotalPerPerson": 270,
     "originalPrice": 440,
     "discountPercent": 39,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
-      "price": 65,
+      "price": 64,
       "stops": "Direct",
       "isConnecting": false,
       "baggageInfo": "Bagaj mic de mână inclus (40×20×25 cm)",
@@ -1844,8 +1844,8 @@
     "description": "6 nopți complete în Londra primăvara cu zbor direct din Cluj-Napoca (63€ dus-întors) și cazare excelent conectată la trenul Stansted Express și metroul central.",
     "featured": true,
     "publishedAt": "2026-12-16T18:45:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec16-garda-iasi-primavara-249",
@@ -1864,13 +1864,13 @@
     "category": "City Break",
     "badge": "🌿 Lacul Garda • Din Iași",
     "image": "https://images.unsplash.com/photo-1513581166391-887a96ddeafd?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 249,
+    "priceTotalPerPerson": 247,
     "originalPrice": 410,
     "discountPercent": 39,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
-      "price": 61,
+      "price": 59,
       "stops": "Direct",
       "isConnecting": false,
       "baggageInfo": "Bagaj mic de mână inclus (40×20×25 cm)",
@@ -1928,8 +1928,8 @@
     "description": "Vacanță superbă de primăvară din Iași (6 nopți): combină shopping-ul în Milano cu romantica Veronă și apele turcoaz ale Lacului Garda (Sirmione & Malcesine), cu zbor direct Ryanair 61€ dus-întors.",
     "featured": true,
     "publishedAt": "2026-12-16T18:45:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec16-dublin-cluj-169",
@@ -2012,8 +2012,8 @@
     "description": "Escapadă irlandeză scurtă și accesibilă din Cluj-Napoca: zbor direct Ryanair la 68€ dus-întors + 2 nopți în centrul Dublinului pentru Temple Bar, Biblioteca Trinity College și Guinness Storehouse.",
     "featured": true,
     "publishedAt": "2026-12-16T18:45:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec16-edinburgh-primavara-289",
@@ -2032,13 +2032,13 @@
     "category": "City Break",
     "badge": "🏰 Scoția • 5 Nopți Primăvară",
     "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 292,
+    "priceTotalPerPerson": 301,
     "originalPrice": 460,
     "discountPercent": 37,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
-      "price": 122,
+      "price": 131,
       "stops": "Direct",
       "isConnecting": false,
       "baggageInfo": "Bagaj mic de mână inclus (40×20×25 cm)",
@@ -2096,8 +2096,8 @@
     "description": "Una dintre cele mai magice capitale europene: 5 nopți în Edinburgh cu zbor direct Ryanair din București — ideal pentru Castelul Edinburgh, Victoria Street, Arthur's Seat și o excursie de o zi în Scottish Highlands.",
     "featured": true,
     "publishedAt": "2026-12-16T18:45:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec16-bristol-bath-219",
@@ -2116,13 +2116,13 @@
     "category": "City Break",
     "badge": "🏛️ Bath UNESCO • Zbor Direct",
     "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 232,
+    "priceTotalPerPerson": 227,
     "originalPrice": 355,
     "discountPercent": 38,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
-      "price": 105,
+      "price": 100,
       "stops": "Direct",
       "isConnecting": false,
       "baggageInfo": "Bagaj mic de mână inclus (40×20×25 cm)",
@@ -2180,8 +2180,8 @@
     "description": "Descoperă bijuteria arhitecturală a Angliei: 3 nopți de primăvară în Bristol & Bath (orașul lui Jane Austen și al Băilor Romane UNESCO, la doar 12 min cu trenul), cu zbor direct Ryanair din București.",
     "featured": true,
     "publishedAt": "2026-12-16T18:45:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec15-schi-alpi-199",
@@ -2264,8 +2264,8 @@
     "description": "Probabil cel mai bun chilipir la schi din sezon: zbor direct Ryanair de doar 42€ dus-întors spre Bergamo + 4 nopți la hotel 4★ lângă pârtiile din Alpii Lombardezi (Aprica & Passo Tonale).",
     "featured": true,
     "publishedAt": "2026-12-15T17:35:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec15-tsr-milano-139",
@@ -2348,8 +2348,8 @@
     "description": "Weekend prelungit (Vineri – Luni) din Timișoara sub 140€ total: zbor direct Wizz Air de 56€ dus-întors + 3 nopți de cazare centrală, ideal pentru Duomo, Navigli și Città Alta.",
     "featured": true,
     "publishedAt": "2026-12-15T17:35:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec15-clj-bologna-149",
@@ -2432,8 +2432,8 @@
     "description": "Weekend gastronomic în capitala culinară a Italiei cu plecare directă din Cluj-Napoca: zbor direct 60€ + 3 nopți hotel 4★, cu posibilitate de excursie de o zi cu trenul rapid în Florența (35 min).",
     "featured": true,
     "publishedAt": "2026-12-15T17:35:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec15-otp-bologna-169",
@@ -2516,8 +2516,8 @@
     "description": "Escapadă de weekend în Emilia-Romagna: portico-urile UNESCO din Bologna, paste autentice, plus tren de 25 min până la Modena și Muzeul Enzo Ferrari.",
     "featured": true,
     "publishedAt": "2026-12-15T17:35:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec15-clj-paris-199",
@@ -2600,8 +2600,8 @@
     "description": "City break la Paris sub 200€ cu plecare directă din Cluj-Napoca (Vineri – Luni): Turnul Eiffel, Muzeul Luvru, Montmartre și croazieră pe Sena cu zbor direct Wizz Air.",
     "featured": true,
     "publishedAt": "2026-12-15T17:35:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec15-ias-milano-169",
@@ -2684,8 +2684,8 @@
     "description": "Escapadă rapidă de weekend cu plecare directă din Iași: 3 nopți în capitala modei, Piazza Duomo, Galeriile Vittorio Emanuele și opțional o zi la Lacul Como.",
     "featured": true,
     "publishedAt": "2026-12-15T17:35:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec15-otp-salonic-179",
@@ -2768,8 +2768,8 @@
     "description": "Weekend relaxant pe malul Mării Egee (Vineri – Luni): plimbări pe promenada Turnului Alb, taverne autentice în cartierul Ladadika, cafea grecească și temperaturi blânde de februarie.",
     "featured": true,
     "publishedAt": "2026-12-15T17:35:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec15-otp-napoli-189",
@@ -2852,8 +2852,8 @@
     "description": "3 nopți autentice în sudul Italiei (Vineri – Luni): pizza napoletană originală, centrul istoric Spaccanapoli, ruinele din Pompei și o excursie de o zi spre Sorrento sau Coasta Amalfi.",
     "featured": true,
     "publishedAt": "2026-12-15T17:35:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec15-otp-madrid-229",
@@ -2936,8 +2936,8 @@
     "description": "4 nopți vibrante în capitala Spaniei: Palatul Regal, Parcul Retiro, Muzeul Prado, tapas în Mercado de San Miguel și opțional o zi în Toledo medieval (30 min cu trenul).",
     "featured": true,
     "publishedAt": "2026-12-15T17:35:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec15-otp-viena-austrian-209",
@@ -3020,8 +3020,8 @@
     "description": "Zbor direct de linie cu Austrian Airlines (bagaj de cabină troller 8 kg inclus!) + 3 nopți ultracentral în Viena: Palatul Schönbrunn, Belvedere, cafenele vieneze și muzee de clasă mondială.",
     "featured": true,
     "publishedAt": "2026-12-15T17:35:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec15-paste-milano-iasi-259",
@@ -3104,8 +3104,8 @@
     "description": "Super tarif de Paște & 1 Mai 2027 cu plecare directă din Iași (5 nopți, 22°C!): zbor direct 106€ + hotel 4★, combinație ideală între Milano, Bellagio și Varenna pe Lacul Como.",
     "featured": true,
     "publishedAt": "2026-12-15T17:35:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec15-paste-madrid-otp-359",
@@ -3188,8 +3188,8 @@
     "description": "Minivacanța de Paște & 1 Mai 2027 la 23°C în inima Spaniei: 5 nopți în Madrid cu zbor direct Ryanair, terasele din La Latina, Parcul Retiro și excursii de o zi la Toledo și Segovia.",
     "featured": true,
     "publishedAt": "2026-12-15T17:35:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec15-exotic-gran-canaria-419",
@@ -3272,8 +3272,8 @@
     "description": "O săptămână întreagă la 24°C și ocean în Insulele Canare chiar de 8 Martie: zbor de doar 187€ dus-întors (cu escală scurtă) + 7 nopți în zona însorită Maspalomas & Playa del Inglés.",
     "featured": true,
     "publishedAt": "2026-12-15T17:35:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec14-paste-catania-sicilia",
@@ -3358,8 +3358,8 @@
     "description": "Vacanță de Paște & 1 Mai 2027 în Sicilia cu 24°C și zbor direct Ryanair de doar 110€ dus-întors: explorează Taormina, Isola Bella, vulcanul Etna și gastronomia siciliană din Catania.",
     "featured": true,
     "publishedAt": "2026-12-14T19:20:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec14-paste-roma-iasi",
@@ -3444,8 +3444,8 @@
     "description": "Pachet complet de Paște & 1 Mai 2027 cu plecare directă din Iași (5 nopți în Cetatea Eternă): Colosseum, Vatican, Fontana di Trevi, Trastevere și 23°C la final de aprilie.",
     "featured": true,
     "publishedAt": "2026-12-14T19:20:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec14-paste-milano-timisoara",
@@ -3530,8 +3530,8 @@
     "description": "Minivacanță de 5 nopți de Paște & 1 Mai 2027 cu zbor direct din Timișoara: combină Piazza Duomo și cartierul Navigli cu o excursie de o zi cu vaporașul pe Lacul Como (Bellagio & Varenna).",
     "featured": true,
     "publishedAt": "2026-12-14T19:20:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec14-paste-roma-cluj",
@@ -3616,8 +3616,8 @@
     "description": "Sărbătorește Paștele & 1 Mai 2027 la Roma cu plecare directă din Cluj-Napoca: 5 nopți perfecte pentru Colosseum, Vatican, Villa Borghese și cine autentice în Trastevere.",
     "featured": true,
     "publishedAt": "2026-12-14T19:20:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec14-paste-barcelona-cluj",
@@ -3702,8 +3702,8 @@
     "description": "5 nopți însorite de Paște & 1 Mai 2027 în Barcelona cu plecare directă din Cluj-Napoca: Sagrada Familia, Parc Güell, Cartierul Gotic și plimbări pe faleza Barceloneta la 22°C.",
     "featured": true,
     "publishedAt": "2026-12-14T19:20:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec14-cra-milano-139",
@@ -3788,8 +3788,8 @@
     "description": "Super chilipir de weekend prelungit (Vineri – Luni) din Craiova: zbor direct de doar 52€ dus-întors spre Bergamo/Milano + 3 nopți de cazare centrală, ideal pentru shopping și Città Alta.",
     "featured": true,
     "publishedAt": "2026-12-14T19:20:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec14-sbz-munchen-179",
@@ -3874,8 +3874,8 @@
     "description": "Escapadă de weekend (Vineri – Luni) cu zbor direct din Sibiu spre Allgäu/München: combină Marienplatz și berăriile bavareze cu o excursie de poveste la Castelul Neuschwanstein și Alpii Bavarezi.",
     "featured": true,
     "publishedAt": "2026-12-14T19:20:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec14-scv-roma-189",
@@ -3960,8 +3960,8 @@
     "description": "Weekend prelungit (Vineri – Luni) din Suceava spre Roma cu zbor direct Wizz Air de 88€ dus-întors: temperaturi blânde de februarie (15°C), fără aglomerația verii la Colosseum și Vatican.",
     "featured": true,
     "publishedAt": "2026-12-14T19:20:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec14-schi-livigno-dolomiti-229",
@@ -4046,8 +4046,8 @@
     "description": "4 nopți la schi în Alpii Italieni cu zbor direct de doar 58€ dus-întors: pârtii de Cupă Mondială la Bormio, shopping duty-free în Livigno și relaxare în celebrele băi termale alpine QC Terme.",
     "featured": true,
     "publishedAt": "2026-12-14T19:20:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec14-schi-cortina-dolomiti-259",
@@ -4132,8 +4132,8 @@
     "description": "Schiează pe celebrele pârtii olimpice din Dolomiti Superski (1.200 km de pârtii): zbor direct Ryanair spre Veneția-Treviso (76€ dus-întors, ~1h45 transfer auto spre Cortina) + 4 nopți la munte.",
     "featured": true,
     "publishedAt": "2026-12-14T19:20:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec14-soare-larnaca-cipru-195",
@@ -4218,8 +4218,8 @@
     "description": "Fugi de frigul din februarie direct la 20°C și palmieri în Larnaca, sub 200€ total! 4 nopți la hotel 4★ pe promenada Finikoudes + zbor direct Wizz Air, perfect pentru plimbări la mare, flamingo pe Lacul Sărat și taverne cipriote.",
     "featured": true,
     "publishedAt": "2026-12-14T19:20:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec14-valentine-malaga-249",
@@ -4304,8 +4304,8 @@
     "description": "Valentine's Day romantic la 20°C pe Costa del Sol: 4 nopți în Malaga (Joi – Luni), plimbări prin cetatea Alcazaba, tapas în centrul vechi și excursie de o zi în satul alb Mijas sau Ronda.",
     "featured": true,
     "publishedAt": "2026-12-14T19:20:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec14-exotic-tenerife-7n-489",
@@ -4390,8 +4390,8 @@
     "description": "O săptămână întreagă la 24°C în ianuarie, cu zbor direct București – Tenerife Sud: plaje vulcanice, piscine încălzite, Loro Parque, delfini la Los Gigantes și priveliști incredibile de pe vulcanul Teide.",
     "featured": true,
     "publishedAt": "2026-12-14T19:20:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec13-paste-milano",
@@ -4476,8 +4476,8 @@
     "description": "Cel mai ieftin pachet de Paște & 1 Mai 2027 din București (5 nopți, 22°C!): zbor direct de doar 70€ dus-întors, plimbări cu vaporașul pe Lacul Como (Bellagio, Varenna), Piazza Duomo și aperitivo în Navigli.",
     "featured": true,
     "publishedAt": "2026-12-13T19:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec13-paste-venetia",
@@ -4562,8 +4562,8 @@
     "description": "5 nopți de primăvară însorită în Veneția chiar de Paște & 1 Mai 2027: Piața San Marco, Podul Rialto, insulele colorate Burano & Murano și o excursie rapidă cu trenul la Verona sau Padova — zbor Wizz Air 82€!",
     "featured": true,
     "publishedAt": "2026-12-13T19:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec13-paste-roma",
@@ -4648,8 +4648,8 @@
     "description": "Petrece 5 nopți la 24°C în Orașul Etern de Paște & 1 Mai 2027: Colosseum, Vatican, Fontana di Trevi, terasele înflorite din Trastevere și o excursie de o zi la Vila d'Este din Tivoli.",
     "featured": true,
     "publishedAt": "2026-12-13T19:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec13-paste-mallorca",
@@ -4734,8 +4734,8 @@
     "description": "6 nopți de vară timpurie în Mallorca chiar de Paște & 1 Mai 2027: golfurile turcoaz Caló des Moro și Cala Pi, Catedrala din Palma, munții Tramuntana și plajă la 24°C fără aglomerația verii.",
     "featured": true,
     "publishedAt": "2026-12-13T19:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec13-paste-paphos",
@@ -4820,8 +4820,8 @@
     "description": "Paște Ortodox autentic cu vreme de vară adevărată (26°C și baie în mare!): 6 nopți pe plajă în Paphos, croazieră spre Laguna Albastră, Stânca Afroditei și taverne cipriote cu meze tradițional.",
     "featured": true,
     "publishedAt": "2026-12-13T19:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec13-paste-napoli-amalfi",
@@ -4906,8 +4906,8 @@
     "description": "Unul dintre cele mai spectaculoase itinerarii din Europa chiar de Paște & 1 Mai 2027: pizza autentică în Napoli, excursie pe Coasta Amalfi (Positano & Amalfi), insula Capri și Pompeii, la 23°C.",
     "featured": true,
     "publishedAt": "2026-12-13T19:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec13-paste-paris",
@@ -4926,13 +4926,13 @@
     "category": "City Break",
     "badge": "🗼 Paște & 1 Mai la Paris • 4 Nopți",
     "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 363,
+    "priceTotalPerPerson": 362,
     "originalPrice": 485,
     "discountPercent": 28,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
-      "price": 174,
+      "price": 173,
       "stops": "Direct",
       "baggage": "Bagaj mic de mână inclus (40×20×25 cm)",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-04-28&dateIn=2027-05-02&isConnectedFlight=false&isReturn=true&discount=0&originIata=OTP&destinationIata=BVA",
@@ -4992,8 +4992,8 @@
     "description": "Parisul înflorit de primăvară în minivacanța de Paște & 1 Mai 2027: Turnul Eiffel, Grădinile Tuileries și Luxembourg, Luvru, Montmartre și o zi magică opțională la Disneyland Paris!",
     "featured": false,
     "publishedAt": "2026-12-13T19:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec13-8martie-roma",
@@ -5078,8 +5078,8 @@
     "description": "Cadoul ideal de Ziua Femeii: 3 nopți la 17°C în Roma (6–9 Martie), exact în weekendul de 8 Martie, cu Colosseum, Vatican, Fontana di Trevi și cine romantice în Trastevere.",
     "featured": true,
     "publishedAt": "2026-12-13T19:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec13-8martie-barcelona",
@@ -5164,8 +5164,8 @@
     "description": "Sărbătorește 8 Martie la 18°C pe malul Mediteranei: 4 nopți în Barcelona (5–9 Martie), Sagrada Família, Parcul Güell, tapas în El Born și plimbări însorite pe Barceloneta.",
     "featured": true,
     "publishedAt": "2026-12-13T19:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec13-8martie-madrid-tsr",
@@ -5250,8 +5250,8 @@
     "description": "Weekend prelungit de 8 Martie cu plecare directă Wizz Air din Timișoara: Palatul Regal, tapas la Mercado de San Miguel, Muzeul Prado și apusuri superbe la Templul Debod.",
     "featured": true,
     "publishedAt": "2026-12-13T19:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec13-milano-suceava",
@@ -5336,8 +5336,8 @@
     "description": "4 nopți în Milano cu plecare directă din Suceava (zbor Wizz Air doar 57€ dus-întors!): Piazza Duomo, shopping de iarnă, cartierul Navigli și o excursie ușoară cu trenul pe Lacul Como.",
     "featured": true,
     "publishedAt": "2026-12-13T19:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec12-paste-salonic",
@@ -5422,8 +5422,8 @@
     "description": "Petrece Paștele Ortodox & 1 Mai 2027 în Grecia la 23°C: slujba de Înviere la bisericile bizantine din Salonic, miel la proțap la tavernele din Ladadika și primele zile de plajă pe peninsula Halkidiki — zbor direct 96€!",
     "featured": true,
     "publishedAt": "2026-12-12T15:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec12-paste-malta",
@@ -5508,8 +5508,8 @@
     "description": "6 nopți însorite de Paște & 1 Mai 2027 în Malta (24°C): croazieră la Laguna Albastră din Comino, cetățile istorice Valletta și Mdina și plaje spectaculoase, la jumătate față de charterele de sărbători.",
     "featured": true,
     "publishedAt": "2026-12-12T15:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec12-paste-atena",
@@ -5594,8 +5594,8 @@
     "description": "Trăiește atmosfera magică a Paștelui grecesc la 23°C în Atena: procesiuni cu lumânări pe colina Lycabettus, Acropole, cartierul Plaka și croazieră de o zi spre insulele Hydra și Aegina.",
     "featured": true,
     "publishedAt": "2026-12-12T15:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec12-paste-barcelona",
@@ -5680,8 +5680,8 @@
     "description": "Minivacanța perfectă de Paște & 1 Mai 2027 în capitala Cataloniei: 5 nopți însorite (22°C), Sagrada Família, Parcul Güell, plaja Barceloneta și tapas autentice, cu zbor direct Wizz Air din București.",
     "featured": true,
     "publishedAt": "2026-12-12T15:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec12-8martie-paris",
@@ -5766,8 +5766,8 @@
     "description": "Cel mai frumos cadou de 8 Martie (Vineri–Luni, exact de Ziua Femeii!): croazieră romantică pe Sena, Turnul Eiffel, Luvru și cafenelele pariziene, cu zbor direct Ryanair și 3 nopți la hotel 4★.",
     "featured": true,
     "publishedAt": "2026-12-12T15:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec12-8martie-milano",
@@ -5852,8 +5852,8 @@
     "description": "Weekend prelungit de 8 Martie (4 nopți) în capitala modei italiene: Piazza Duomo, aperitivo pe canalele Navigli și o zi superbă la Bellagio și Varenna pe Lacul Como — zbor direct de doar 51€ dus-întors!",
     "featured": true,
     "publishedAt": "2026-12-12T15:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec12-8martie-venetia",
@@ -5938,8 +5938,8 @@
     "description": "4 nopți de poveste pe canalele Veneției de 8 Martie: plimbări la apus pe Podul Rialto, Piața San Marco și insulele colorate Burano & Murano, cu zbor direct Wizz Air de doar 54€ dus-întors.",
     "featured": true,
     "publishedAt": "2026-12-12T15:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec12-schi-madonna-cluj",
@@ -6024,8 +6024,8 @@
     "description": "150 km de pârtii legendare în Dolomiții Brenta (Madonna di Campiglio + Pinzolo + Folgarida-Marilleva) cu un zbor direct Ryanair incredibil din Cluj-Napoca de sub 40€ dus-întors!",
     "featured": true,
     "publishedAt": "2026-12-12T15:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec12-valencia-fallas-cluj",
@@ -6110,8 +6110,8 @@
     "description": "Prinde exact punctul culminant al celebrului festival UNESCO Las Fallas din Valencia (15–19 Martie, cu paradele Ofrenda de Flores și focurile de artificii Nit del Foc!) cu zbor direct Wizz Air din Cluj-Napoca!",
     "featured": true,
     "publishedAt": "2026-12-12T15:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec12-milano-timisoara",
@@ -6196,8 +6196,8 @@
     "description": "4 nopți în Milano cu plecare directă din Timișoara (zbor Wizz Air 56€ dus-întors): Domul, Galleria Vittorio Emanuele II, reducerile de iarnă și o excursie de o zi cu trenul spre Lacul Como sau Bergamo.",
     "featured": true,
     "publishedAt": "2026-12-12T15:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec12-bruges-iasi",
@@ -6216,13 +6216,13 @@
     "category": "Weekend",
     "badge": "🇧🇪 Din Iași • Zbor Direct 57€",
     "image": "https://images.unsplash.com/photo-1491557345352-5929e343eb89?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 172,
+    "priceTotalPerPerson": 173,
     "originalPrice": 225,
     "discountPercent": 28,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
-      "price": 67,
+      "price": 68,
       "stops": "Direct",
       "baggage": "Bagaj mic de mână inclus (40×20×25 cm)",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-02-15&dateIn=2027-02-18&isConnectedFlight=false&isReturn=true&discount=0&originIata=IAS&destinationIata=CRL",
@@ -6282,8 +6282,8 @@
     "description": "Escapadă belgiană de 3 nopți cu plecare directă Ryanair din Iași: Grand-Place, Atomium, ciocolată belgiană artizanală și o zi de poveste pe canalele medievale din Bruges și Gent.",
     "featured": false,
     "publishedAt": "2026-12-12T15:05:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec11-paphos-8martie",
@@ -6368,8 +6368,8 @@
     "description": "Cadoul ideal de 8 Martie: 5 nopți însorite la 21°C în Paphos (Cipru), chiar pe plajă, cu zbor direct Ryanair din București, apusuri la Stânca Afroditei și croazieră spre Laguna Albastră.",
     "featured": true,
     "publishedAt": "2026-12-11T20:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec11-viena-valentines",
@@ -6454,8 +6454,8 @@
     "description": "Weekend prelungit romantic de Valentine's Day în capitala imperială: cafenelele istorice vieneze (Sacher, Central), Palatul Schönbrunn, Belvedere și concerte de muzică clasică, cu zbor direct Ryanair.",
     "featured": true,
     "publishedAt": "2026-12-11T20:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec11-schi-torino-vialattea",
@@ -6540,8 +6540,8 @@
     "description": "Una dintre cele mai accesibile stațiuni alpine din Italia (100 km de pârtii olimpice, legată cu tren direct de 1h10 din Torino!): zbor direct Wizz Air 72€ dus-întors și 4 nopți ski-in/ski-out la hotel 4★ cu spa.",
     "featured": true,
     "publishedAt": "2026-12-11T20:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec11-bologna-cluj",
@@ -6626,8 +6626,8 @@
     "description": "4 nopți în inima gastronomiei italiene cu zbor direct Wizz Air din Cluj-Napoca: porticuri UNESCO, Piazza Maggiore, tagliatelle al ragù autentice și excursii rapide cu trenul de mare viteză spre Florența sau Modena.",
     "featured": true,
     "publishedAt": "2026-12-11T20:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec11-roma-iasi",
@@ -6712,8 +6712,8 @@
     "description": "4 nopți în Orașul Etern cu plecare directă din Iași: Colosseum, Bazilica Sfântul Petru, Fontana di Trevi și cine autentice în cartierul Trastevere, cu zbor direct Wizz Air 81€ dus-întors.",
     "featured": true,
     "publishedAt": "2026-12-11T20:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec11-bruges-valentines",
@@ -6798,8 +6798,8 @@
     "description": "Petrece Valentine's Day în „Veneția Nordului” — canale romantice, ciocolaterii artizanale, plimbări cu trăsura și centrul medieval UNESCO din Bruges + Gent — weekend perfect Vineri–Luni cu zbor direct Ryanair.",
     "featured": true,
     "publishedAt": "2026-12-11T20:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec11-revelion-bruxelles-cluj",
@@ -6884,8 +6884,8 @@
     "description": "5 nopți de sărbătoare în Belgia cu zbor direct Ryanair din Cluj-Napoca la doar 100€ dus-întors: spectacolul de Anul Nou din Grand-Place, târgul Winter Wonders și excursii cu trenul în Bruges și Gent!",
     "featured": true,
     "publishedAt": "2026-12-11T20:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec11-nisa-monaco-primavara",
@@ -6970,8 +6970,8 @@
     "description": "Evadare elegantă de primăvară pe Riviera Franceză: plimbări pe Promenade des Anglais, centrul vechi Vieux Nice, satul medieval Èze și o excursie de 25 min cu trenul panoramic până în Principatul Monaco!",
     "featured": true,
     "publishedAt": "2026-12-11T20:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec11-valencia-las-fallas",
@@ -7056,8 +7056,8 @@
     "description": "Trăiește spectaculosul festival UNESCO Las Fallas din Valencia (sculpturi uriașe, focuri de artificii Mascletà și parade colorate pe străzi) + paella autentică și plajă la 20°C — weekend Vineri–Luni cu zbor direct Wizz Air!",
     "featured": true,
     "publishedAt": "2026-12-11T20:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec11-praga-februarie",
@@ -7142,8 +7142,8 @@
     "description": "3 nopți de basm în capitala Cehiei: Podul Carol la răsărit, Ceasul Astronomic, Castelul Praga și berăriile tradiționale din Malá Strana, cu zbor direct din București și cazare 4★.",
     "featured": false,
     "publishedAt": "2026-12-11T20:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec11-sevilia-aprilie",
@@ -7228,8 +7228,8 @@
     "description": "Aprilie este cea mai frumoasă lună din an în Andaluzia: 24°C, miros de flori de portocal (azahar) pe străzile din Santa Cruz, Plaza de España, Palatul Real Alcázar și spectacole autentice de flamenco.",
     "featured": true,
     "publishedAt": "2026-12-11T20:33:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec9-city-paris-cluj",
@@ -7314,8 +7314,8 @@
     "description": "Parisul la preț de weekend în țară, cu plecare directă din Cluj-Napoca: zbor direct dus-întors de doar 40€ și 3 nopți la hotel 4★ în Montmartre, ideal pentru Luvru, croazieră pe Sena și cafenelele pariziene.",
     "featured": true,
     "publishedAt": "2026-12-09T19:22:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec9-schi-livigno-otp",
@@ -7400,8 +7400,8 @@
     "description": "Schiază la peste 1.800 m altitudine în „Micul Tibet al Italiei” — 115 km de pârtii însorite, zăpadă garantată și prețuri duty-free la restaurante și shopping — cu un zbor direct Ryanair de doar 35€ dus-întors din București!",
     "featured": true,
     "publishedAt": "2026-12-09T19:22:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec9-valentines-milano-craiova",
@@ -7486,8 +7486,8 @@
     "description": "Surpriză de Valentine's Day cu plecare directă din Craiova: zbor direct Wizz Air la doar 42€ dus-întors + 4 nopți la hotel 4★ în Milano, perfect pentru cină romantică pe canalele Navigli și o excursie pe Lacul Como.",
     "featured": true,
     "publishedAt": "2026-12-09T19:22:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec9-schi-valgardena-cluj",
@@ -7572,8 +7572,8 @@
     "description": "Acces direct pe legendarul circuit Sellaronda și pârtiile din Val Gardena (175 km de pârtii în Dolomiti Superski), cu zbor direct Wizz Air din Cluj-Napoca la doar 45€ dus-întors și 4 nopți în pitorescul Ortisei.",
     "featured": true,
     "publishedAt": "2026-12-09T19:22:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec9-valentines-malta",
@@ -7658,8 +7658,8 @@
     "description": "5 nopți la 18°C pe insula soarelui chiar de Valentine's Day: plimbări romantice prin cetățile aurii din Valletta și Mdina, croazieră spre Laguna Albastră și insula Gozo, cu zbor direct Ryanair de doar 40€ dus-întors!",
     "featured": true,
     "publishedAt": "2026-12-09T19:22:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec9-valentines-berlin",
@@ -7744,8 +7744,8 @@
     "description": "4 nopți vibrante în Berlin chiar în perioada festivalului de film Berlinale și de Valentine's Day: Poarta Brandenburg, East Side Gallery, Insula Muzeelor și cafenelele cool din Kreuzberg, cu zbor direct Ryanair la 49€!",
     "featured": true,
     "publishedAt": "2026-12-09T19:22:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec9-city-roma-suceava",
@@ -7830,8 +7830,8 @@
     "description": "4 nopți în Orașul Etern cu plecare directă din Suceava: Colosseum, Muzeele Vaticanului, apus în Trastevere și paste cacio e pepe autentice, totul sub 200€ / persoană (zbor direct Wizz Air + cazare centrală).",
     "featured": true,
     "publishedAt": "2026-12-09T19:22:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec9-paste-atena",
@@ -7916,8 +7916,8 @@
     "description": "Primăvară însorită la 21°C în Grecia: Acropole, cartierul Plaka, apus la Templul lui Poseidon (Capul Sounion) și o zi pe insula Hydra sau Aegina, cu 5 nopți 4★ și zbor direct Wizz Air din București.",
     "featured": true,
     "publishedAt": "2026-12-09T19:22:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec9-weekend-londra-sibiu",
@@ -8002,8 +8002,8 @@
     "description": "Weekend prelungit Vineri–Luni în capitala britanică cu plecare directă din Sibiu: Big Ben, Tower Bridge, Soho, Camden Market și muzee de top mondial cu intrare 100% gratuită (British Museum, National Gallery, Natural History Museum).",
     "featured": false,
     "publishedAt": "2026-12-09T19:22:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec9-valentines-madrid-cluj",
@@ -8088,8 +8088,8 @@
     "description": "Petrece Valentine's Day în inima Spaniei cu plecare directă din Cluj-Napoca: Palatul Regal, tapas la Mercado de San Miguel, Muzeul Prado, apus la Templul Debod și plimbări însorite în Parcul Retiro.",
     "featured": true,
     "publishedAt": "2026-12-09T19:22:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec9-revelion-roma-otp",
@@ -8108,13 +8108,13 @@
     "category": "Revelion",
     "badge": "🎆 Revelion Roma • Zbor 105€!",
     "image": "https://images.unsplash.com/photo-1529260830199-42c24126f198?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 302,
+    "priceTotalPerPerson": 307,
     "originalPrice": 395,
     "discountPercent": 27,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
-      "price": 120,
+      "price": 125,
       "stops": "Direct",
       "baggage": "Bagaj mic de mână inclus (40×20×25 cm)",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2026-12-28&dateIn=2027-01-01&isConnectedFlight=false&isReturn=true&discount=0&originIata=OTP&destinationIata=CIA",
@@ -8174,8 +8174,8 @@
     "description": "Întâmpină 2027 sub focurile de artificii de lângă Colosseum și concertele live din Circus Maximus & Piazza del Popolo, cu zbor direct Ryanair din București la doar 105€ dus-întors și 4 nopți la hotel 4★ central!",
     "featured": true,
     "publishedAt": "2026-12-09T19:22:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec7-revelion-milano-otp",
@@ -8260,8 +8260,8 @@
     "description": "Cel mai ieftin Revelion 2027 din București cu zbor direct Ryanair (doar 67€ dus-întors!): 4 nopți în Milano, petrecerea de Anul Nou în Piazza Duomo, shopping în Galleria Vittorio Emanuele II și o excursie opțională la Lacul Como sau Bergamo Città Alta.",
     "featured": true,
     "publishedAt": "2026-12-07T20:00:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec7-craciun-roma-cluj",
@@ -8346,8 +8346,8 @@
     "description": "Atmosferă festivă italiană în decembrie la 14–16°C: Târgul tradițional din Piazza Navona, bradul gigantic din Piața Sfântul Petru de la Vatican și luminile de pe Via del Corso, cu zbor direct Wizz Air din Cluj-Napoca.",
     "featured": false,
     "publishedAt": "2026-12-07T20:00:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec7-schi-oberstdorf-tsr",
@@ -8432,8 +8432,8 @@
     "description": "130 km de pârtii transfrontaliere Germania–Austria (Oberstdorf + Kleinwalsertal), cu zbor direct Wizz Air din Timișoara până la Memmingen (doar 66€ dus-întors și 1h15 transfer până la pârtie) și 5 nopți de cazare montană cu spa.",
     "featured": true,
     "publishedAt": "2026-12-07T20:00:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec7-schi-kronplatz-iasi",
@@ -8518,8 +8518,8 @@
     "description": "Unul dintre cele mai moderne domenii de schi din Italia (120 km de pârtii impecabile și 32 de instalații ultra-moderne în Tirolul de Sud), cu zbor direct Wizz Air din Iași la Treviso (87€ dus-întors) și 4 nopți 4★ în Brunico.",
     "featured": true,
     "publishedAt": "2026-12-07T20:00:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec7-soare-larnaca-feb",
@@ -8604,8 +8604,8 @@
     "description": "Fugi 5 nopți de iarna din România la 19°C pe plajele din Cipru: promenada Finikoudes, lacul sărat cu flamingo roz din Larnaca și o excursie la apele turcoaz din Nissi Beach & Cape Greco (Ayia Napa). Zbor direct Wizz Air doar 66€!",
     "featured": true,
     "publishedAt": "2026-12-07T20:00:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec7-soare-catania-taormina",
@@ -8690,8 +8690,8 @@
     "description": "Sicilia însorită în februarie la preț imbatabil: 4 nopți în Catania cu zbor direct de doar 51€ dus-întors, cannoli și arancini autentici, excursie ușoară cu trenul la spectaculoasa Taormina (Isola Bella) și priveliști spre Etna înzăpezit.",
     "featured": true,
     "publishedAt": "2026-12-07T20:00:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec7-primavara-mallorca",
@@ -8776,8 +8776,8 @@
     "description": "Începe primăvara pe cea mai iubită insulă mediteraneană: Catedrala La Seu din Palma, trenul istoric de lemn spre Sóller, golfurile turcoaz din Caló des Moro și temperaturi perfecte de 20°C fără aglomerația verii.",
     "featured": true,
     "publishedAt": "2026-12-07T20:00:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec7-carnaval-venetia",
@@ -8796,13 +8796,13 @@
     "category": "City Break",
     "badge": "🎭 Carnaval Veneția 2027 • Zbor 50€!",
     "image": "https://images.unsplash.com/photo-1514890547357-a9ee288728e0?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 200,
+    "priceTotalPerPerson": 199,
     "originalPrice": 260,
     "discountPercent": 27,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair / Wizz Air",
-      "price": 61,
+      "price": 60,
       "stops": "Direct",
       "baggage": "Bagaj mic de mână inclus (40×20×25 cm)",
       "link": "https://www.kiwi.com/deep?from=OTP&to=TSF&departure=2027-02-02&return=2027-02-05&adults=2&lang=ro&currency=EUR&affilid=travelpayouts&marker=801687&max_stopovers=0",
@@ -8862,8 +8862,8 @@
     "description": "Trăiește pe viu celebrul Carnaval de la Veneția 2027 — paradele de măști și costume baroce din Piața San Marco, plimbări cu vaporetto pe Canal Grande și insulele colorate Burano & Murano — cu zbor direct de doar 50€ dus-întors!",
     "featured": true,
     "publishedAt": "2026-12-07T20:00:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec7-citybreak-bari-puglia",
@@ -8948,8 +8948,8 @@
     "description": "Escapadă romantică de Valentine's în sudul Italiei: străduțele albe din Bari Vecchia, stâncile spectaculoase din Polignano a Mare și căsuțele UNESCO trulli din Alberobello. Zbor direct Wizz Air (58€) și 4 nopți 4★.",
     "featured": true,
     "publishedAt": "2026-12-07T20:00:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec7-citybreak-barcelona-tsr",
@@ -9034,8 +9034,8 @@
     "description": "City break perfect Vineri–Luni din Timișoara spre soarele din Barcelona: Sagrada Família, Parcul Güell, tapas pe La Rambla și plimbări la 16°C pe malul mării, cu zbor direct Wizz Air și 3 nopți la hotel 4★.",
     "featured": true,
     "publishedAt": "2026-12-07T20:00:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec7-weekend-napoli-valentines",
@@ -9120,8 +9120,8 @@
     "description": "Weekend romantic de Valentine's Day (Vineri–Luni) în capitala pizzei autentice: plimbări pe Lungomare cu vedere spre Vezuviu, excursie rapidă la Pompeii sau Sorrento și zbor direct Ryanair de doar 56€ dus-întors!",
     "featured": true,
     "publishedAt": "2026-12-07T20:00:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec7-weekend-milano-iasi",
@@ -9206,8 +9206,8 @@
     "description": "Una dintre cele mai ieftine evadări din România în această iarnă: zbor direct Ryanair din Iași la doar 38€ dus-întors + 3 nopți la hotel 4★ în Milano (total 129€/persoană), perfect pentru reduceri de iarnă, Dom și o zi pe Lacul Como!",
     "featured": true,
     "publishedAt": "2026-12-07T20:00:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec6-targ-milano-cluj",
@@ -9292,8 +9292,8 @@
     "description": "Descoperă magia Crăciunului italian în Milano cu plecare directă din Cluj-Napoca: bradul monumental din Piazza Duomo, căsuțele festive de la Mercatino di Natale și canalele iluminate din cartierul Navigli, într-un weekend prelungit de 2 nopți la hotel 4★.",
     "featured": true,
     "publishedAt": "2026-12-06T11:10:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec6-revelion-como-cluj",
@@ -9378,8 +9378,8 @@
     "description": "Întâmpină Anul Nou 2027 pe malul Lacului Como, printre proiecțiile spectaculoase de lumini Città dei Balocchi și artificiile de la miezul nopții peste apă. Zbor direct Ryanair din Cluj-Napoca și 3 nopți de cazare 4★.",
     "featured": true,
     "publishedAt": "2026-12-06T11:10:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec6-revelion-bruxelles",
@@ -9398,13 +9398,13 @@
     "category": "Revelion",
     "badge": "🎆 Revelion 2027 • Spectacol Grand-Place",
     "image": "https://images.unsplash.com/photo-1559113202-c916b8e44373?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 291,
+    "priceTotalPerPerson": 288,
     "originalPrice": 500,
     "discountPercent": 28,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
-      "price": 106,
+      "price": 103,
       "stops": "Direct",
       "baggage": "Bagaj mic de mână inclus (40×20×25 cm)",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2026-12-28&dateIn=2027-01-01&isConnectedFlight=false&isReturn=true&discount=0&originIata=OTP&destinationIata=CRL",
@@ -9464,8 +9464,8 @@
     "description": "Petrece trecerea în 2027 cu spectacolul de lumini și muzică din Grand-Place, târgul Winter Wonders și o excursie de o zi cu trenul în medievalul Bruges. Pachet DIY complet cu zbor direct Ryanair și 4 nopți centrale 4★.",
     "featured": true,
     "publishedAt": "2026-12-06T11:10:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec6-schi-cortina",
@@ -9484,13 +9484,13 @@
     "category": "Schi",
     "badge": "🎿 Zbor Direct 35€ • Dolomiți",
     "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 350,
+    "priceTotalPerPerson": 363,
     "originalPrice": 485,
     "discountPercent": 28,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
-      "price": 35,
+      "price": 48,
       "stops": "Direct",
       "baggage": "Bagaj mic de mână inclus (40×20×25 cm)",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-23&dateIn=2027-01-29&isConnectedFlight=false&isReturn=true&discount=0&originIata=OTP&destinationIata=TSF",
@@ -9550,8 +9550,8 @@
     "description": "Schiază pe pârtiile olimpice din Cortina d'Ampezzo, supranumită Regina Dolomiților (parte din domeniul Dolomiti Superski), cu un zbor direct incredibil de doar 35€ dus-întors din București până la Treviso (transfer direct Cortina Express în 2h).",
     "featured": true,
     "publishedAt": "2026-12-06T11:10:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec6-schi-garmisch-cluj",
@@ -9636,8 +9636,8 @@
     "description": "Vacanță de schi pe ghețarul Zugspitze (cel mai înalt vârf din Germania, aproape 3.000 m) și domeniul Garmisch-Classic, cu zbor direct Wizz Air din Cluj-Napoca la Memmingen (61€ dus-întors) și 5 nopți de cazare 4★ cu piscină și saună.",
     "featured": true,
     "publishedAt": "2026-12-06T11:10:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec6-soare-malaga-valentines",
@@ -9722,8 +9722,8 @@
     "description": "Fugi de frig chiar de Valentine's Day la 19°C pe Costa del Sol: plimbări pe faleza Muelle Uno, tapas în centrul vechi, Muzeul Picasso și apusuri la Alcazaba. Zbor direct Ryanair din București (63€) și 4 nopți la hotel 4★ de top.",
     "featured": true,
     "publishedAt": "2026-12-06T11:10:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec6-citybreak-florenta-pisa",
@@ -9742,13 +9742,13 @@
     "category": "City Break",
     "badge": "🔥 Sub 180€ • Zbor Direct 47€",
     "image": "https://images.unsplash.com/photo-1541370976299-4d24ebbc9077?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 187,
+    "priceTotalPerPerson": 191,
     "originalPrice": 245,
     "discountPercent": 27,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
-      "price": 55,
+      "price": 59,
       "stops": "Direct",
       "baggage": "Bagaj mic de mână inclus (40×20×25 cm)",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-25&dateIn=2027-01-29&isConnectedFlight=false&isReturn=true&discount=0&originIata=OTP&destinationIata=PSA",
@@ -9808,8 +9808,8 @@
     "description": "Descoperă bijuteriile Toscanei fără aglomerația verii: Turnul Înclinat din Pisa, Domul din Florența, Ponte Vecchio și Galeriile Uffizi (tren rapid Pisa–Florența în 50 min). Zbor direct Ryanair 47€ dus-întors și 4 nopți boutique 4★.",
     "featured": true,
     "publishedAt": "2026-12-06T11:10:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec6-citybreak-barcelona-cluj",
@@ -9894,8 +9894,8 @@
     "description": "Evadare însorită în Barcelona cu zbor direct Wizz Air din Cluj-Napoca: Sagrada Família, Parcul Güell, cartierul Gotic și plimbări pe plaja Barceloneta la 15–17°C. 4 nopți centrale la hotel 4★ cu piscină pe acoperiș.",
     "featured": true,
     "publishedAt": "2026-12-06T11:10:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec6-citybreak-dublin",
@@ -9980,8 +9980,8 @@
     "description": "Atmosferă irlandeză autentică în Dublin: muzică live în pub-urile din Temple Bar, Biblioteca Veche Trinity College, Guinness Storehouse și excursie opțională de o zi la spectaculoasele Stânci Moher. Zbor direct Ryanair și 4 nopți centrale.",
     "featured": false,
     "publishedAt": "2026-12-06T11:10:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "dec6-weekend-salonic",
@@ -10000,13 +10000,13 @@
     "category": "Weekend",
     "badge": "⚡ Weekend sub 150€ • Vineri–Luni",
     "image": "https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 143,
+    "priceTotalPerPerson": 145,
     "originalPrice": 205,
     "discountPercent": 27,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
-      "price": 50,
+      "price": 52,
       "stops": "Direct",
       "baggage": "Bagaj mic de mână inclus (40×20×25 cm)",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-02-01&isConnectedFlight=false&isReturn=true&discount=0&originIata=OTP&destinationIata=SKG",
@@ -10066,8 +10066,8 @@
     "description": "Weekend relaxat în Grecia fără să-ți iei multe zile libere: zbor direct Ryanair Vineri–Luni (56€ dus-întors), fructe de mare și gyros în cartierul Ladadika, Turnul Alb și apusuri superbe pe faleza din Salonic.",
     "featured": true,
     "publishedAt": "2026-12-06T11:10:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-targ-budapesta-auto-2026",
@@ -10155,8 +10155,8 @@
     "description": "Scapă de prețurile mari ale biletelor de avion din decembrie: ajungi rapid pe autostradă la cele mai frumoase târguri de Crăciun din Budapesta! Proiecții 3D pe Bazilica Sf. Ștefan, patinoar în jurul bradului uriaș, kürtőskalács cald și băi termale la 38°C.",
     "featured": true,
     "publishedAt": "2026-12-05T08:30:55.700169+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 200
   },
   {
@@ -10176,14 +10176,14 @@
     "category": "Revelion",
     "badge": "🎆 Zbor Direct Verificat LIVE (111€) & Gastronomie",
     "image": "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 278,
+    "priceTotalPerPerson": 279,
     "discountPercent": 28,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – BLQ (Zbor Direct Ryanair Verificat LIVE)",
-      "price": 82,
+      "price": 83,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2026-12-28&dateIn=2027-01-01&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=BLQ",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2026-12-28&dateIn=2027-01-01&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=BLQ",
@@ -10252,8 +10252,8 @@
     "description": "Unul dintre cele mai ieftine zboruri directe verificate LIVE pentru Revelion 2027! Petrece noaptea dintre ani în capitala culinară a Italiei cu celebrul ritual „Rogo del Vecchione” din Piazza Maggiore, tagliatelle al ragù și o vizită de o zi în Florența.",
     "featured": true,
     "publishedAt": "2026-12-05T08:30:55.700169+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 360
   },
   {
@@ -10342,8 +10342,8 @@
     "description": "Unul dintre cele mai vibrante Revelioane din Europa, la doar 2 ore și jumătate de Timișoara! Belgradul impresionează prin focurile de artificii de la Belgrade Waterfront, restaurantele cu muzică live din Skadarlija, cluburile plutitoare de pe Dunăre și prețurile foarte prietenoase.",
     "featured": true,
     "publishedAt": "2026-12-05T08:30:55.700169+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-alta-badia-2027",
@@ -10362,14 +10362,14 @@
     "category": "Schi & Sporturi de Iarnă",
     "badge": "⛷️ Zbor Direct LIVE 34€ & 130 km Pârtii Sellaronda",
     "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 372,
+    "priceTotalPerPerson": 371,
     "discountPercent": 46,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – TSF (Zbor Direct Veneția Treviso — LIVE 34€)",
-      "price": 42,
+      "price": 41,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-16&dateIn=2027-01-22&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=TSF",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-16&dateIn=2027-01-22&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=TSF",
@@ -10438,8 +10438,8 @@
     "description": "Zbor direct verificat LIVE la doar 34 € dus-întors spre cel mai elegant domeniu din Dolomiți! Alta Badia oferă 130 km de pârtii impecabile, acces direct la legendarul circuit Sellaronda (500 km conectați) și cabane montane cu preparate semnate de bucătari cu stele Michelin.",
     "featured": true,
     "publishedAt": "2026-12-05T08:30:55.700169+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-bormio-cluj-2027",
@@ -10534,8 +10534,8 @@
     "description": "Combinația perfectă între schi olimpic (pârtia legendară Stelvio cu 1.800m diferență de nivel!) și relaxare în piscinele termale în aer liber din stâncă de la QC Terme Bagni Vecchi — cu zbor direct din Cluj-Napoca verificat LIVE la doar 32 €!",
     "featured": true,
     "publishedAt": "2026-12-05T08:30:55.700169+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-soare-paphos-2027",
@@ -10630,8 +10630,8 @@
     "description": "Weekend prelungit la 19°C și soare în miezul iernii cu doar 34 € zbor direct verificat LIVE! Stai direct pe malul mării la unul dintre cele mai apreciate resorturi de 4★ din Paphos (nota 8.9), explorează Stânca Afroditei și bucură-te de meze cipriot proaspăt.",
     "featured": true,
     "publishedAt": "2026-12-05T08:30:55.700169+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-soare-malta-2027",
@@ -10726,8 +10726,8 @@
     "description": "Vacanță de Valentine's Day la soare mediteranean (18°C) cu zbor direct Ryanair verificat LIVE la 48 €! Descoperă fortificațiile de aur din Valletta, orașul tăcut Mdina, satul de pescari Marsaxlokk și stâncile spectaculoase din Insula Gozo.",
     "featured": true,
     "publishedAt": "2026-12-05T08:30:55.700169+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-city-madrid-primavara-2027",
@@ -10746,14 +10746,14 @@
     "category": "City Break",
     "badge": "👑 Zbor Direct LIVE 69€ • 8 Martie în Spania",
     "image": "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 212,
+    "priceTotalPerPerson": 211,
     "discountPercent": 45,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – MAD (Zbor Direct Madrid Barajas — LIVE 69€)",
-      "price": 62,
+      "price": 61,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-06&dateIn=2027-03-09&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=MAD",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-06&dateIn=2027-03-09&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=MAD",
@@ -10822,8 +10822,8 @@
     "description": "Cadoul perfect de 8 Martie! Plimbări însorite în Parcul Retiro, capodoperele de la Muzeul Prado, tapas autentice la Mercado de San Miguel și cazare de 4★ (nota 8.9) chiar pe Gran Vía — cu zbor direct Ryanair verificat LIVE la 69 €!",
     "featured": true,
     "publishedAt": "2026-12-05T08:30:55.700169+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-city-marsilia-provence-2027",
@@ -10842,14 +10842,14 @@
     "category": "City Break",
     "badge": "⛵ Zbor Direct LIVE 100€ • Portul Vechi & Cassis",
     "image": "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 259,
+    "priceTotalPerPerson": 255,
     "discountPercent": 28,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – MRS (Zbor Direct Marsilia — LIVE 100€)",
-      "price": 79,
+      "price": 75,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-19&dateIn=2027-03-23&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=MRS",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-19&dateIn=2027-03-23&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=MRS",
@@ -10918,8 +10918,8 @@
     "description": "Poarta de intrare spre Provence și cele mai spectaculoase fiorduri mediteraneene ale Franței (Parcul Național Calanques)! Croazieră cu barca spre Cassis și Château d'If, apus de la Bazilica Notre-Dame de la Garde și bouillabaisse autentic în Portul Vechi.",
     "featured": true,
     "publishedAt": "2026-12-05T08:30:55.700169+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 355
   },
   {
@@ -10939,14 +10939,14 @@
     "category": "Weekend",
     "badge": "🗼 Zbor Direct LIVE din Iași 50€ • Primăvară la Paris",
     "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 180,
+    "priceTotalPerPerson": 178,
     "discountPercent": 46,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "IAS – BVA (Zbor Direct Iași – Paris Beauvais LIVE 50€)",
-      "price": 55,
+      "price": 53,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-21&dateIn=2027-03-23&isConnectedFlight=false&isReturn=true&originIata=IAS&destinationIata=BVA",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-21&dateIn=2027-03-23&isConnectedFlight=false&isReturn=true&originIata=IAS&destinationIata=BVA",
@@ -11015,8 +11015,8 @@
     "description": "Escapadă de primăvară la Paris cu plecare directă din Iași (zbor Ryanair verificat LIVE la doar 50 € dus-întors)! Magnolii înflorite lângă Turnul Eiffel, croazieră pe Sena la apus și cafea cu croissant proaspăt pe străduțele din Montmartre.",
     "featured": true,
     "publishedAt": "2026-12-05T08:30:55.700169+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-targ-gdansk-2026",
@@ -11111,8 +11111,8 @@
     "description": "Câștigătorul titlului de Cel Mai Frumos Târg de Crăciun din Europa (European Best Destinations)! Gdańsk cucerește prin fațadele colorate hanseatice, caruselul venețian luminat, cerbul vorbitor Lucek, chihlimbarul baltic și prețurile prietenoase din Polonia.",
     "featured": true,
     "publishedAt": "2026-12-04T14:05:12.591025+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-targ-basel-2026",
@@ -11208,8 +11208,8 @@
     "description": "Zbor direct din Cluj-Napoca spre unul dintre cele mai vechi și autentice târguri de Crăciun din Elveția! Peste 150 de cabane din lemn, celebra piramidă de 13 metri din Barfüsserplatz, brânză raclette topită pe pâine caldă și posibilitatea unei excursii de o zi în Colmar (la doar 45 min distanță!).",
     "featured": true,
     "publishedAt": "2026-12-04T14:05:12.591025+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 435
   },
   {
@@ -11305,8 +11305,8 @@
     "description": "Un Revelion de film în Orașul Luminilor! Urmărește grandiosul show de lumini, video-mapping și artificii de pe Arcul de Triumf și Champs-Élysées, plimbă-te cu vaporașul pe Sena și trezește-te pe 1 ianuarie la 200 de metri de Turnul Eiffel.",
     "featured": true,
     "publishedAt": "2026-12-04T14:05:12.591025+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 435
   },
   {
@@ -11395,8 +11395,8 @@
     "description": "Capitala gastronomică a Greciei te primește cu soare blând (14°C), muzică live bouzouki pe străzile din Ladadika, fructe de mare proaspete și un spectacol de artificii spectaculos peste Golful Thermaic și Turnul Alb!",
     "featured": true,
     "publishedAt": "2026-12-04T14:05:12.591025+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-saalbach-2027",
@@ -11492,8 +11492,8 @@
     "description": "Unul dintre cele mai vaste și moderne domenii schiabile ale Europei: Skicircus Saalbach–Hinterglemm–Leogang–Fieberbrunn oferă 270 km de pârtii impecabile, 70 de instalații rapide și cabane alpine premiate.",
     "featured": true,
     "publishedAt": "2026-12-04T14:05:12.591025+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 550
   },
   {
@@ -11590,8 +11590,8 @@
     "description": "Gazda Jocurilor Olimpice de Iarnă și parte din colosalul domeniu transfrontalier Via Lattea (400 km de pârtii între Italia și Franța – Montgenèvre)! Altitudinea de peste 2.000m garantează zăpadă naturală excelentă și coborâri panoramice de neuitat.",
     "featured": true,
     "publishedAt": "2026-12-04T14:05:12.591025+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 485
   },
   {
@@ -11688,8 +11688,8 @@
     "description": "Cea mai sigură și autentică perlă a Peninsulei Arabe! Înoată în bazinele naturale de smarald din canionul Wadi Shab, admiră delfinii în largul Golfului Oman, vizitează dunele aurii Wahiba Sands și bucură-te de 26°C și ospitalitate legendară.",
     "featured": true,
     "publishedAt": "2026-12-04T14:05:12.591025+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 800
   },
   {
@@ -11786,8 +11786,8 @@
     "description": "Veneția Nordului construită pe 14 insule legate de 57 de poduri! Descoperă străduțele colorate din Gamla Stan, corabia regală intactă din secolul XVII de la Muzeul Vasa, Muzeul ABBA și celebrele pauze suedeze „fika” cu rulouri proaspete cu scorțișoară.",
     "featured": true,
     "publishedAt": "2026-12-04T14:05:12.591025+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 390
   },
   {
@@ -11807,14 +11807,14 @@
     "category": "City Break",
     "badge": "🍋 21°C, Street Food Sicilian & Palate Baroce",
     "image": "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 230,
+    "priceTotalPerPerson": 232,
     "discountPercent": 48,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – PMO (Zbor Direct Ryanair)",
-      "price": 70,
+      "price": 72,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-04-17&dateIn=2027-04-21&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=PMO",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-04-17&dateIn=2027-04-21&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=PMO",
@@ -11883,8 +11883,8 @@
     "description": "Capitala vibrantă a Siciliei, unde primăvara începe din martie la 20–22°C! Gustă cele mai bune arancini și cannoli din piețele istorice Ballarò și Vucciria, admiră mozaicurile aurite ale Catedralei din Monreale și relaxează-te pe plaja cu ape turcoaz din Mondello.",
     "featured": true,
     "publishedAt": "2026-12-04T14:05:12.591025+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-targ-zurich-2026",
@@ -11980,8 +11980,8 @@
     "description": "Magia elvețiană a sărbătorilor pe malul Lacului Zürich! Descoperă faimosul Wienachtsdorf din fața Operei cu peste 100 de căsuțe alpine, cel mai mare târg acoperit din Europa din Gara Centrală, faimosul Singing Christmas Tree și savurează fondue de brânză și ciocolată elvețiană autentică.",
     "featured": true,
     "publishedAt": "2026-12-03T17:04:07.241563+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 520
   },
   {
@@ -12077,8 +12077,8 @@
     "description": "Unul dintre cele mai romantice orașe medievale din lume în straie de sărbătoare! Festivalul Winter Glow din Bruges transformă canalele într-un traseu de instalații luminoase feerice, cu patinoar plutitor pe Minnewater, gofre belgiene calde și cele mai fine praline de ciocolată din Europa.",
     "featured": true,
     "publishedAt": "2026-12-03T17:04:07.241563+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-revelion-viena-2027",
@@ -12097,14 +12097,14 @@
     "category": "Revelion",
     "badge": "🎻 Vals la Miezul Nopții & Concertul de Anul Nou",
     "image": "https://images.unsplash.com/photo-1516550893923-42d28e5677af?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 306,
+    "priceTotalPerPerson": 315,
     "discountPercent": 28,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – VIE (Zbor Direct Ryanair)",
-      "price": 105,
+      "price": 114,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2026-12-28&dateIn=2026-12-31&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=VIE",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2026-12-28&dateIn=2026-12-31&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=VIE",
@@ -12173,8 +12173,8 @@
     "description": "Eleganță imperială la trecerea în 2027! Centrul Vienei devine cea mai mare sală de bal în aer liber a Europei (Silvesterpfad): lecții gratuite de vals în Graben, bătăile clopotului Pummerin la miezul nopții și transmisiunea live pe ecrane uriașe a Concertului Filarmonicii din Viena pe 1 ianuarie.",
     "featured": true,
     "publishedAt": "2026-12-03T17:04:07.241563+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 495
   },
   {
@@ -12271,8 +12271,8 @@
     "description": "Revelion blând și însorit la doar 2 ore de zbor din România! În Larnaca te bucuri de 19–20°C la prânz, taverne pe plajă cu meze cipriot, faimoșii flamingo roz de pe Lacul Sărat (doar iarna!) și focuri de artificii reflectate în Marea Mediterană.",
     "featured": true,
     "publishedAt": "2026-12-03T17:04:07.241563+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 400
   },
   {
@@ -12369,8 +12369,8 @@
     "description": "Capitala europeană a schiului de înaltă altitudine (90% din domeniu se află între 2.000 și 2.872m)! Pe schiuri poți trece direct din Austria în stațiunea elvețiană duty-free Samnaun, te bucuri de cele mai rapide instalații pe cablu din Alpi și de o atmosferă après-ski de neuitat.",
     "featured": true,
     "publishedAt": "2026-12-03T17:04:07.241563+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 585
   },
   {
@@ -12467,8 +12467,8 @@
     "description": "Cel mai mare domeniu schiabil din sudul Europei: 215 km de pârtii însorite în Munții Pirinei, cu peste 300 de zile de soare pe an! Combină schiul excelent cu relaxarea în celebrul complex termal Caldea și cumpărături fără taxe în Principatul Andorrei.",
     "featured": true,
     "publishedAt": "2026-12-03T17:04:07.241563+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 425
   },
   {
@@ -12565,8 +12565,8 @@
     "description": "Caraibele Africii la doar câteva ore de Europa, fără diferență mare de fus orar și cu 350 de zile însorite pe an! Plutește în lacul sărat din craterul vulcanic Pedra de Lume, admiră rechinii-lămâie la Shark Bay și bucură-te de 27°C pe plaja de nisip alb din Santa Maria.",
     "featured": true,
     "publishedAt": "2026-12-03T17:04:07.241563+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 745
   },
   {
@@ -12663,8 +12663,8 @@
     "description": "Martie este cea mai frumoasă lună din an pentru a vizita Sevilia: 24°C, soare plin și miros îmbătător de flori de portocal pe fiecare stradă! Admiră spectaculoasa Plaza de España, palatele maure Real Alcázar și bucură-te de seri vibrante de tapas și flamenco autentic în Triana.",
     "featured": true,
     "publishedAt": "2026-12-03T17:04:07.241563+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 395
   },
   {
@@ -12761,8 +12761,8 @@
     "description": "Capitala mondială a fericirii și a designului scandinav! Plimbă-te printre casele colorate din portul Nyhavn, admiră cireșii înfloriți din parcul Bispebjerg, vizitează Palatul Amalienborg și Grădinile Tivoli și savurează faimoasele produse de patiserie daneze.",
     "featured": true,
     "publishedAt": "2026-12-03T17:04:07.241563+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 380
   },
   {
@@ -12859,8 +12859,8 @@
     "description": "Magia autentică a Crăciunului bavarez sub turnurile Primăriei din Marienplatz! Descoperă celebrul Christkindlmarkt cu origini din secolul al XIV-lea, piața medievală din Wittelsbacherplatz, concertul zilnic din balconul primăriei și gustă cel mai bun Glühwein și Lebkuchen din Germania.",
     "featured": true,
     "publishedAt": "2026-12-01T09:37:20.631296+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 380
   },
   {
@@ -12957,8 +12957,8 @@
     "description": "Întâmpină Anul Nou 2027 la temperaturi blânde de primăvară (16–18°C) pe malul Oceanului Atlantic! Lisabona organizează concerte gratuite și un show pirotehnic grandios în Praça do Comércio, completat de plimbări cu tramvaiul galben 28, seri de Fado în Alfama și o excursie de o zi la palatele din Sintra.",
     "featured": true,
     "publishedAt": "2026-12-01T09:37:20.631296+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 920
   },
   {
@@ -13047,8 +13047,8 @@
     "description": "Cel mai accesibil și rafinat Revelion european la doar câteva ore de mers pe autostradă! Petrece noaptea dintre ani pe o croazieră iluminată pe Dunăre în fața Parlamentului, iar pe 1 ianuarie relaxează-te în piscinele exterioare aburinde la 38°C ale Băilor Termale Széchenyi.",
     "featured": true,
     "publishedAt": "2026-12-01T09:37:20.631296+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-stanton-2027",
@@ -13144,8 +13144,8 @@
     "description": "Cel mai mare domeniu schiabil conectat din Austria (Ski Arlberg — peste 300 km de pârtii impecabile și 200 km de freeride)! St. Anton combină zăpada garantată până primăvara, instalațiile ultra-moderne și legendarul après-ski tirolez de la MooserWirt și Krazy Kanguruh.",
     "featured": true,
     "publishedAt": "2026-12-01T09:37:20.631296+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 560
   },
   {
@@ -13241,8 +13241,8 @@
     "description": "Considerat muntele nr. 1 pentru schi din Tirolul de Sud! Kronplatz impresionează prin pârtiile sale incredibil de late și însorite, 32 de telegondole de ultimă generație, faimosul Muzeu Messner Mountain din vârful muntelui (2.275m) și atmosfera fermecătoare a orășelului Brunico.",
     "featured": true,
     "publishedAt": "2026-12-01T09:37:20.631296+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-exotic-maldive-2027",
@@ -13338,8 +13338,8 @@
     "description": "Visul Maldivelor la jumătate din prețul unei agenții de turism! În cel mai bun sezon uscat (30°C, apă caldă ca un cristal), stai chiar pe malul oceanului la Kaani Palm Beach 4★, înoți cu țestoase și pisici de mare și te bucuri de apusuri ireale din piscina infinity de pe acoperiș.",
     "featured": true,
     "publishedAt": "2026-12-01T09:37:20.631296+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 1305
   },
   {
@@ -13436,8 +13436,8 @@
     "description": "Cea mai spectaculoasă insulă a Arhipelagului Canare, declarată Rezervație a Biosferei UNESCO! Exploră craterele roșii din Parcul Național Timanfaya, peșterile vulcanice Jameos del Agua, plajele aurii Papagayo și bucură-te de 23°C și piscine încălzite în mijlocul lunii ianuarie.",
     "featured": true,
     "publishedAt": "2026-12-01T09:37:20.631296+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 440
   },
   {
@@ -13534,8 +13534,8 @@
     "description": "Prinde deschiderea spectaculosului sezon al lalelelor la Grădinile Keukenhof (peste 7 milioane de flori înflorite)! Combină o croazieră pe canalele din Amsterdam, muzeele Van Gogh și Rijksmuseum și plimbările pe bicicletă printre morile de vânt din Zaanse Schans.",
     "featured": true,
     "publishedAt": "2026-12-01T09:37:20.631296+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 515
   },
   {
@@ -13632,8 +13632,8 @@
     "description": "Unul dintre cele mai fotogenice și romantice orașe ale Europei! Admiră apusul de pe podul metalic Dom Luís I, gustă celebra Francesinha pe faleza Ribeira, descoperă faimoasa librărie Lello și vizitează cramele istorice de vin de Porto din Vila Nova de Gaia.",
     "featured": true,
     "publishedAt": "2026-12-01T09:37:20.631296+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 400
   },
   {
@@ -13653,13 +13653,13 @@
     "category": "City Break",
     "badge": "🎭 Shakespeare & Castele Englezești",
     "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 198,
+    "priceTotalPerPerson": 196,
     "discountPercent": 48,
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – BHX (Direct)",
-      "price": 93,
+      "price": 91,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-05&dateIn=2027-03-08&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=BHX",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-05&dateIn=2027-03-08&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=BHX",
@@ -13724,8 +13724,8 @@
     "featured": true,
     "publishedAt": "2026-11-29T13:11:27.930842+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-city-valencia-2027",
@@ -13821,8 +13821,8 @@
     "description": "Orașul soarelui mediteranean, al arhitecturii futuriste semnate de Santiago Calatrava și al adevăratei Paella Valenciana! Grădinile Turia de 9 km, plaja largă Malvarrosa și atmosfera efervescentă fac din Valencia evadarea perfectă de primăvară.",
     "featured": true,
     "publishedAt": "2026-11-26T19:10:51.811643+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 285
   },
   {
@@ -13918,8 +13918,8 @@
     "description": "Leagănul Renașterii te așteaptă la început de primăvară! Vizitează Galeria Uffizi fără aglomerația din timpul verii, admiră capodopera lui Brunelleschi, traversează faimosul Ponte Vecchio și savurează un Bistecca alla Fiorentina acompaniat de un vin nobil Chianti.",
     "featured": true,
     "publishedAt": "2026-11-26T19:10:51.811643+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-exotic-fuerteventura-2027",
@@ -14015,8 +14015,8 @@
     "description": "Scapă de frigul iernii într-un climat subtropical cu 24°C și soare continuu! Fuerteventura te cucerește prin celebrele dune de nisip auriu din Corralejo, plajele sălbatice cu ape turcoaz, peisajele vulcanice și bucătăria delicioasă din Insulele Canare.",
     "featured": true,
     "publishedAt": "2026-11-26T19:10:51.811643+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 480
   },
   {
@@ -14113,8 +14113,8 @@
     "description": "Trecerea în Noul An 2027 în cel mai romantic oraș medieval al Europei! Admiri jocurile de lumini și artificiile legendare reflectate în râul Vltava, te plimbi pe Podul Carol iluminat de sărbătoare și savurezi specialitățile din Piața Ceasului Astronomic.",
     "featured": true,
     "publishedAt": "2026-11-26T19:10:51.811643+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 390
   },
   {
@@ -14203,8 +14203,8 @@
     "description": "Cea mai apreciată stațiune de schi din Balcani! Munții Kopaonik („Muntele Soarelui”) oferă peste 55 km de pârtii moderne legate prin telescaune rapide, zăpadă excelentă, viață de noapte vibrantă și un raport calitate-preț imbatabil cu demipensiune inclusă la cel mai bun hotel din stațiune.",
     "featured": true,
     "publishedAt": "2026-11-26T19:10:51.811643+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-valgardena-2027",
@@ -14299,8 +14299,8 @@
     "description": "Inima mondială a schiului în Dolomiți! Din Ortisei ai acces direct la spectaculosul platou Alpe di Siusi și la legendarul traseu Sellaronda ce leagă 500 km de pârtii alpine prin 4 pasuri montane emblematice.",
     "featured": true,
     "publishedAt": "2026-11-26T19:10:51.811643+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-targ-salzburg-2026",
@@ -14396,8 +14396,8 @@
     "description": "Unul dintre cele mai vechi și spectaculoase târguri de Crăciun din lume, desfășurat sub zidurile impresionante ale Catedralei din Salzburg și ale Cetății Hohensalzburg. Muzică corală tradițională, castane coapte, Mozartkugeln autentice și parfum de scorțișoară alpină.",
     "featured": true,
     "publishedAt": "2026-11-26T19:10:51.811643+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 380
   },
   {
@@ -14479,8 +14479,8 @@
     "alternativeDates": [],
     "featured": true,
     "publishedAt": "2026-11-21T12:15:55.627125+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Ofertă verificată pe cont propriu pentru Praga & Piața Orașului Vechi (Cehia): 3 nopți la EA Hotel Downtown 4★ Praga, cu zbor din București, în perioada 10 – 13 Decembrie 2026, de la doar 180 €/persoană.",
     "originalPrice": 335
   },
@@ -14563,8 +14563,8 @@
     "alternativeDates": [],
     "featured": true,
     "publishedAt": "2026-11-21T12:15:55.627125+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Ofertă verificată pe cont propriu pentru Innsbruck & Alpii Tirolezi (Tirol, Austria): 4 nopți la Hotel Sailer 4★ Innsbruck, cu zbor din București, în perioada 22 – 26 Ianuarie 2027, de la doar 259 €/persoană.",
     "originalPrice": 520
   },
@@ -14642,8 +14642,8 @@
     "alternativeDates": [],
     "featured": true,
     "publishedAt": "2026-11-21T12:15:55.627125+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Ofertă verificată pe cont propriu pentru Borovets (Munții Rila, Bulgaria): 4 nopți la Hotel Lion Borovets 4★, cu transport propriu, în perioada 15 – 19 Ianuarie 2027, de la doar 110 €/persoană."
   },
   {
@@ -14725,8 +14725,8 @@
     "alternativeDates": [],
     "featured": true,
     "publishedAt": "2026-11-21T12:15:55.627125+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Ofertă verificată pe cont propriu pentru Barcelona & Montjuïc (Catalonia, Spania): 4 nopți la Hotel Expo Barcelona 4★, cu zbor din București, în perioada 30 Decembrie 2026 – 3 Ianuarie 2027, de la doar 320 €/persoană.",
     "originalPrice": 480
   },
@@ -14809,8 +14809,8 @@
     "alternativeDates": [],
     "featured": true,
     "publishedAt": "2026-11-21T12:15:55.627125+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Ofertă verificată pe cont propriu pentru Sharm El Sheikh & Nabq Bay (Marea Roșie, Egipt): 7 nopți la Rehana Royal Beach Resort & Spa 5★ Sharm, cu zbor din București, în perioada 16 – 23 Ianuarie 2027, de la doar 350 €/persoană.",
     "originalPrice": 1360
   },
@@ -14831,14 +14831,14 @@
     "category": "Târguri de Crăciun",
     "badge": "🎄 Cel Mai Vechi Târg din Germania (1434)",
     "image": "https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 311,
+    "priceTotalPerPerson": 315,
     "discountPercent": 27,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – BER (Zbor Direct Ryanair)",
-      "price": 126,
+      "price": 130,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2026-12-21&dateIn=2026-12-26&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=BER",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2026-12-21&dateIn=2026-12-26&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=BER",
@@ -14902,8 +14902,8 @@
     ],
     "featured": true,
     "publishedAt": "2026-11-19T16:28:09.954599+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Ofertă verificată pe cont propriu pentru Dresda & Târgul Istoric Striezelmarkt (Germania): 3 nopți la Amedia Plaza Dresden Trademark Collection 4★, cu zbor din București, în perioada 11 – 14 Decembrie 2026, de la doar 155 €/persoană.",
     "originalPrice": 470
   },
@@ -14986,8 +14986,8 @@
     "alternativeDates": [],
     "featured": true,
     "publishedAt": "2026-11-19T16:28:09.954599+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Ofertă verificată pe cont propriu pentru Strasbourg & Capitala Crăciunului (Alsacia, Franța): 3 nopți la Hôtel Gutenberg 4★ Strasbourg, cu zbor din București, în perioada 18 – 21 Decembrie 2026, de la doar 210 €/persoană.",
     "originalPrice": 485
   },
@@ -15069,8 +15069,8 @@
     "alternativeDates": [],
     "featured": true,
     "publishedAt": "2026-11-19T16:28:09.954599+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Ofertă verificată pe cont propriu pentru Livigno & Alpii Italieni (Zonă Duty-Free): 5 nopți la Hotel Margherita 3★ Superior Livigno, cu zbor din București, în perioada 29 Ianuarie – 3 Februarie 2027, de la doar 319 €/persoană."
   },
   {
@@ -15152,8 +15152,8 @@
     "alternativeDates": [],
     "featured": true,
     "publishedAt": "2026-11-19T16:28:09.954599+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Ofertă verificată pe cont propriu pentru Zell am See & Ghețarul Kaprun (Salzburg, Austria): 4 nopți la Living Max Hotel 4★ Zell am See, cu zbor din București, în perioada 5 – 9 Februarie 2027, de la doar 285 €/persoană.",
     "originalPrice": 555
   },
@@ -15231,8 +15231,8 @@
     "alternativeDates": [],
     "featured": true,
     "publishedAt": "2026-11-19T16:28:09.954599+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Ofertă verificată pe cont propriu pentru Pamporovo (Munții Rodopi, Bulgaria): 4 nopți la Grand Hotel Pamporovo 5★, cu transport propriu, în perioada 21 – 25 Ianuarie 2027, de la doar 115 €/persoană."
   },
   {
@@ -15314,8 +15314,8 @@
     "alternativeDates": [],
     "featured": true,
     "publishedAt": "2026-11-19T16:28:09.954599+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Ofertă verificată pe cont propriu pentru Roma & Colosseum (Italia): 4 nopți la Hotel Gambrinus 4★ Roma, cu zbor din București, în perioada 30 Decembrie 2026 – 3 Ianuarie 2027, de la doar 290 €/persoană.",
     "originalPrice": 375
   },
@@ -15398,8 +15398,8 @@
     "alternativeDates": [],
     "featured": true,
     "publishedAt": "2026-11-19T16:28:09.954599+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Ofertă verificată pe cont propriu pentru Madeira & Funchal (Portugalia): 5 nopți la Hotel Madeira 3★ Superior Funchal, cu zbor din București, în perioada 29 Decembrie 2026 – 3 Ianuarie 2027, de la doar 440 €/persoană.",
     "originalPrice": 605
   },
@@ -15482,8 +15482,8 @@
     "alternativeDates": [],
     "featured": true,
     "publishedAt": "2026-11-19T16:28:09.954599+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Ofertă verificată pe cont propriu pentru Zanzibar & Plajele Nungwi (Tanzania, Oceanul Indian): 7 nopți la Smiles Beach Hotel 4★ Nungwi, cu zbor din București, în perioada 15 – 22 Ianuarie 2027, de la doar 690 €/persoană.",
     "originalPrice": 1515
   },
@@ -15566,8 +15566,8 @@
     "alternativeDates": [],
     "featured": true,
     "publishedAt": "2026-11-19T16:28:09.954599+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Ofertă verificată pe cont propriu pentru Gran Canaria & Dunele Maspalomas (Canare, Spania): 6 nopți la Abora Buenaventura by Lopesan Hotels 4★, cu zbor din București, în perioada 20 – 26 Ianuarie 2027, de la doar 385 €/persoană.",
     "originalPrice": 645
   },
@@ -15650,8 +15650,8 @@
     "alternativeDates": [],
     "featured": true,
     "publishedAt": "2026-11-19T16:28:09.954599+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Ofertă verificată pe cont propriu pentru Lisabona & Cartierul Alfama (Portugalia): 4 nopți la Hotel Borges Chiado 3★ Central, cu zbor din București, în perioada 22 – 26 Ianuarie 2027, de la doar 190 €/persoană.",
     "originalPrice": 345
   },
@@ -15733,8 +15733,8 @@
     "alternativeDates": [],
     "featured": true,
     "publishedAt": "2026-11-19T16:28:09.954599+00:00",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Ofertă verificată pe cont propriu pentru Milano & Domul Istoric (Lombardia, Italia): 3 nopți la Hotel Da Vinci 4★ Milano, cu zbor din București, în perioada 15 – 18 Ianuarie 2027, de la doar 122 €/persoană.",
     "originalPrice": 195
   },
@@ -15832,8 +15832,8 @@
     "description": "Lasă-te purtat în atmosfera de poveste din 'O mie și una de nopți'! Te cazezi într-un Riad autentic cu mozaicuri zellij, fântâni arteziene și piscină interioară în inima Medinei din Marrakech. Explorează piața vibrantă Jemaa el-Fnaa, grădinile exotice Majorelle ale lui Yves Saint Laurent și fă o excursie de o zi la apus pe cămile în deșertul stâncos Agafay.",
     "featured": true,
     "publishedAt": "2026-11-17T16:41:23.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 310
   },
   {
@@ -15930,8 +15930,8 @@
     "description": "Sărbătorește trecerea în 2027 în leagănul civilizației europene, admirând focurile spectaculoase de artificii ce luminează Parthenonul și Piața Syntagma! Te bucuri de o atmosferă caldă de sărbătoare (15-17°C în miezul iernii), muzică live în tavernele cochete din cartierul boem Plaka și o experiență de neuitat la jumătate din tariful unei vacanțe pe Valea Prahovei.",
     "featured": true,
     "publishedAt": "2026-11-17T16:41:23.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 795
   },
   {
@@ -16028,8 +16028,8 @@
     "description": "Treci în Noul An navigând între două continente pe apele luminate ale Bosforului! Noaptea de Revelion la Istanbul este magică, cu spectacole grandioase de artificii deasupra podurilor suspendate, croaziere festive cu dansuri tradiționale și cină orientală, bazaruri pline de viață și temperaturi blânde de 12-14°C.",
     "featured": true,
     "publishedAt": "2026-11-17T16:41:23.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 575
   },
   {
@@ -16126,8 +16126,8 @@
     "description": "Valea Zillertal din Tirol este inima schiului austriac, cu 542 km de pârtii și zăpadă 100% garantată datorită ghețarului Hintertux la 3.250m altitudine. Schiorii experimentați pot testa celebra coborâre 'Harakiri' cu înclinație de 78%, iar începătorii și familiile se bucură de pârtiile largi de pe muntele Ahorn și atmosfera legendară de après-ski.",
     "featured": true,
     "publishedAt": "2026-11-17T16:41:23.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 545
   },
   {
@@ -16223,8 +16223,8 @@
     "description": "Madonna di Campiglio este cea mai elegantă stațiune de schi din Alpii Italieni, oferind 156 km de pârtii impecabile conectate direct cu Pinzolo și Folgarida-Marilleva. Schiezi înconjurat de coloanele maiestuoase ale Dolomiților de Brenta (patrimoniu UNESCO), iar zborul direct la Bergamo și transferul rapid fac această escapadă extrem de accesibilă.",
     "featured": true,
     "publishedAt": "2026-11-17T16:41:23.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-city-thessaloniki-2027",
@@ -16243,7 +16243,7 @@
     "category": "City Break",
     "badge": "🌊 Weekend la Marea Egee",
     "image": "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 138,
+    "priceTotalPerPerson": 140,
     "discountPercent": 28,
     "transportType": "flight",
     "flight": {
@@ -16261,7 +16261,7 @@
       "googleFlightsLink": "https://www.google.com/travel/flights?q=Round%20trip%20flights%20from%20OTP%20to%20SKG%20on%202027-02-12%20returning%202027-02-15&curr=EUR&hl=ro",
       "skyscannerLink": "https://www.skyscanner.ro/transport/zboruri/otp/skg/270212/270215/?adultsv2=2",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-02-12&dateIn=2027-02-15&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=SKG",
-      "price": 68,
+      "price": 70,
       "airlineCode": "FR",
       "route": "OTP – SKG (Direct)",
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
@@ -16319,8 +16319,8 @@
     "description": "Salonic este capitala gastronomică a Greciei și una dintre cele mai vibrante destinații de weekend. Zborul durează doar o oră și 15 minute, iar la destinație te așteaptă plimbări relaxante pe faleza lungă de 5 km, apusuri superbe lângă Turnul Alb, tavernele pline de viață din cartierul istoric Ladadika și faimoasa bougatsa caldă.",
     "featured": false,
     "publishedAt": "2026-11-17T15:29:25.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 220
   },
   {
@@ -16417,8 +16417,8 @@
     "description": "Tenerife este destinația perfectă pentru o vacanță exotică fără pașaport sau vize complicate, în plin teritoriu european! Te bucuri de temperaturi plăcute de 22-24°C, peisajele spectaculoase ale vulcanului Teide, parcul acvatic Siam Park și relaxare deplină pe plajele însorite din sudul insulei.",
     "featured": true,
     "publishedAt": "2026-11-17T15:29:25.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 650
   },
   {
@@ -16515,8 +16515,8 @@
     "description": "Cracovia găzduiește unul dintre cele mai romantice și accesibile târguri de Crăciun din Europa. În uriașa Piață Centrală (Rynek Główny), căsuțele de lemn din jurul Halei Postăvarilor (Sukiennice) oferă brânzeturi afumate tradiționale (Oscypek) la grătar cu dulceață de merișoare, vin fiert galic Grzaniec Galicyjski și celebrele decorațiuni din sticlă suflată pictate manual.",
     "featured": true,
     "publishedAt": "2026-11-17T15:29:25.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 310
   },
   {
@@ -16609,8 +16609,8 @@
     "featured": true,
     "publishedAt": "2026-11-16T16:49:43.448093+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 365
   },
   {
@@ -16703,8 +16703,8 @@
     "featured": true,
     "publishedAt": "2026-11-16T16:49:43.448093+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 310
   },
   {
@@ -16797,8 +16797,8 @@
     "featured": true,
     "publishedAt": "2026-11-16T16:49:43.448093+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 335
   },
   {
@@ -16890,8 +16890,8 @@
     "featured": true,
     "publishedAt": "2026-11-16T16:49:43.448093+00:00",
     "transportType": "car",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-016",
@@ -16910,13 +16910,13 @@
     "category": "Schi & Sporturi de Iarnă",
     "badge": "🏔️ Matterhorn 350 km Pârtii & Gheață",
     "image": "https://images.unsplash.com/photo-1502784444187-359ac186c5bb?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 310,
+    "priceTotalPerPerson": 315,
     "discountPercent": 44,
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – MXP (Direct)",
-      "price": 35,
+      "price": 40,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-02-11&dateIn=2027-02-16&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=MXP",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-02-11&dateIn=2027-02-16&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=MXP",
@@ -16982,8 +16982,8 @@
     "featured": true,
     "publishedAt": "2026-11-16T16:49:43.448093+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-017",
@@ -17074,8 +17074,8 @@
     "featured": true,
     "publishedAt": "2026-11-16T16:49:43.448093+00:00",
     "transportType": "car",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-018",
@@ -17167,8 +17167,8 @@
     "featured": true,
     "publishedAt": "2026-11-16T16:49:43.448093+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 700
   },
   {
@@ -17260,8 +17260,8 @@
     "featured": true,
     "publishedAt": "2026-11-16T16:49:43.448093+00:00",
     "transportType": "car",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2049",
@@ -17280,13 +17280,13 @@
     "category": "City Break",
     "badge": "👑 Palate Imperiale & Cafea Vieneză",
     "image": "https://images.unsplash.com/photo-1516550893923-42d28e5677af?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 151,
+    "priceTotalPerPerson": 150,
     "discountPercent": 50,
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – VIE (Direct)",
-      "price": 87,
+      "price": 86,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-11&dateIn=2027-03-13&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=VIE",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-03-11&dateIn=2027-03-13&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=VIE",
@@ -17352,8 +17352,8 @@
     "featured": true,
     "publishedAt": "2026-11-16T16:41:44.774303+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2050",
@@ -17444,8 +17444,8 @@
     "featured": true,
     "publishedAt": "2026-11-16T16:41:44.774303+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2051",
@@ -17536,8 +17536,8 @@
     "featured": true,
     "publishedAt": "2026-11-16T16:41:44.774303+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2052",
@@ -17556,13 +17556,13 @@
     "category": "Mare & Soare",
     "badge": "🏰 Cetăți Medievale & Apus la Faleză",
     "image": "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 112,
+    "priceTotalPerPerson": 113,
     "discountPercent": 58,
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – MLA (Direct)",
-      "price": 64,
+      "price": 65,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-16&dateIn=2027-01-18&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=MLA",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-16&dateIn=2027-01-18&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=MLA",
@@ -17628,8 +17628,8 @@
     "featured": true,
     "publishedAt": "2026-11-16T16:41:44.774303+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-015",
@@ -17720,8 +17720,8 @@
     "featured": true,
     "publishedAt": "2026-11-16T16:41:44.774303+00:00",
     "transportType": "car",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2047",
@@ -17812,8 +17812,8 @@
     "featured": true,
     "publishedAt": "2026-11-12T22:19:00.201929+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 305
   },
   {
@@ -17905,8 +17905,8 @@
     "featured": true,
     "publishedAt": "2026-11-12T22:19:00.713462+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2042",
@@ -17997,8 +17997,8 @@
     "featured": true,
     "publishedAt": "2026-11-12T17:34:46.566203+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2043",
@@ -18089,8 +18089,8 @@
     "featured": true,
     "publishedAt": "2026-11-12T17:34:46.566203+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 330
   },
   {
@@ -18110,13 +18110,13 @@
     "category": "City Break",
     "badge": "🎭 Gondole & Palate Bizantine",
     "image": "https://images.unsplash.com/photo-1514890547357-a9ee288728e0?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 210,
+    "priceTotalPerPerson": 208,
     "discountPercent": 55,
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – TSF (Direct)",
-      "price": 70,
+      "price": 68,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2026-12-26&dateIn=2026-12-31&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=TSF",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2026-12-26&dateIn=2026-12-31&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=TSF",
@@ -18182,8 +18182,8 @@
     "featured": true,
     "publishedAt": "2026-11-12T17:34:46.566203+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2045",
@@ -18202,13 +18202,13 @@
     "category": "City Break",
     "badge": "🇬🇧 Big Ben & Muzee Gratuite",
     "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 98,
+    "priceTotalPerPerson": 102,
     "discountPercent": 52,
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "CLJ – STN (Direct)",
-      "price": 30,
+      "price": 34,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-01-31&isConnectedFlight=false&isReturn=true&originIata=CLJ&destinationIata=STN",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-01-31&isConnectedFlight=false&isReturn=true&originIata=CLJ&destinationIata=STN",
@@ -18274,8 +18274,8 @@
     "featured": true,
     "publishedAt": "2026-11-12T17:34:46.566203+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2046",
@@ -18366,8 +18366,8 @@
     "featured": true,
     "publishedAt": "2026-11-12T17:34:46.566203+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-014",
@@ -18458,8 +18458,8 @@
     "featured": true,
     "publishedAt": "2026-11-12T17:34:46.566203+00:00",
     "transportType": "car",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2041",
@@ -18550,8 +18550,8 @@
     "featured": true,
     "publishedAt": "2026-11-10T19:49:59.132844+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2036",
@@ -18570,13 +18570,13 @@
     "category": "City Break",
     "badge": "🏛️ Târguri & Muzee",
     "image": "https://images.unsplash.com/photo-1560969184-10fe8719e047?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 120,
+    "priceTotalPerPerson": 116,
     "discountPercent": 55,
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – BER (Direct)",
-      "price": 64,
+      "price": 60,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-23&dateIn=2027-01-25&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=BER",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-23&dateIn=2027-01-25&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=BER",
@@ -18642,8 +18642,8 @@
     "featured": true,
     "publishedAt": "2026-11-10T17:52:22.945115+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2037",
@@ -18662,13 +18662,13 @@
     "category": "City Break",
     "badge": "🏰 Castele Medievale & Mister",
     "image": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 283,
+    "priceTotalPerPerson": 282,
     "discountPercent": 52,
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – EDI (Zbor Direct Ryanair)",
-      "price": 97,
+      "price": 96,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-02-15&dateIn=2027-02-21&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=EDI",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-02-15&dateIn=2027-02-21&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=EDI",
@@ -18734,8 +18734,8 @@
     "featured": true,
     "publishedAt": "2026-11-10T17:52:22.946030+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2038",
@@ -18754,13 +18754,13 @@
     "category": "City Break",
     "badge": "⛵ Vieux-Port & Faleze Calanques",
     "image": "https://images.unsplash.com/photo-1589330273594-fade1ee91647?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 116,
+    "priceTotalPerPerson": 117,
     "discountPercent": 54,
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – MRS (Direct)",
-      "price": 58,
+      "price": 59,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-22&dateIn=2027-01-24&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=MRS",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-22&dateIn=2027-01-24&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=MRS",
@@ -18826,8 +18826,8 @@
     "featured": true,
     "publishedAt": "2026-11-10T17:52:22.946333+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2039",
@@ -18918,8 +18918,8 @@
     "featured": true,
     "publishedAt": "2026-11-10T17:52:22.946600+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2040",
@@ -18938,13 +18938,13 @@
     "category": "City Break",
     "badge": "🌉 Podul Suspendat & Bath UNESCO",
     "image": "https://images.unsplash.com/photo-1549880338-65ddcdfd017b?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 252,
+    "priceTotalPerPerson": 255,
     "discountPercent": 50,
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – BRS (Zbor Direct Ryanair)",
-      "price": 78,
+      "price": 81,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-25&dateIn=2027-01-31&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=BRS",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-25&dateIn=2027-01-31&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=BRS",
@@ -19010,8 +19010,8 @@
     "featured": true,
     "publishedAt": "2026-11-10T17:52:22.946833+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2034",
@@ -19102,8 +19102,8 @@
     "featured": true,
     "publishedAt": "2026-11-10T02:17:07.189642+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2035",
@@ -19122,13 +19122,13 @@
     "category": "City Break",
     "badge": "🏖️ Italia Autentică & Tropea",
     "image": "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 113,
+    "priceTotalPerPerson": 111,
     "discountPercent": 28,
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – SUF (Direct)",
-      "price": 44,
+      "price": 42,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-21&dateIn=2027-01-24&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=SUF",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-21&dateIn=2027-01-24&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=SUF",
@@ -19194,8 +19194,8 @@
     "featured": true,
     "publishedAt": "2026-11-10T02:17:07.189918+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 165
   },
   {
@@ -19296,8 +19296,8 @@
     "featured": true,
     "publishedAt": "2026-11-09T17:48:58.192472+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 295
   },
   {
@@ -19389,8 +19389,8 @@
     "featured": true,
     "publishedAt": "2026-11-09T17:48:58.193991+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2031",
@@ -19481,8 +19481,8 @@
     "featured": true,
     "publishedAt": "2026-11-09T17:48:58.194787+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2032",
@@ -19573,8 +19573,8 @@
     "featured": true,
     "publishedAt": "2026-11-09T17:48:58.195473+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-2033",
@@ -19665,8 +19665,8 @@
     "featured": true,
     "publishedAt": "2026-11-09T17:48:58.195977+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 210
   },
   {
@@ -19767,8 +19767,8 @@
     "featured": true,
     "publishedAt": "2026-11-09T17:35:54.429091+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-revelion-malta-2027-cluj",
@@ -19792,8 +19792,8 @@
     "transportType": "flight",
     "publishedAt": "2026-11-08T20:25:00.000Z",
     "featured": true,
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Plecări directe din Cluj-Napoca pentru o escapadă festivă sub soarele Maltei (18°C)! În noaptea dintre ani, capitala fortificată Valletta devine o scenă uriașă în aer liber în St. George's Square, cu spectacol gratuit de lasere, concerte live și focuri de artificii grandioase reflectate în marele port istoric Grand Harbour.",
     "flight": {
       "airline": "Ryanair",
@@ -19882,19 +19882,19 @@
     "category": "Revelion",
     "badge": "🎆 Revelion 2027",
     "image": "https://images.unsplash.com/photo-1580837119756-563d608dd119?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 252,
+    "priceTotalPerPerson": 248,
     "discountPercent": 28,
     "transportType": "flight",
     "publishedAt": "2026-11-08T20:25:00.000Z",
     "featured": true,
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Iarnă caldă la 19-21°C în insula Afroditei! Plimbări la soare pe faleza din Kato Paphos, cetatea medievală luminată feeric, taverne tradiționale cu meze cipriot și vin Comandaria la malul mării, la un tarif incredibil de accesibil.",
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – PFO (Zbor Direct Ryanair)",
-      "price": 168,
+      "price": 164,
       "baggageInfo": "Rucsac gratuit inclus.",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2026-12-29&dateIn=2027-01-01&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=PFO",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2026-12-29&dateIn=2027-01-01&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=PFO",
@@ -19981,8 +19981,8 @@
     "transportType": "flight",
     "publishedAt": "2026-11-08T20:25:00.000Z",
     "featured": true,
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Vreme blândă de 18-20°C pe Costa del Sol! Malaga găzduiește cel mai spectaculos tunel de lumini și muzică din Spania pe bulevardul Calle Larios. La miezul nopții, toată lumea se adună în Plaza de la Constitución pentru tradiția celor 12 boabe de struguri 'las doce uvas de la suerte', urmată de petreceri pe plaja La Malagueta.",
     "flight": {
       "airline": "Ryanair / Wizz Air",
@@ -20076,8 +20076,8 @@
     "transportType": "flight",
     "publishedAt": "2026-11-08T20:25:00.000Z",
     "featured": true,
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Funchal deține recordul mondial Guinness World Records pentru cel mai mare spectacol de artificii de pe glob! Amfiteatrul natural al golfului Funchal este iluminat de mii de cascade pirotehnice lansate simultan de pe uscat și de pe vasele de croazieră ancorate în ocean, la o temperatură plăcută de 20-22°C.",
     "flight": {
       "airline": "Jet2 / Ryanair",
@@ -20171,8 +20171,8 @@
     "transportType": "flight",
     "publishedAt": "2026-11-08T20:25:00.000Z",
     "featured": true,
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Revelion în pantaloni scurți și tricou! În sudul insulei Tenerife (Playa de las Américas & Costa Adeje) temperaturile ating 23-24°C la amiază. La miezul nopții, mii de oameni sărbătoresc pe plajă cu șampanie, artificii reflectate în Oceanul Atlantic și muzică live.",
     "flight": {
       "airline": "Wizz Air",
@@ -20266,8 +20266,8 @@
     "transportType": "car",
     "publishedAt": "2026-11-08T20:24:00.000Z",
     "featured": true,
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Trecerea dintre ani pe zăpadă în cea mai populară stațiune de schi din Balcani! Zile întregi pe pârtiile de la Todorka (2.600m), seri de relaxare în piscine termale și saune fierbinți, urmate de petrecerea tradițională de Anul Nou în mehana-urile din orașul vechi.",
     "flight": {
       "airline": "Transport propriu (cu mașina personală)",
@@ -20359,8 +20359,8 @@
     "transportType": "flight",
     "publishedAt": "2026-11-08T20:22:00.000Z",
     "featured": true,
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Sărbătorește trecerea în 2027 sub cerul înstelat al Mediteranei! La miezul nopții, Acropolele și Partenonul sunt luminate de un spectacol grandios de artificii, în timp ce cartierul boem Plaka răsună de muzică grecească, taverne vesele și clinchet de pahare.",
     "flight": {
       "airline": "Aegean",
@@ -20454,8 +20454,8 @@
     "transportType": "flight",
     "publishedAt": "2026-11-08T20:20:00.000Z",
     "featured": true,
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Noaptea dintre ani între două continente! Admiră focurile uriașe de artificii de pe Podul Bosfor, savurează baklava proaspătă și ceai fierbinte pe malul mării la Ortaköy și bucură-te de atmosfera electrizantă de Revelion pe bulevardul pietonal Istiklal.",
     "flight": {
       "airline": "Tarom / Turkish Airlines",
@@ -20549,8 +20549,8 @@
     "transportType": "flight",
     "publishedAt": "2026-11-08T20:18:00.000Z",
     "featured": true,
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Satul din basmele Fraților Grimm prins în viață! Căsuțe din turtă dulce cu bârne de lemn pictate, canalele din Mica Veneție (La Petite Venise) oglindind mii de ghirlande sclipitoare, vin cald alsacian și trenuleț spre Strasbourg, renumita Capitală a Crăciunului.",
     "flight": {
       "airline": "Wizz Air",
@@ -20644,8 +20644,8 @@
     "transportType": "flight",
     "publishedAt": "2026-11-08T20:16:00.000Z",
     "featured": true,
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Unul dintre cele mai romantice și fotogenice târguri din Europa! Bradul uriaș luminat în fața Bisericii Maicii Domnului din Týn, miros de Trdelník cald cu vanilie și nucă, spectacolul Ceasului Astronomic și plimbări feerice pe Podul Carol sub ninsoare.",
     "flight": {
       "airline": "Wizz Air / Smartwings",
@@ -20739,8 +20739,8 @@
     "transportType": "flight",
     "publishedAt": "2026-11-08T20:14:00.000Z",
     "featured": true,
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Vreme blândă de 16-18°C la sfârșit de noiembrie în Cetatea Eternă! Vizitează Colosseumul, Fontana di Trevi și Muzeele Vaticanului fără arșița verii și fără cozile sufocante. Piazza Navona îmbracă deja decorul de sărbătoare cu artizani și dulciuri italiene.",
     "flight": {
       "airline": "Wizz Air",
@@ -20834,8 +20834,8 @@
     "transportType": "flight",
     "publishedAt": "2026-11-08T20:12:00.000Z",
     "featured": true,
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Petrece weekendul prelungit de 1 Decembrie în una dintre cele mai spectaculoase capitale balneare din lume! Proiecții laser de basm pe fațada Bazilicii Sf. Ștefan, cozonac secuiesc cald (Kürtőskalács), băi fierbinți în ape termale la Széchenyi și croazieră de seară pe Dunăre pe lângă Parlamentul luminat.",
     "flight": {
       "airline": "Tarom",
@@ -20924,19 +20924,19 @@
     "category": "1 Decembrie",
     "badge": "🇷🇴 Minivacanță 1 Decembrie",
     "image": "https://images.unsplash.com/photo-1543783207-ec64e4d95325?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 176,
+    "priceTotalPerPerson": 169,
     "discountPercent": 54,
     "transportType": "flight",
     "publishedAt": "2026-11-08T20:10:00.000Z",
     "featured": true,
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "description": "Profită din plin de minivacanța de Sfântul Andrei și Ziua Națională (sâmbătă 28 noiembrie – marți 1 decembrie, 4 zile libere fără concediu suplimentar)! Viena deschide oficial sezonul de basm: cel mai spectaculos Târg de Crăciun din Europa în fața Primăriei (Rathausplatz), vin fiert cu scorțișoară, patinoar uriaș și luminițe imperiale pe Graben.",
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – VIE (Zbor Direct Ryanair)",
-      "price": 72,
+      "price": 65,
       "baggageInfo": "Rucsac gratuit inclus (40x30x20 cm).",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-28&dateIn=2027-02-01&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=VIE",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-28&dateIn=2027-02-01&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=VIE",
@@ -21017,13 +21017,13 @@
     "category": "City Break",
     "badge": "💎 Noul Hit al Europei",
     "image": "https://images.unsplash.com/photo-1596484552834-6a58f850e0a1?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 156,
+    "priceTotalPerPerson": 161,
     "discountPercent": 60,
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – TIA (Zbor Direct Ryanair)",
-      "price": 46,
+      "price": 51,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-02-01&dateIn=2027-02-06&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=TIA",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-02-01&dateIn=2027-02-06&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=TIA",
@@ -21098,8 +21098,8 @@
     "featured": true,
     "publishedAt": "2026-11-08T16:54:12.104344+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-020",
@@ -21118,13 +21118,13 @@
     "category": "City Break",
     "badge": "🏛️ Faleză & Gastronomie",
     "image": "https://images.unsplash.com/photo-1560703650-ef3e0f254ae0?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 114,
+    "priceTotalPerPerson": 117,
     "discountPercent": 52,
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – SKG (Direct)",
-      "price": 39,
+      "price": 42,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-15&dateIn=2027-01-18&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=SKG",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-15&dateIn=2027-01-18&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=SKG",
@@ -21199,8 +21199,8 @@
     "featured": true,
     "publishedAt": "2026-11-08T13:38:48.627233+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-019",
@@ -21300,8 +21300,8 @@
     "featured": true,
     "publishedAt": "2026-11-08T07:55:54.878287+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-otp-018",
@@ -21381,8 +21381,8 @@
     "featured": true,
     "publishedAt": "2026-11-07T08:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-otp-017",
@@ -21462,8 +21462,8 @@
     "featured": true,
     "publishedAt": "2026-11-07T08:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-cnd-001",
@@ -21544,8 +21544,8 @@
     "featured": true,
     "publishedAt": "2026-11-07T08:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 205
   },
   {
@@ -21627,8 +21627,8 @@
     "featured": true,
     "publishedAt": "2026-11-07T08:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 230
   },
   {
@@ -21710,8 +21710,8 @@
     "featured": true,
     "publishedAt": "2026-11-07T08:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 135
   },
   {
@@ -21731,13 +21731,13 @@
     "category": "City Break",
     "badge": "🎡 Big Ben & London Eye",
     "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 74,
+    "priceTotalPerPerson": 78,
     "discountPercent": 51,
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "CLJ – STN (Zbor Direct Ryanair)",
-      "price": 30,
+      "price": 34,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-01-31&isConnectedFlight=false&isReturn=true&originIata=CLJ&destinationIata=STN",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-01-31&isConnectedFlight=false&isReturn=true&originIata=CLJ&destinationIata=STN",
@@ -21792,8 +21792,8 @@
     "featured": false,
     "publishedAt": "2026-11-07T08:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-clj-003",
@@ -21812,13 +21812,13 @@
     "category": "City Break",
     "badge": "✨ Atmosferă Europeană",
     "image": "https://images.unsplash.com/photo-1517732306149-e8f829eb588a?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 114,
+    "priceTotalPerPerson": 121,
     "discountPercent": 54,
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "CLJ – CRL (Zbor Direct Ryanair)",
-      "price": 38,
+      "price": 45,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-18&dateIn=2027-01-22&isConnectedFlight=false&isReturn=true&originIata=CLJ&destinationIata=CRL",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-18&dateIn=2027-01-22&isConnectedFlight=false&isReturn=true&originIata=CLJ&destinationIata=CRL",
@@ -21873,8 +21873,8 @@
     "featured": true,
     "publishedAt": "2026-11-07T08:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ias-003",
@@ -21893,13 +21893,13 @@
     "category": "City Break",
     "badge": "🍀 Pub-uri & Temple Bar",
     "image": "https://images.unsplash.com/photo-1549918864-48ac978761a4?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 222,
+    "priceTotalPerPerson": 226,
     "discountPercent": 50,
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "IAS – DUB (Zbor Direct Ryanair)",
-      "price": 82,
+      "price": 86,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus sub scaun",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-02-11&dateIn=2027-02-16&isConnectedFlight=false&isReturn=true&originIata=IAS&destinationIata=DUB",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-02-11&dateIn=2027-02-16&isConnectedFlight=false&isReturn=true&originIata=IAS&destinationIata=DUB",
@@ -21954,8 +21954,8 @@
     "featured": false,
     "publishedAt": "2026-11-07T08:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ias-002",
@@ -22035,8 +22035,8 @@
     "featured": true,
     "publishedAt": "2026-11-07T08:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ias-001",
@@ -22116,8 +22116,8 @@
     "featured": true,
     "publishedAt": "2026-11-07T08:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-tsr-003",
@@ -22198,8 +22198,8 @@
     "featured": false,
     "publishedAt": "2026-11-07T08:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 150
   },
   {
@@ -22281,8 +22281,8 @@
     "featured": true,
     "publishedAt": "2026-11-07T08:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 220
   },
   {
@@ -22364,8 +22364,8 @@
     "featured": true,
     "publishedAt": "2026-11-07T08:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 165
   },
   {
@@ -22446,8 +22446,8 @@
     "featured": true,
     "publishedAt": "2026-11-06T22:23:31.468928+00:00",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-exo-001",
@@ -22553,8 +22553,8 @@
     "featured": true,
     "publishedAt": "2026-11-06T16:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 465
   },
   {
@@ -22645,8 +22645,8 @@
     "featured": true,
     "publishedAt": "2026-11-06T15:15:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 1290
   },
   {
@@ -22737,8 +22737,8 @@
     "featured": false,
     "publishedAt": "2026-11-06T15:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 245
   },
   {
@@ -22829,8 +22829,8 @@
     "featured": false,
     "publishedAt": "2026-11-06T14:30:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 360
   },
   {
@@ -22921,8 +22921,8 @@
     "featured": false,
     "publishedAt": "2026-11-06T15:20:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 375
   },
   {
@@ -23026,8 +23026,8 @@
     "featured": true,
     "publishedAt": "2026-11-06T12:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 205
   },
   {
@@ -23106,8 +23106,8 @@
     "featured": true,
     "publishedAt": "2026-11-06T10:30:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-003",
@@ -23185,8 +23185,8 @@
     "featured": true,
     "publishedAt": "2026-11-06T14:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 270
   },
   {
@@ -23206,13 +23206,13 @@
     "category": "Weekend",
     "badge": "🎄 Piețe de Crăciun",
     "image": "https://images.unsplash.com/photo-1516550893923-42d28e5677af?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 180,
+    "priceTotalPerPerson": 173,
     "discountPercent": 50,
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – VIE (Zbor Direct Ryanair)",
-      "price": 72,
+      "price": 65,
       "baggageInfo": "Geantă mică 40×25×20 cm inclusă",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-28&dateIn=2027-02-01&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=VIE",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-28&dateIn=2027-02-01&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=VIE",
@@ -23264,8 +23264,8 @@
     "featured": true,
     "publishedAt": "2026-11-05T14:20:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-010",
@@ -23343,8 +23343,8 @@
     "featured": false,
     "publishedAt": "2026-11-06T11:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 255
   },
   {
@@ -23424,8 +23424,8 @@
     "featured": false,
     "publishedAt": "2026-11-04T12:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 140
   },
   {
@@ -23505,8 +23505,8 @@
     "featured": false,
     "publishedAt": "2026-11-05T16:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 235
   },
   {
@@ -23585,8 +23585,8 @@
     "featured": false,
     "publishedAt": "2026-11-06T08:00:00Z",
     "transportType": "flight",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-001",
@@ -23677,8 +23677,8 @@
     "description": "Cea mai populară și avantajoasă stațiune de schi din Balcani! Peste 75 km de pârtii amenajate pe versantul muntelui Todorka (2.600m), telegondolă modernă și relaxare la centrul spa cu piscine încălzite al resortului 4★ Green Life. Fără bătăi de cap cu zborul: vii direct cu mașina și echipamentul în portbagaj.",
     "featured": true,
     "publishedAt": "2026-11-06T18:00:00.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-005",
@@ -23769,8 +23769,8 @@
     "description": "Ieși din hotel direct pe schiuri! Hotelul Rila 4★ este amplasat legendar la baza pârtiei Martinovi Baraki din Borovets. Domeniul oferă 58 km de pârtii printre pădurile maiestuoase de pini ale munților Rila, nocturnă spectaculoasă și o piscină semiolimpică de 25m cu vedere la zăpadă.",
     "featured": true,
     "publishedAt": "2026-11-06T18:02:00.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-006",
@@ -23854,8 +23854,8 @@
     "description": "Cea mai însorită stațiune montană din Europa, faimoasă pentru cele peste 120 de zile cu soare și pârtii largi excelente pentru familii și începători. Apartamentele Grand Monastery sunt dotate cu șemineu pe lemne și oferă acces direct la telescaunul Studenets.",
     "featured": false,
     "publishedAt": "2026-11-06T18:03:00.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-003",
@@ -23946,8 +23946,8 @@
     "description": "Capitala mondială a sporturilor de iarnă! Innsbruck îmbină eleganța unui oraș imperial tirolez cu accesul la 13 domenii schiabile prin Olympia SkiWorld și zăpada impecabilă de pe ghețarul Stubai (3.210m). Telegondola futuristă Nordkette pleacă chiar din inima orașului.",
     "featured": true,
     "publishedAt": "2026-11-06T18:10:00.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-007",
@@ -24031,8 +24031,8 @@
     "description": "Una din cele mai spectaculoase panorame din Alpii Austrieci! Lacul Zell înghețat și ghețarul Kitzsteinhorn (3.029m) garantează zăpadă 100% din toamnă până în primăvară târzie. Domeniul reunește 138 km de pârtii impecabile și conexiune modernă 3K K-onnection.",
     "featured": true,
     "publishedAt": "2026-11-06T18:12:00.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-008",
@@ -24116,8 +24116,8 @@
     "description": "Legenda mondială a schiului alpin! Aici se desfășoară cea mai faimoasă cursă de coborâre din lume pe pârtia Streif. Domeniul KitzSki pune la dispoziție 233 km de pârtii excelente, 57 de instalații pe cablu ultra-moderne și o atmosferă après-ski de neegalat.",
     "featured": false,
     "publishedAt": "2026-11-06T18:14:00.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-009",
@@ -24201,8 +24201,8 @@
     "description": "Cea mai accesibilă destinație austriacă din România! Schladming leagă 4 munți într-un singur leagăn de schi cu peste 230 km de pârtii. Hotelul TUI BLUE este amplasat chiar lângă telegondola Planai și oferă o saună panoramică pe acoperiș.",
     "featured": false,
     "publishedAt": "2026-11-06T18:16:00.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-002",
@@ -24297,8 +24297,8 @@
     "description": "Experiența supremă la schi pe tărâmul munților Dolomiți (patrimoniu UNESCO)! Ai acces direct la legendarul circuit Sellaronda cu 4 trecători alpine și 1.200 km de pârtii în Dolomiti Superski, combinate cu preparate culinare italiene și relaxare la spa.",
     "featured": true,
     "publishedAt": "2026-11-06T18:05:00.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-010",
@@ -24386,8 +24386,8 @@
     "description": "Supranumit «Micul Tibet» datorită altitudinii de peste 1.800m și a zăpezii pudră impecabile, Livigno este un paradis unic: 115 km de pârtii, cele mai bune snowpark-uri din Europa și statut complet de zonă scutită de taxe (Duty-Free) pentru cumpărături.",
     "featured": false,
     "publishedAt": "2026-11-06T18:18:00.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-011",
@@ -24406,14 +24406,14 @@
     "category": "Schi & Sporturi de Iarnă",
     "badge": "👑 Perla Dolomiților & Tofana",
     "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80",
-    "priceTotalPerPerson": 365,
+    "priceTotalPerPerson": 378,
     "discountPercent": 40,
     "transportType": "flight",
     "flight": {
       "airline": "Ryanair",
       "airlineCode": "FR",
       "route": "OTP – TSF (Zbor Direct Ryanair)",
-      "price": 35,
+      "price": 48,
       "baggageInfo": "Rucsac gratuit 40×20×25 cm inclus",
       "link": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-23&dateIn=2027-01-29&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=TSF",
       "directAirlineLink": "https://www.ryanair.com/ro/ro/trip/flights/select?adults=2&teens=0&children=0&infants=0&dateOut=2027-01-23&dateIn=2027-01-29&isConnectedFlight=false&isReturn=true&originIata=OTP&destinationIata=TSF",
@@ -24475,8 +24475,8 @@
     "description": "Perla absolută a Dolomiților și viitoarea gazdă a Jocurilor Olimpice de Iarnă 2026! Pârtiile legendare de pe Tofana, Faloria și Cristallo oferă cele mai dramatice peisaje alpine din lume, completate de rafinamentul unui orășel montan celebru.",
     "featured": false,
     "publishedAt": "2026-11-06T18:20:00.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-004",
@@ -24560,8 +24560,8 @@
     "description": "Cea mai modernă stațiune de schi din Europa Centrală! 50 km de pârtii impecabile deservite de telegondole ultra-rapide Doppelmayr Funitel pe ambii versanți ai muntelui Chopok. După schi, te relaxezi la celebrele bazine termale exterioare de la Tatralandia sau Bešeňová.",
     "featured": false,
     "publishedAt": "2026-11-06T18:15:00.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-012",
@@ -24645,8 +24645,8 @@
     "description": "Aici se află pârtia cu cea mai abruptă cădere și cea mai mare diferență de nivel din Carpați: 1.300 metri de la șaua Lomnické sedlo (2.190m) până în vale! Horizont Resort oferă un centru spa spectaculos construit din lemn de cedru și vedere la crestele alpine.",
     "featured": false,
     "publishedAt": "2026-11-06T18:22:00.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38"
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32"
   },
   {
     "id": "deal-ski-013",
@@ -24735,8 +24735,8 @@
     "description": "Visul oricărui schior: cel mai vast domeniu schiabil din lume (Les 3 Vallées — 600 km de pârtii legate) și stațiunea situată la cea mai mare altitudine din Europa (2.300m). Cazarea la Résidence Le Chamois d'Or oferă acces direct pe pârtie (ski-in/ski-out) din ușa clădirii.",
     "featured": true,
     "publishedAt": "2026-11-06T18:25:00.000Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 695
   },
   {
@@ -24834,8 +24834,8 @@
     "description": "Scapă de frigul iernii la soare în Sharm El-Sheikh! Te bucuri de un resort de 5 stele situat direct pe plajă cu recif de corali de renume mondial, mâncare și băuturi All Inclusive nelimitate și zbor direct din București.",
     "featured": true,
     "publishedAt": "2026-11-07T11:00:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 1420
   },
   {
@@ -24933,8 +24933,8 @@
     "description": "Visezi să iei micul dejun privind direct spre Sfinx și Marea Piramidă a lui Keops? Zbor direct Wizz Air din București spre noul aeroport Sphinx (la doar 20 de minute de Giza) plus hotel cu recenzii excepționale și terasă pe acoperiș.",
     "featured": true,
     "publishedAt": "2026-11-07T11:00:00Z",
-    "lastVerifiedAt": "2026-12-18T20:38:05.676538+00:00",
-    "lastVerifiedFormatted": "18 December 2026, 20:38",
+    "lastVerifiedAt": "2026-12-19T12:32:11.644623+00:00",
+    "lastVerifiedFormatted": "19 December 2026, 12:32",
     "originalPrice": 560
   }
 ]

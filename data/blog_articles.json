@@ -457,7 +457,22 @@
         "type": "p",
         "text": "Zboară în mijlocul săptămânii sau vineri–luni (evitând plecările de sâmbătă dimineața), călătorește doar cu rucsacul de cabină bine organizat și alege hoteluri centrale lângă gară sau metrou pentru a economisi timpul și banii de transfer."
       }
-    ]
+    ],
+    "faqs": [
+      {
+        "q": "Care sunt cele mai ieftine târguri de Crăciun accesibile din România?",
+        "a": "Budapesta, Viena, Praga, Cracovia, Gdańsk și Bruges (inclusiv cu zboruri din București, Cluj sau Iași) oferă cele mai bune tarife, cu pachete complete de 3 nopți între 150€ și 240€ de persoană."
+      },
+      {
+        "q": "Când se deschid și până când țin târgurile de Crăciun din Europa?",
+        "a": "Majoritatea se deschid la mijlocul sau sfârșitul lunii noiembrie și rămân deschise până pe 23–26 decembrie; excepții populare precum Praga, Budapesta și Sibiu rămân deschise până pe 1–6 ianuarie."
+      },
+      {
+        "q": "Când este cel mai bine să rezervi pentru un târg de Crăciun?",
+        "a": "În septembrie – octombrie găsești cele mai ieftine bilete low-cost (40–80€ dus-întors) și hoteluri centrale cu anulare gratuită înainte ca tarifele de decembrie să se dubleze."
+      }
+    ],
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "post-016",
@@ -507,7 +522,22 @@
         "type": "p",
         "text": "Pentru escapade rapide de 2–3 nopți plătite cu cardul de vacanță, Pârtia Olimpică din Borșa (3 km coborâre și telegondolă modernă), Rânca pe Transalpina la 1.600m sau Cheile Grădiștei Fundata sunt alegeri excelente pentru familii."
       }
-    ]
+    ],
+    "faqs": [
+      {
+        "q": "Unde este mai ieftin să schiezi în 2027: în România, Bulgaria sau Alpii Italieni?",
+        "a": "Pentru un sejur de 4–5 zile, Bansko (Bulgaria) și Alpii Italieni/Dolomiți cu zbor low-cost (Bergamo 40–60€) ies frecvent la un buget similar sau chiar mai mic decât Poiana Brașov, oferind kilometri mult mai mulți de pârtii."
+      },
+      {
+        "q": "Cât costă un skipass pe zi în Bulgaria, Austria și Dolomiți?",
+        "a": "Orientativ, un skipass de o zi costă ~50–55€ în Bansko, ~65–75€ în Austria (Tirol/Salzburg) și ~70–80€ în Dolomiti Superski, cu reduceri semnificative pentru abonamentele de 4–6 zile și rezervarea online."
+      },
+      {
+        "q": "Cum ajung cel mai ieftin cu avionul la schi în Alpi?",
+        "a": "Zboară direct pe Bergamo (pentru Livigno, Bormio, Aprica, Passo Tonale), Veneția-Treviso (pentru Cortina d'Ampezzo / Dolomiți) sau Viena (pentru Semmering / Stuhleck)."
+      }
+    ],
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "post-017",
@@ -549,7 +579,22 @@
         "type": "p",
         "text": "Pentru un weekend romantic, o casă monument istoric precum Fronius Residence 4★ din interiorul Cetății Sighișoara (de la 89 €/pers pentru 2 nopți cu mic dejun) oferă o atmosferă medievală unică în Europa."
       }
-    ]
+    ],
+    "faqs": [
+      {
+        "q": "Pot plăti cu cardul de vacanță (Pluxee, Edenred, Up) cazările rezervate pe Booking?",
+        "a": "Da, cu condiția să alegi proprietăți din România afiliate voucherelor de vacanță și să selectezi opțiunea de plată la proprietate (sau să confirmi telefonic cu gazda după rezervare că acceptă cardul de vacanță la POS)."
+      },
+      {
+        "q": "Care sunt cele mai căutate zone din România pentru cardurile de vacanță?",
+        "a": "Băile Felix, Sovata, Băile Balvanyos (spa & ape termale), Maramureș (Breb), Bucovina (Gura Humorului / Vatra Dornei), Culoarul Rucăr-Bran, Valea Doftanei și Delta Dunării."
+      },
+      {
+        "q": "Când expiră banii de pe cardul de vacanță?",
+        "a": "Sumele încărcate pe cardurile de vacanță au valabilitate 1 an de la data alimentării; rezervarea din timp pentru Paște, 1 Mai sau un weekend la spa îți garantează că nu pierzi soldul."
+      }
+    ],
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "post-018",
@@ -599,7 +644,22 @@
         "type": "p",
         "text": "Pentru 8 nopți la un resort de 5 stele cotat 9.1 în inima teraselor de orez din Ubud + zbor cu bagaj de cală inclus, Bali rămâne una dintre cele mai spectaculoase experiențe din Asia."
       }
-    ]
+    ],
+    "faqs": [
+      {
+        "q": "Care este cea mai accesibilă destinație exotică din Europa/Africa iarna?",
+        "a": "Insulele Canare (Tenerife, Gran Canaria — zbor direct din București) și Capul Verde sau Egipt (Marea Roșie) oferă 23–26°C iarna cu bugete între 420€ și 650€ de persoană pentru 7 nopți."
+      },
+      {
+        "q": "Maldive sau Thailanda (Phuket) — ce alegi pentru o vacanță pe cont propriu?",
+        "a": "Maldive (insulele locale Maafushi/Dhigurah) este ideală pentru relaxare pură, plaje turcoaz și snorkeling, în timp ce Thailanda (Phuket/Krabi) combină plajele cu excursii spectaculoase, temple și mâncare stradală ultra-ieftină."
+      },
+      {
+        "q": "Când merită să cumperi biletele de avion spre Asia sau Oceanul Indian?",
+        "a": "Cu 3–5 luni înainte de plecare, urmărind promoțiile companiilor FlyDubai, Qatar Airways, Turkish Airlines sau combinațiile inteligente prin Abu Dhabi / Dubai."
+      }
+    ],
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "post-019",
@@ -641,7 +701,22 @@
         "type": "p",
         "text": "Sfârșitul lui martie marchează deschiderea celebrului parc de lalele Keukenhof din Olanda (peste 7 milioane de flori!), iar în aprilie cireșii înfloriți din Copenhaga transformă portul Nyhavn într-un spectacol de culoare."
       }
-    ]
+    ],
+    "faqs": [
+      {
+        "q": "Când pică Paștele Ortodox și 1 Mai în 2027?",
+        "a": "În 2027, Paștele Ortodox este duminică 2 Mai, lipit direct de Ziua Muncii (1 Mai) — creând o minivacanță perfectă de 4–6 zile (30 Aprilie – 5 Mai 2027) ideală pentru un city break lung sau prima plajă a anului."
+      },
+      {
+        "q": "Unde este destul de cald de plajă de Paște & 1 Mai 2027?",
+        "a": "Cipru (Paphos & Larnaca, 25–26°C), Sicilia (Catania & Taormina, 23–24°C), Malta, Mallorca, Creta și sudul Spaniei (Malaga / Valencia) oferă vreme superbă de plajă și plimbări în tricou."
+      },
+      {
+        "q": "Cât costă un pachet de Paște & 1 Mai 2027 rezervat din timp?",
+        "a": "Rezervat pe cont propriu cu 4–5 luni înainte, un pachet de 5 nopți (zbor direct + hotel 4★) costă între 229€ (Milano/Como) și 359€ (Cipru, Sicilia, Madrid sau Paris)."
+      }
+    ],
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "post-014",
@@ -683,7 +758,22 @@
         "type": "p",
         "text": "Multe dintre unitățile verificate din secțiunea noastră România acceptă plata directă cu vouchere și carduri de vacanță. Verifică din timp disponibilitatea pentru weekend-ul de 1 Decembrie sau Revelion, deoarece locurile la cabanele premium cu ciubăr se epuizează rapid."
       }
-    ]
+    ],
+    "faqs": [
+      {
+        "q": "Unde găsesc cele mai frumoase cabane cu ciubăr încălzit în România?",
+        "a": "Cele mai apreciate zone sunt Munții Apuseni (Mărișel, Gârda de Sus), Maramureș (Breb), Bucovina (Gura Humorului, Câmpulung), Moieciu / Fundata / Bran și Colibița."
+      },
+      {
+        "q": "Cât costă un weekend de 2 nopți la o cabană cu ciubăr?",
+        "a": "În medie între 85€ și 125€ de persoană pentru 2 nopți (în 2–4 persoane), iar majoritatea unităților acceptă plata cu carduri de vacanță."
+      },
+      {
+        "q": "Este inclusă încălzirea ciubărului în prețul cazării?",
+        "a": "La unele cabane este inclusă, iar la altele se percepe o taxă unică de 150–300 lei per sejur pentru lemne și pregătire — verifică detaliile unității înainte de rezervare."
+      }
+    ],
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "post-013",
@@ -737,7 +827,22 @@
         "type": "p",
         "text": "Cea mai mare greșeală este să încerci să te întorci exact pe 1 ianuarie, când zborurile sunt puține și scumpe. Dacă programezi întoarcerea pe 3 sau 4 ianuarie, tariful biletului de avion scade cu până la 60%, iar tu câștigi 2 zile în plus de relaxare!"
       }
-    ]
+    ],
+    "faqs": [
+      {
+        "q": "Cu cât timp înainte trebuie rezervat un Revelion pe cont propriu?",
+        "a": "Ideal în septembrie–octombrie pentru zboruri sub 100–140€ dus-întors, dar chiar și în decembrie apar scăderi de tarif pe rute precum Milano, Bruxelles, Viena sau Malaga."
+      },
+      {
+        "q": "Cât economisești organizând Revelionul DIY față de o agenție de turism?",
+        "a": "În medie între 35% și 55% (200–400€ de persoană), deoarece plătești exact tariful companiei aeriene și al hotelului fără adaosurile pachetelor charter de sărbători."
+      },
+      {
+        "q": "Ce destinații din Europa au cele mai spectaculoase artificii gratuite de Revelion?",
+        "a": "Viena (traseul Silvesterpfad), Londra, Lisabona (Praça do Comércio), Barcelona (Montjuïc), Praga și Budapesta oferă petreceri în aer liber și focuri de artificii gratuite."
+      }
+    ],
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "post-012",
@@ -787,7 +892,22 @@
         "type": "p",
         "text": "Cazările chiar din buza piețelor își dublează adesea tarifele. Secretul este să alegi un hotel situat lângă o stație directă de metrou sau tramvai (la 10-15 minute de centru), unde prețurile pe noapte scad cu peste 40%. Consultă ofertele noastre verificate care includ deja cazări cu recenzii excelente și acces facil."
       }
-    ]
+    ],
+    "faqs": [
+      {
+        "q": "Care este cel mai frumos târg de Crăciun dintre Viena, Praga și Colmar (Alsacia)?",
+        "a": "Viena impresionează prin eleganță și cele peste 10 piețe (Rathausplatz, Schönbrunn), Praga are cea mai magică piață medievală și prețuri mai mici, iar Colmar & Strasbourg (Alsacia) oferă decorul cel mai fotogenic de basm."
+      },
+      {
+        "q": "Cum ajung cel mai ușor în Colmar și Strasbourg din România?",
+        "a": "Zboară direct pe Aeroportul Basel-Mulhouse (BSL — cu zboruri directe din București sau Cluj), de unde trenul TER te duce în Colmar în doar 45 de minute și în Strasbourg în 1h15."
+      },
+      {
+        "q": "Cât costă vinul fiert și mâncarea la târgurile de Crăciun europene?",
+        "a": "O cană de Glühwein (vin fiert) costă 4–5€ (plus 3–5€ garanție returnabilă pentru cana ceramică), iar un cârnat tradițional sau un kürtőskalács între 5€ și 8€."
+      }
+    ],
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "post-011",
@@ -837,7 +957,22 @@
         "type": "p",
         "text": "Rezervă zborul cu aterizare sâmbătă dimineață și retur marți seară pentru a beneficia de 4 zile pline la destinație. Folosește calculatorul nostru de buget live pentru a vedea costul complet cu bagaje și mese incluse, evitând taxele inutile de agenție."
       }
-    ]
+    ],
+    "faqs": [
+      {
+        "q": "Ce orașe europene sunt ideale pentru o minivacanță de 3–4 zile la final de noiembrie – 1 Decembrie?",
+        "a": "Viena, Budapesta, Praga, Roma, Milano, Napoli și Atena — primele trei pentru deschiderea târgurilor de Crăciun, iar sudul Europei pentru temperaturi blânde de 16–20°C."
+      },
+      {
+        "q": "Cum eviți prețurile mari la zboruri de 1 Decembrie?",
+        "a": "Rezervă cu 2–3 luni înainte și testează plecarea cu o zi mai devreme (joi seara) sau întoarcerea miercuri dimineața, când tarifele scad și cu 40%."
+      },
+      {
+        "q": "Merită să combini transportul cu mașina pentru Budapesta sau Viena?",
+        "a": "Din vestul țării (Timișoara, Oradea, Arad, Cluj), mașina personală este adesea cea mai rapidă și economică variantă pentru Budapesta sau Viena, mai ales pentru familii de 3–4 persoane."
+      }
+    ],
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "post-001",
@@ -887,7 +1022,22 @@
         "type": "p",
         "text": "Nu ești obligat să cumperi dus-întors de la aceeași companie. Adesea, cel mai ieftin tarif este să pleci vineri dimineață cu Wizz Air și să te întorci duminică seara cu Ryanair sau HiSky. Comparatoarele precum Kiwi și Skyscanner fac această interconectare virtuală automat."
       }
-    ]
+    ],
+    "faqs": [
+      {
+        "q": "În ce zile sunt cele mai ieftine bilete de avion pe Wizz Air și Ryanair?",
+        "a": "Zborurile cu plecare marți, miercuri sau sâmbătă după-amiază și retur luni sau marți sunt statistic cu 30–50% mai ieftine decât combinația clasică vineri seară – duminică seară."
+      },
+      {
+        "q": "Este obligatoriu să plătesc pentru alegerea locului în avion?",
+        "a": "Nu! Dacă nu ai nevoie să stai garantat pe un loc anume, alege check-in-ul gratuit cu alocare aleatorie (cu 24h înainte la Ryanair și Wizz Air) și economisești 15–40€ dus-întors de persoană."
+      },
+      {
+        "q": "Ce dimensiuni are bagajul mic gratuit de mână?",
+        "a": "La Wizz Air și Ryanair rucsacul gratuit inclus sub scaun are dimensiunile standard 40×30×20 cm (Wizz) respectiv 40×20×25 cm (Ryanair), suficient pentru un city break de 3–4 zile."
+      }
+    ],
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "post-002",
@@ -929,7 +1079,22 @@
         "type": "p",
         "text": "Cele mai convenabile porturi pentru români sunt Barcelona (zboruri Wizz/Ryanair sub 40€), Civitavecchia lângă Roma (zboruri spre Fiumicino/Ciampino sub 30€ + tren regional de 8€) și Atena Pireu (zboruri directe de la 35€). Noi împerechem întotdeauna croaziera cu zborul cel mai ieftin din România!"
       }
-    ]
+    ],
+    "faqs": [
+      {
+        "q": "Ce este inclus în prețul de bază al unei croaziere MSC sau Costa?",
+        "a": "Cazarea în cabină, toate mesele principale (bufet + restaurant à la carte), apa/cafeaua/ceaiul la bufet, accesul la piscine, sală de fitness, spectacolele de teatru zilnice și taxele portuare."
+      },
+      {
+        "q": "Ce costuri extra trebuie să iau în calcul la prima croazieră?",
+        "a": "Taxa de servicii la bord (bacșișul hotelier obligatoriu: ~10–12€/pers/zi), pachetul opțional de băuturi alcoolice/răcoritoare și excursiile din porturi (pe care le poți face însă mult mai ieftin pe cont propriu)."
+      },
+      {
+        "q": "De ce este recomandat să ajungi în portul de îmbarcare cu o zi înainte?",
+        "a": "Pentru a elimina complet riscul pierderii navei în cazul unei întârzieri a zborului; un zbor cu 1 noapte înainte în Barcelona, Atena sau Roma îți oferă și un mini city break bonus."
+      }
+    ],
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "post-003",
@@ -1227,7 +1392,22 @@
         "type": "p",
         "text": "Evită restaurantele situate direct în piețele mari turistice (Piazza Navona, Domul din Milano sau Stephansplatz) unde plătești coperto uriaș și mâncare mediocră. Fă doar 2-3 străzi la stânga sau la dreapta, pe aleile pietonale înguste, și caută trattorii de familie pline de localnici. Vei mânca preparate extraordinare gătite în casă la o treime din preț!"
       }
-    ]
+    ],
+    "faqs": [
+      {
+        "q": "Chiar mai există city break-uri sub 100–140€ în 2027 (zbor + cazare)?",
+        "a": "Da! În lunile ianuarie, februarie, martie și noiembrie, pe rute directe spre Milano/Bergamo, Roma, Bologna, Napoli, Bruges sau Malta, biletele dus-întors coboară frecvent la 35–55€, iar 2–3 nopți de cazare în 2 persoane costă 60–90€/pers."
+      },
+      {
+        "q": "Cum reduc costul transferului de la aeroport în oraș?",
+        "a": "Folosește autobuzele directe de tip shuttle (Terravision, Alibus, ATVO) sau trenurile regionale în loc de taxi — economisești 30–60€ per segment."
+      },
+      {
+        "q": "De ce este mai ieftin să călătorești în 2 persoane la city break?",
+        "a": "Pentru că prețul camerei de hotel (cea mai mare componentă din buget) se împarte exact la jumătate, reducând costul per persoană cu 30–40% față de călătoria solo."
+      }
+    ],
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "post-008",

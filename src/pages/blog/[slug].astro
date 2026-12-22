@@ -4,8 +4,11 @@ import CommunityBanner from '../../components/CommunityBanner.astro';
 import AgodaBanner from '../../components/AgodaBanner.astro';
 import KiwiBanner from '../../components/KiwiBanner.astro';
 import Newsletter from '../../components/Newsletter.astro';
+import ShareBar from '../../components/ShareBar.astro';
 import articles from '../../../data/blog_articles.json';
 import deals from '../../../data/deals.json';
+import romaniaDeals from '../../../data/romania_deals.json';
+import cruises from '../../../data/cruises.json';
 
 export async function getStaticPaths() {
   return articles.map(article => ({
@@ -15,14 +18,49 @@ export async function getStaticPaths() {
 }
 
 const { article } = Astro.props;
+const totalCatalogOffers = deals.length + romaniaDeals.length + cruises.length;
+
+// Helper pentru ancore curate SEO pe fiecare <h2> (Table of Contents)
+const slugifyHeading = (str: string) =>
+  (str || '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 60);
+
+const tocItems = (article.content || [])
+  .map((block: any, idx: number) =>
+    block.type === 'h2' ? { id: `${slugifyHeading(block.text) || 'sectiune'}-${idx}`, text: block.text } : null
+  )
+  .filter(Boolean) as Array<{ id: string; text: string }>;
+
+// Calculăm wordCount real pentru BlogPosting JSON-LD
+const totalWords = (article.content || [])
+  .map((b: any) => (b.text || '').trim().split(/\s+/).filter(Boolean).length)
+  .reduce((a: number, b: number) => a + b, 0);
+
+// Dată formatată în română pentru E-E-A-T
+const rawDate = (article.updatedAt || article.publishedAt || '2026-12-22').split('T')[0];
+const formattedDateRo = (() => {
+  try {
+    const dt = new Date(`${rawDate}T12:00:00Z`);
+    return dt.toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', year: 'numeric' });
+  } catch {
+    return rawDate;
+  }
+})();
 
 // Identificăm ofertele relevante din catalog pentru acest articol
 const tag = (article.tag || '').toLowerCase();
+const tagNorm = tag.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const relatedDeals = deals.filter(d => {
   const dest = (d.destination || '').toLowerCase();
   const country = (d.country || '').toLowerCase();
   const slug = (d.slug || '').toLowerCase();
   const cat = (d.category || '').toLowerCase();
+  const hayNorm = `${dest} ${country} ${slug} ${cat}`.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
   if (tag.includes('1 decembrie')) {
     return cat.includes('1 decembrie') || slug.includes('1-decembrie') || dest.includes('viena') || dest.includes('budapesta') || dest.includes('roma');
@@ -36,7 +74,7 @@ const relatedDeals = deals.filter(d => {
   if (tag === 'egipt') {
     return country.includes('egipt') || dest.includes('hurghada') || dest.includes('sharm') || dest.includes('cairo');
   }
-  if (tag === 'schi') {
+  if (tag.includes('schi')) {
     return cat.includes('schi') || slug.includes('schi');
   }
   if (tag === 'roma') {
@@ -51,22 +89,33 @@ const relatedDeals = deals.filter(d => {
   if (tag === 'zanzibar') {
     return dest.includes('zanzibar') || slug.includes('zanzibar') || cat.includes('exotic');
   }
-  if (tag === 'maldive' || tag === 'exotice') {
+  if (tag.includes('maldive') || tag.includes('exotic') || tag.includes('plaj')) {
     return cat.includes('exotic') || dest.includes('maldive') || dest.includes('zanzibar') || dest.includes('tenerife') || dest.includes('dubai');
+  }
+  if (tag.includes('valentine')) {
+    return slug.includes('valentine') || slug.includes('8-martie') || slug.includes('martisor');
   }
   if (tag === 'croaziere') {
     return cat.includes('croazier');
   }
-  if (tag && (dest.includes(tag) || country.includes(tag) || slug.includes(tag))) {
+  if (tagNorm && hayNorm.includes(tagNorm)) {
     return true;
   }
   return false;
 }).slice(0, 3);
 
-// Dacă nu există potrivire directă pe destinație, afișăm 3 oferte de top featured
-const displayDeals = relatedDeals.length > 0 
-  ? relatedDeals 
+const displayDeals = relatedDeals.length > 0
+  ? relatedDeals
   : deals.filter(d => d.featured).slice(0, 3);
+
+// Topic Cluster: 3 articole similare din blog (pentru Internal Linking SEO)
+const relatedArticles = (() => {
+  const curCat = (article.category || '').toLowerCase();
+  const others = articles.filter(a => a.slug !== article.slug);
+  const sameCat = others.filter(a => (a.category || '').toLowerCase() === curCat);
+  const diffCat = others.filter(a => (a.category || '').toLowerCase() !== curCat);
+  return [...sameCat, ...diffCat].slice(0, 3);
+})();
 
 const canonicalArticleUrl = `https://ponturivacante.ro/blog/${article.slug}/`;
 const blogPostingJsonLd = {
@@ -75,6 +124,9 @@ const blogPostingJsonLd = {
   "headline": article.title,
   "description": article.excerpt,
   "image": article.image,
+  "inLanguage": "ro-RO",
+  "articleSection": article.category || "Călătorii",
+  "wordCount": totalWords,
   "datePublished": article.publishedAt,
   "dateModified": article.updatedAt || article.publishedAt,
   "author": {
@@ -122,8 +174,9 @@ const blogBreadcrumbJsonLd = {
     <script type="application/ld+json" set:html={JSON.stringify(blogPostingJsonLd)} />
     <script type="application/ld+json" set:html={JSON.stringify(blogBreadcrumbJsonLd)} />
     {blogFaqJsonLd && <script type="application/ld+json" set:html={JSON.stringify(blogFaqJsonLd)} />}
+
     <!-- Breadcrumb -->
-    <div class="bg-slate-100 border-b border-slate-200 py-3">
+    <nav aria-label="Breadcrumb" class="bg-slate-100 border-b border-slate-200 py-3">
       <div class="max-w-3xl mx-auto px-4 sm:px-6 text-xs text-slate-500 flex items-center gap-2">
         <a href="/" class="hover:text-rose-600 transition-colors">Acasă</a>
         <span>/</span>
@@ -131,11 +184,11 @@ const blogBreadcrumbJsonLd = {
         <span>/</span>
         <span class="text-slate-800 font-semibold truncate">{article.title}</span>
       </div>
-    </div>
+    </nav>
 
     <!-- Article Header -->
     <div class="max-w-3xl mx-auto px-4 sm:px-6 pt-10">
-      <div class="flex items-center gap-2 mb-4">
+      <div class="flex flex-wrap items-center gap-2 mb-4">
         <span class="px-2.5 py-1 rounded-full bg-rose-600 text-white text-xs font-black shadow-sm">
           {article.tag}
         </span>
@@ -155,38 +208,94 @@ const blogBreadcrumbJsonLd = {
         {article.excerpt}
       </p>
 
-      <div class="flex items-center gap-3 text-xs text-slate-500 border-y border-slate-200 py-3 mb-8">
-        <div class="w-8 h-8 rounded-full bg-gradient-to-tr from-rose-500 to-amber-500 flex items-center justify-center text-white text-xs font-bold">
-          ✈️
+      <div class="flex items-center justify-between gap-3 text-xs text-slate-500 border-y border-slate-200 py-3 mb-8">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded-full bg-gradient-to-tr from-rose-500 to-amber-500 flex items-center justify-center text-white text-xs font-bold">
+            ✈️
+          </div>
+          <div>
+            <span class="font-bold text-slate-900 block">{article.author}</span>
+            <time datetime={rawDate} class="text-[11px] text-slate-500">Actualizat: {formattedDateRo}</time>
+          </div>
         </div>
-        <div>
-          <span class="font-bold text-slate-900 block">{article.author}</span>
-          <span class="text-[11px] text-slate-400">Actualizat recent</span>
-        </div>
+        <span class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-bold text-[11px] border border-emerald-200">
+          ✓ Ghid verificat 2027
+        </span>
       </div>
 
       <!-- Featured Image -->
-      <div class="rounded-3xl overflow-hidden mb-10 shadow-xl max-h-[440px]">
+      <div class="rounded-3xl overflow-hidden mb-8 shadow-xl max-h-[440px]">
         <img 
           src={article.image} 
-          alt={article.title} 
+          alt={article.title}
+          loading="eager"
+          fetchpriority="high"
           class="w-full h-full object-cover"
         />
       </div>
 
+      <!-- Cuprins Rapid (Table of Contents SEO pentru Jump Links Google) -->
+      {tocItems.length >= 2 && (
+        <nav aria-label="Cuprins articol" class="bg-slate-50 border border-slate-200 rounded-2xl p-5 mb-8">
+          <div class="text-xs font-black uppercase tracking-wider text-slate-500 mb-3 flex items-center gap-1.5">
+            <span>📑</span>
+            <span>Cuprins rapid</span>
+          </div>
+          <ol class="space-y-1.5 text-sm">
+            {tocItems.map((item, i) => (
+              <li>
+                <a
+                  href={`#${item.id}`}
+                  class="text-slate-700 hover:text-rose-600 font-semibold transition-colors flex items-baseline gap-2"
+                >
+                  <span class="text-xs font-black text-rose-500 shrink-0">{i + 1}.</span>
+                  <span>{item.text}</span>
+                </a>
+              </li>
+            ))}
+            {article.faqs && article.faqs.length > 0 && (
+              <li>
+                <a
+                  href="#intrebari-frecvente"
+                  class="text-slate-700 hover:text-rose-600 font-semibold transition-colors flex items-baseline gap-2"
+                >
+                  <span class="text-xs font-black text-rose-500 shrink-0">?</span>
+                  <span>Întrebări frecvente ({article.faqs.length})</span>
+                </a>
+              </li>
+            )}
+          </ol>
+        </nav>
+      )}
+
       <!-- Article Content Body -->
       <div class="prose prose-slate max-w-none text-slate-700 leading-relaxed space-y-6 text-sm sm:text-base">
-        {article.content.map(block => {
+        {article.content.map((block: any, idx: number) => {
           if (block.type === 'h2') {
-            return <h2 class="text-xl sm:text-2xl font-black text-slate-900 pt-4 mt-6 border-t border-slate-100">{block.text}</h2>;
+            const headingId = `${slugifyHeading(block.text) || 'sectiune'}-${idx}`;
+            return (
+              <h2 id={headingId} class="scroll-mt-24 text-xl sm:text-2xl font-black text-slate-900 pt-4 mt-6 border-t border-slate-100">
+                {block.text}
+              </h2>
+            );
           }
           return <p class="leading-relaxed">{block.text}</p>;
         })}
       </div>
 
+      <!-- Share Bar pentru distribuire rapidă pe WhatsApp / Telegram / Facebook -->
+      <div class="mt-10">
+        <ShareBar
+          title={article.title}
+          price={displayDeals[0]?.priceTotalPerPerson || 149}
+          url={canonicalArticleUrl}
+          destination={article.tag}
+        />
+      </div>
+
       <!-- FAQ Section (SEO & Google Rich Snippets) -->
       {article.faqs && article.faqs.length > 0 && (
-        <section class="mt-12 pt-8 border-t border-slate-200">
+        <section id="intrebari-frecvente" class="scroll-mt-24 mt-10 pt-8 border-t border-slate-200">
           <h2 class="text-xl sm:text-2xl font-black text-slate-900 mb-5">
             ❓ Întrebări frecvente
           </h2>
@@ -269,24 +378,72 @@ const blogBreadcrumbJsonLd = {
         </div>
       )}
 
+      <!-- Ghiduri Similare (SEO Internal Linking / Topic Cluster) -->
+      {relatedArticles.length > 0 && (
+        <section class="mt-14 pt-10 border-t border-slate-200">
+          <div class="flex items-center justify-between mb-5">
+            <h3 class="text-xl font-black text-slate-900 tracking-tight">
+              📚 Citește și alte ghiduri utile
+            </h3>
+            <a href="/blog/" class="text-xs font-bold text-rose-600 hover:underline">
+              Tot blogul ({articles.length}) &rarr;
+            </a>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            {relatedArticles.map(rel => (
+              <a
+                href={`/blog/${rel.slug}/`}
+                class="group bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:shadow-md hover:border-rose-200 transition-all flex flex-col"
+              >
+                <div class="h-28 overflow-hidden bg-slate-100">
+                  <img
+                    src={rel.image}
+                    alt={rel.title}
+                    loading="lazy"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  />
+                </div>
+                <div class="p-3.5 flex-1 flex flex-col justify-between">
+                  <div>
+                    <span class="text-[10px] font-black uppercase tracking-wider text-rose-600">{rel.tag}</span>
+                    <h4 class="font-bold text-xs sm:text-sm text-slate-900 leading-snug mt-0.5 line-clamp-2 group-hover:text-rose-600 transition-colors">
+                      {rel.title}
+                    </h4>
+                  </div>
+                  <span class="text-[11px] font-bold text-slate-500 mt-2 inline-block">Citește ({rel.readTime}) &rarr;</span>
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+
       <!-- Callout: Scanează toate ofertele -->
       <div class="bg-gradient-to-r from-rose-50 to-amber-50 rounded-3xl p-6 sm:p-8 border border-rose-200/80 my-10 text-center">
         <span class="text-2xl mb-2 block">✈️</span>
         <h3 class="text-xl font-bold text-slate-900 mb-2">Vrei să explorezi mai multe destinații?</h3>
         <p class="text-xs sm:text-sm text-slate-600 mb-6 max-w-md mx-auto">
-          Scanează catalogul complet cu 46+ oferte verificate de zbor + cazare cu plecare din 8 aeroporturi din România de la 74€!
+          Scanează catalogul complet cu <strong>{totalCatalogOffers}+ oferte verificate</strong> de zbor + cazare din toate aeroporturile României, cabane cu carduri de vacanță și croaziere!
         </p>
-        <a 
-          href="/" 
-          class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-rose-600 hover:bg-rose-700 text-white font-extrabold text-sm shadow-md"
-        >
-          <span>Vezi Toate Ofertele din Catalog</span>
-          <span>&rarr;</span>
-        </a>
+        <div class="flex flex-wrap items-center justify-center gap-3">
+          <a 
+            href="/" 
+            class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-rose-600 hover:bg-rose-700 text-white font-extrabold text-sm shadow-md"
+          >
+            <span>Vezi Toate Ofertele ({totalCatalogOffers}+)</span>
+            <span>&rarr;</span>
+          </a>
+          <a
+            href="/oferte-sub-200-euro/"
+            class="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm shadow-sm"
+          >
+            <span>💸 Oferte sub 200 €</span>
+          </a>
+        </div>
       </div>
     </div>
 
-    <!-- Context-Aware Partner Banners (Kiwi for flights, Agoda for destinations) -->
+    <!-- Context-Aware Partner Banners -->
     {article.slug.includes('avion') || article.slug.includes('bilete') ? (
       <KiwiBanner subtitle="Vrei să găsești cele mai ieftine bilete de avion? Caută rute și conexiuni inteligente pe Kiwi.com." />
     ) : (

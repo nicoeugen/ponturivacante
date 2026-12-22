@@ -4,25 +4,78 @@ import BlogCard from '../../components/BlogCard.astro';
 import CommunityBanner from '../../components/CommunityBanner.astro';
 import Newsletter from '../../components/Newsletter.astro';
 import articles from '../../../data/blog_articles.json';
+
+const sortedArticles = [...articles].sort((a, b) =>
+  new Date(b.updatedAt || b.publishedAt || 0).getTime() - new Date(a.updatedAt || a.publishedAt || 0).getTime()
+);
+
+const categoryGroups = [
+  { id: 'all', label: '🌟 Toate ghidurile' },
+  { id: 'city-break', label: '🏙️ City Break' },
+  { id: 'exotice', label: '🌴 Exotice & Plajă' },
+  { id: 'schi', label: '🎿 Schi & Iarnă' },
+  { id: 'romania', label: '🇷🇴 România' },
+  { id: 'sfaturi', label: '💡 Trucuri & Croaziere' },
+];
+
+const getGroupId = (article: any) => {
+  const c = `${article.category || ''} ${article.tag || ''} ${article.slug || ''}`.toLowerCase();
+  if (c.includes('român') || c.includes('roman') || c.includes('carduri')) return 'romania';
+  if (c.includes('schi') || c.includes('ski')) return 'schi';
+  if (c.includes('exotic') || c.includes('maldive') || c.includes('zanzibar') || c.includes('egipt') || c.includes('tenerife') || c.includes('cipru') || c.includes('plaj')) return 'exotice';
+  if (c.includes('city break') || c.includes('roma') || c.includes('londra') || c.includes('milano') || c.includes('vene') || c.includes('sicilia') || c.includes('catania') || c.includes('valentine') || c.includes('crăciun') || c.includes('craciun') || c.includes('revelion') || c.includes('1 decembrie')) return 'city-break';
+  return 'sfaturi';
+};
+
+const blogIndexJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Blog & Ghiduri de Călătorie pe Cont Propriu — PonturiVacanțe",
+  "description": "Ghiduri complete de buget, itinerarii pe zile și trucuri de zboruri low-cost pentru vacanțe pe cont propriu din România.",
+  "url": "https://ponturivacante.ro/blog/",
+  "inLanguage": "ro-RO",
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": sortedArticles.length,
+    "itemListElement": sortedArticles.map((art, idx) => ({
+      "@type": "ListItem",
+      "position": idx + 1,
+      "name": art.title,
+      "url": `https://ponturivacante.ro/blog/${art.slug}/`
+    }))
+  }
+};
+
+const blogIndexBreadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Acasă", "item": "https://ponturivacante.ro/" },
+    { "@type": "ListItem", "position": 2, "name": "Blog & Ghiduri", "item": "https://ponturivacante.ro/blog/" }
+  ]
+};
 ---
 
 <Layout 
-  title="Blog & Ghiduri de Călătorie pe Cont Propriu (DIY)"
-  description="Articole, trucuri de zbor ieftin cu Wizz și Ryanair, ghiduri de croaziere și itinerarii pas cu pas pentru vacanțe inteligente."
+  title="Blog & Ghiduri de Călătorie pe Cont Propriu 2027 (Buget & Itinerarii)"
+  description="25+ ghiduri practice de călătorie din România: bugete reale pe zile, trucuri bilete ieftine Wizz & Ryanair, City Break Europa, Exotice, Schi, Croaziere și Carduri de Vacanță."
 >
+  <script type="application/ld+json" set:html={JSON.stringify(blogIndexJsonLd)} />
+  <script type="application/ld+json" set:html={JSON.stringify(blogIndexBreadcrumb)} />
+
   <!-- Hero Section -->
   <section class="gradient-hero text-white pt-5 sm:pt-8 pb-8 sm:pb-12 px-3 sm:px-6 lg:px-8 relative overflow-hidden">
     <div class="absolute -top-24 -right-24 w-96 h-96 bg-rose-500/20 rounded-full blur-3xl pointer-events-none"></div>
     <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-amber-500/20 rounded-full blur-3xl pointer-events-none"></div>
 
     <div class="max-w-5xl mx-auto text-center relative z-10">
-      <!-- Announcement Badges (Compacte pe mobil) -->
+      <!-- Announcement Badges -->
       <div class="flex flex-wrap items-center justify-center gap-2 mb-3">
         <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-rose-500/20 backdrop-blur border border-rose-400/30 text-xs sm:text-sm font-bold text-rose-200 shadow-md">
-          <span>📝 GHIDURI & TRUCURI DE CĂLĂTORIE</span>
+          <span>📝 {sortedArticles.length} GHIDURI & TRUCURI SEO 2027</span>
         </div>
         <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-amber-400/20 backdrop-blur border border-amber-300/40 text-xs sm:text-sm font-bold text-amber-200 shadow-md">
-          <span>💡 Sfaturi Direct la Sursă</span>
+          <span>💡 Bugete Reale & Itinerarii Testate</span>
         </div>
       </div>
 
@@ -31,7 +84,7 @@ import articles from '../../../data/blog_articles.json';
       </h1>
 
       <p class="text-xs sm:text-sm text-slate-300 max-w-xl mx-auto mb-4 sm:mb-5 leading-relaxed px-2">
-        Ghiduri complete scrise de călători: algoritmi de zbor low-cost, trucuri de bagaj gratuit și cum organizezi vacanțe inteligente pe cont propriu.
+        Ghiduri complete scrise pentru turiștii din România: rute directe low-cost, transferuri rapide, bugete reale pe zile și răspunsuri la toate întrebările tale.
       </p>
 
       <!-- Interactive Search Box -->
@@ -43,7 +96,7 @@ import articles from '../../../data/blog_articles.json';
           <input 
             type="text" 
             id="blog-search" 
-            placeholder="Caută în ghiduri (ex: bilete ieftine wizz, ryanair, bagaje, schi, roma, egipt...)" 
+            placeholder="Caută ghid (ex: Sicilia, Tenerife, Veneția, Milano, Roma, Egipt, Schi, Wizz Air...)" 
             class="w-full bg-slate-100 border border-slate-200 rounded-xl pl-10 pr-4 py-2.5 text-xs sm:text-sm font-medium text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-rose-500 transition-all"
           />
         </div>
@@ -52,24 +105,53 @@ import articles from '../../../data/blog_articles.json';
   </section>
 
   <!-- Articles Grid Section -->
-  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-14 pb-16 relative z-20">
-    <div class="flex items-center justify-between mb-8">
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-12 pb-16 relative z-20">
+    <!-- Category Filter Pills -->
+    <div class="flex items-center gap-2 overflow-x-auto pb-4 mb-6 no-scrollbar">
+      {categoryGroups.map((g, idx) => (
+        <button
+          type="button"
+          data-group={g.id}
+          class={`blog-cat-pill px-4 py-2 rounded-full text-xs font-extrabold whitespace-nowrap transition-all cursor-pointer border ${
+            idx === 0
+              ? 'bg-slate-900 text-white border-slate-900 shadow-sm'
+              : 'bg-white text-slate-700 border-slate-200 hover:border-rose-300 hover:text-rose-600'
+          }`}
+        >
+          {g.label}
+        </button>
+      ))}
+    </div>
+
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-8">
       <div>
         <h2 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight flex items-center gap-2">
           <span>Toate Ghidurile & Articolele</span>
-          <span id="blog-count-badge" class="text-xs font-bold px-2 py-0.5 rounded-full bg-rose-100 text-rose-700">
-            {articles.length} articole
+          <span id="blog-count-badge" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-700">
+            {sortedArticles.length} articole
           </span>
         </h2>
         <p class="text-xs sm:text-sm text-slate-500">
-          Informații utile, practice și testate direct pe rutele din România.
+          Informații utile, practice și actualizate pentru rutele directe din România.
         </p>
+      </div>
+      <div class="flex flex-wrap gap-2 text-xs">
+        <a href="/oferte-sub-200-euro/" class="px-3 py-1.5 rounded-full bg-rose-50 text-rose-700 font-bold hover:bg-rose-100 transition-colors">💸 Oferte sub 200 €</a>
+        <a href="/paste-2027/" class="px-3 py-1.5 rounded-full bg-amber-50 text-amber-800 font-bold hover:bg-amber-100 transition-colors">🌷 Paște 2027</a>
+        <a href="/carduri-de-vacanta/" class="px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-800 font-bold hover:bg-emerald-100 transition-colors">💳 Carduri Vacanță</a>
       </div>
     </div>
 
     <div id="articles-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-      {articles.map(article => (
-        <div class="blog-card-item" data-title={article.title.toLowerCase()} data-excerpt={article.excerpt.toLowerCase()} data-category={(article.category || '').toLowerCase()} data-tag={(article.tag || '').toLowerCase()}>
+      {sortedArticles.map(article => (
+        <div
+          class="blog-card-item"
+          data-group={getGroupId(article)}
+          data-title={article.title.toLowerCase()}
+          data-excerpt={article.excerpt.toLowerCase()}
+          data-category={(article.category || '').toLowerCase()}
+          data-tag={(article.tag || '').toLowerCase()}
+        >
           <BlogCard article={article} />
         </div>
       ))}
@@ -79,7 +161,7 @@ import articles from '../../../data/blog_articles.json';
     <div id="blog-empty" class="hidden text-center py-16 bg-white rounded-3xl border border-slate-200 p-8 max-w-md mx-auto">
       <div class="text-5xl mb-3">🔍</div>
       <h3 class="text-lg font-bold text-slate-800 mb-1">Nu am găsit articole pentru această căutare</h3>
-      <p class="text-xs text-slate-500 mb-4">Încearcă alte cuvinte cheie (ex: bagaj, avion, croaziera, schi, roma).</p>
+      <p class="text-xs text-slate-500 mb-4">Încearcă alte cuvinte cheie (ex: Sicilia, Tenerife, Veneția, Milano, schi, Roma).</p>
       <button 
         id="btn-reset-blog"
         class="px-5 py-2 rounded-xl bg-slate-900 text-white font-bold text-xs hover:bg-rose-600 transition-colors cursor-pointer"
@@ -89,26 +171,31 @@ import articles from '../../../data/blog_articles.json';
     </div>
   </section>
 
-  <!-- Client-side Search Script -->
+  <!-- Client-side Search & Category Filter Script -->
   <script is:inline>
     const searchInput = document.getElementById('blog-search');
     const items = document.querySelectorAll('.blog-card-item');
+    const catPills = document.querySelectorAll('.blog-cat-pill');
     const emptyState = document.getElementById('blog-empty');
     const countBadge = document.getElementById('blog-count-badge');
     const btnReset = document.getElementById('btn-reset-blog');
+    let activeGroup = 'all';
+
+    function norm(s) {
+      return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+    }
 
     function filterArticles() {
-      const q = (searchInput?.value || '').toLowerCase().trim();
+      const q = norm(searchInput?.value || '');
       let visible = 0;
 
       items.forEach(item => {
-        const title = item.dataset.title || '';
-        const excerpt = item.dataset.excerpt || '';
-        const cat = item.dataset.category || '';
-        const tag = item.dataset.tag || '';
-        const match = !q || title.includes(q) || excerpt.includes(q) || cat.includes(q) || tag.includes(q);
+        const grp = item.dataset.group || 'sfaturi';
+        const matchGroup = (activeGroup === 'all' || grp === activeGroup);
+        const hay = norm(`${item.dataset.title || ''} ${item.dataset.excerpt || ''} ${item.dataset.category || ''} ${item.dataset.tag || ''}`);
+        const matchSearch = (!q || hay.includes(q));
 
-        if (match) {
+        if (matchGroup && matchSearch) {
           item.style.display = '';
           visible++;
         } else {
@@ -124,12 +211,29 @@ import articles from '../../../data/blog_articles.json';
       }
     }
 
+    catPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        activeGroup = pill.dataset.group || 'all';
+        catPills.forEach(p => {
+          const isAct = (p === pill);
+          p.className = isAct
+            ? 'blog-cat-pill px-4 py-2 rounded-full text-xs font-extrabold whitespace-nowrap transition-all cursor-pointer border bg-slate-900 text-white border-slate-900 shadow-sm'
+            : 'blog-cat-pill px-4 py-2 rounded-full text-xs font-extrabold whitespace-nowrap transition-all cursor-pointer border bg-white text-slate-700 border-slate-200 hover:border-rose-300 hover:text-rose-600';
+        });
+        filterArticles();
+      });
+    });
+
     searchInput?.addEventListener('input', filterArticles);
     btnReset?.addEventListener('click', () => {
-      if (searchInput) {
-        searchInput.value = '';
-        filterArticles();
-      }
+      if (searchInput) searchInput.value = '';
+      activeGroup = 'all';
+      catPills.forEach((p, idx) => {
+        p.className = idx === 0
+          ? 'blog-cat-pill px-4 py-2 rounded-full text-xs font-extrabold whitespace-nowrap transition-all cursor-pointer border bg-slate-900 text-white border-slate-900 shadow-sm'
+          : 'blog-cat-pill px-4 py-2 rounded-full text-xs font-extrabold whitespace-nowrap transition-all cursor-pointer border bg-white text-slate-700 border-slate-200 hover:border-rose-300 hover:text-rose-600';
+      });
+      filterArticles();
     });
   </script>
 

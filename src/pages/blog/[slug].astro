@@ -339,6 +339,8 @@ const blogBreadcrumbJsonLd = {
             {displayDeals.map(d => (
               <a 
                 href={`/oferta/${d.slug}/`}
+                target="_blank"
+                rel="noopener noreferrer"
                 class="group bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md hover:border-slate-300 transition-all flex flex-col justify-between"
               >
                 <div>
@@ -393,6 +395,8 @@ const blogBreadcrumbJsonLd = {
             {relatedArticles.map(rel => (
               <a
                 href={`/blog/${rel.slug}/`}
+                target="_blank"
+                rel="noopener noreferrer"
                 class="group bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:shadow-md hover:border-rose-200 transition-all flex flex-col"
               >
                 <div class="h-28 overflow-hidden bg-slate-100">

@@ -57,7 +57,9 @@ const { article } = Astro.props;
     <div class="pt-4 flex items-center justify-between text-xs">
       <span class="font-semibold text-slate-400">De {article.author}</span>
       <a 
-        href={`/blog/${article.slug}`} 
+        href={`/blog/${article.slug}/`} 
+        target="_blank"
+        rel="noopener noreferrer"
         class="font-bold text-rose-600 hover:text-rose-800 flex items-center gap-1 group-hover:translate-x-0.5 transition-transform"
       >
         <span>Citește articolul</span>

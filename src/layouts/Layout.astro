@@ -134,21 +134,13 @@ const structuredData = {
           document.head.appendChild(script);
       })();
     </script>
-    <!-- Global Outbound Affiliate, Mobile WebView Fix & Conversion Tracking (GA4 G-M00STPTRMY) -->
+    <!-- Global Outbound Affiliate & Conversion Tracking (GA4 G-M00STPTRMY) -->
     <script is:inline>
       (function() {
-        var ua = navigator.userAgent || '';
-        var isMobileOrInApp = /Android|iPhone|iPad|iPod|Instagram|FBAN|FBAV|WhatsApp|Messenger|TikTok|Line\//i.test(ua);
         document.addEventListener('click', function(e) {
           var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
           if (!a) return;
           var href = a.getAttribute('href') || '';
-
-          // Pe mobil si in browserele in-app (Instagram / WhatsApp / Facebook), target="_blank" pe linkurile /go/
-          // deschide frecvent o foaie goala cand se lanseaza aplicatia Booking sau compania aeriana.
-          if (isMobileOrInApp && a.getAttribute('target') === '_blank' && href.startsWith('/go/')) {
-            a.removeAttribute('target');
-          }
 
           if (typeof window.gtag !== 'function') return;
           if (href.startsWith('/go/flight/')) {
